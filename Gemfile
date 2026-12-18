@@ -12,6 +12,7 @@ gem 'jekyll-polyglot', '~> 1.8'
 
 # Ruby 3.4 (Cloudflare Pages' build image) no longer ships these as default gems, but Jekyll 4.3 requires them.
 gem "csv"
+gem "bigdecimal"
 gem "base64"
 
 # Development dependencies
