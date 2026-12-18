@@ -13,7 +13,7 @@ Nesta seção, vamos mostrar como criar uma Câmera Sinric Pro e visualizar o fe
 * Google Nest Smart Display e dispositivos Chromecast com Google TV.
 * App e Portal Sinric Pro.
 
-### Pré-requisitos:
+## Pré-requisitos:
 
 1. Raspberry Pi x 1 (bullseye ou mais recente).
 2. Controlador de câmera x 1.
@@ -21,23 +21,23 @@ Nesta seção, vamos mostrar como criar uma Câmera Sinric Pro e visualizar o fe
 ![Sinric Pro webrtc camera intro]({{ site.github.url }}/public/img/sinricpro_pi_webrtc_camera_intro.png)
 
 
-### O que é WebRTC?
+## O que é WebRTC?
 
 WebRTC (Web Real-Time Communication) é uma tecnologia que permite comunicação de áudio e vídeo em tempo real pela internet sem a necessidade de plugins ou downloads. É suportado por todos os principais navegadores, aplicativos e dispositivos Smart Home como Amazon Echo Show, Chrome Cast, Google Nest, tornando-se uma ferramenta poderosa para construir aplicações de comunicação em tempo real. WebRTC funciona usando comunicação peer-to-peer para transmitir dados de áudio e vídeo. Isso significa que o **vídeo/áudio é transmitido diretamente entre os dois dispositivos envolvidos na comunicação, sem passar pelo servidor Sinric Pro**. Isso reduz a latência e melhora o desempenho, especialmente para aplicações que são usadas em longas distâncias.
 
 
-### Como o WebRTC da Alexa e Google Home funciona com Sinric Pro?
+## Como o WebRTC da Alexa e Google Home funciona com Sinric Pro?
 
 
 ![Sinric Pro create device alexa]({{ site.github.url }}/public/img/sinricpro_pi_webrtc_camera_with_alexa_googlehome_sequnce_diagram.png)
 
 
-### Passo 1: Configurar Raspberry Pi com o Módulo de Câmera
+## Passo 1: Configurar Raspberry Pi com o Módulo de Câmera
 
 Para instruções sobre como configurar o Raspberry Pi com o módulo de câmera, consulte o excelente artigo da Raspberry Pi Foundation [aqui](https://projects.raspberrypi.org/en/projects/getting-started-with-picamera)
 
 
-### Passo 2: Configurar MediaMTX (anteriormente rtsp-simple-server) para transmitir Pi Camera.
+## Passo 2: Configurar MediaMTX (anteriormente rtsp-simple-server) para transmitir Pi Camera.
 
 [MediaMTX](https://github.com/bluenviron/mediamtx) é um servidor de mídia em tempo real que permite transmitir vídeo e áudio pela rede. Ele suporta muitos protocolos de streaming, incluindo RTSP, HLS, SRT, WebRTC e RTMP. Porque ele suporta a Câmera Raspberry Pi nativamente, podemos facilmente transmitir o vídeo da câmera Pi via WebRTC usando MediaMTX.
 
@@ -105,7 +105,7 @@ O stream da câmera RaspberryPI resultante estará disponível no caminho http:/
 ``http://pi3:8889/cam/``
 
 
-### Passo 3: Integração Sinric Pro.
+## Passo 3: Integração Sinric Pro.
 
 * [Faça login](http://portal.sinric.pro) na sua conta Sinric Pro, vá ao menu **Dispositivos** à esquerda e clique no botão **Adicionar Dispositivo** (no canto superior esquerdo).
 * Digite o nome do dispositivo **Câmera Frontal**, descrição **Minha Primeira Câmera** e selecione o tipo de dispositivo como **Camera**.
@@ -126,7 +126,7 @@ Selecione **RaspPi or Other** e selecione **WebRTC** como protocolo
 
 * Copie o **ID do Dispositivo**, **Chave do App** e **Segredo do App** ***Mantenha esses valores seguros. NÃO OS COMPARTILHE EM FÓRUNS PÚBLICOS!***
 
-### Passo 4: Programação
+## Passo 4: Programação
 
 Você pode usar o SDK ``Python`` ou ``NodeJS`` para lidar com as solicitações de oferta/resposta SDP entre Alexa/Google Home e MediaMTX.
 
@@ -239,7 +239,7 @@ startSinricPro(sinricpro, callbacks);
 [View this code on GitHub Gist](https://gist.github.com/kakopappa/d2659a68f70bb4760292d2362a066e3e)
 
 
-### Passo 5: Demo
+## Passo 5: Demo
 
 1. Peça à Alexa ou Google Home para descobrir novos dispositivos.
 2. Alexa: Alexa, mostre-me a **Câmera Frontal**
@@ -272,7 +272,7 @@ App Sinric Pro:
 </video>
 
 
-### Solução de Problemas
+## Solução de Problemas
 1. A visualização da câmera do beta público do App Google Home não funciona corretamente.
 
 2. WebRTC do Google Home é atualmente suportado no Google Nest Smart Display e dispositivos Chromecast com Google TV.
@@ -286,7 +286,7 @@ Certifique-se de que está conectada corretamente.
 ![Sinric Pro Pi camera how to connect]({{ site.github.url }}/public/img/sinricpro_pi_webrtc_camera_how_to_connect.png)
 
 
-Consulte nossa página de [Solução de Problemas]({{ site.github.url }}/pt/pages/troubleshooting.pt.html) para possíveis soluções para seu problema.
+Consulte nossa página de [Solução de Problemas]({{ site.github.url }}/pt/pages/troubleshooting.pt) para possíveis soluções para seu problema.
 
 
 > Este documento é código aberto. Viu um erro de digitação? Por favor, crie uma [issue](https://github.com/sinricpro/help-docs)

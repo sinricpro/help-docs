@@ -4,11 +4,11 @@ layout: post
 description: Add a push button to an ESP32 or ESP8266 relay so it can be toggled by hand and by Alexa or Google Home, with the state kept in sync.
 ---
 
-In this section, we will continue from [Part 1]({{ site.github.url }}/pages/tutorials/switch/part-1.html) and add a push button to turn on and off the relay. We will also update the new status of the relay on the Sinric Pro server.
+In this section, we will continue from [Part 1]({{ site.github.url }}/pages/tutorials/switch/part-1) and add a push button to turn on and off the relay. We will also update the new status of the relay on the Sinric Pro server.
 
 
 ![sinricpro relay push button esp8266]({{ site.github.url }}/public/img/sinric_pro_relay_push_button_esp8266.png) 
-### Prerequisites : 
+## Prerequisites : 
 
 
 | Component    | Quantity |
@@ -19,11 +19,11 @@ In this section, we will continue from [Part 1]({{ site.github.url }}/pages/tuto
 | 10K ohm resistor            |    1     | 
 | Jumper Wires                |    1     | 
 
-### Quick introduction to Push button & debouncing
+## Quick introduction to Push button & debouncing
 
 Push buttons can often generate false signals when pressed. This is because the mechanical switch that makes up the button can bounce or chatter slightly when it is pressed. This can cause the button to send multiple signals to the MCU, even though it was only pressed once. The process of eliminating the these signals generated is called debouncing. To eliminate the noise of the push button, we can record a state change and then ignore further input for a few milliseconds.
 
-### Wiring
+## Wiring
 
 There are two ways you can wire a push button.
 
@@ -227,19 +227,19 @@ void loop() {
   <source src="{{ site.github.url }}/public/video/relay-on-off-switch.mp4" type="video/mp4">
 </video>
 
-Continue to [Part 3]({{ site.github.url }}/pages/tutorials/switch/part-2.html) of this article series to learn how to control multiple push buttons with multiple  relays.
+Continue to [Part 3]({{ site.github.url }}/pages/tutorials/switch/part-2) of this article series to learn how to control multiple push buttons with multiple  relays.
 
 
-### Troubleshooting
-Please refer to our [Troubleshooting]({{ site.github.url }}/pages/troubleshooting.html) page for possible solutions to your issue.
+## Troubleshooting
+Please refer to our [Troubleshooting]({{ site.github.url }}/pages/troubleshooting) page for possible solutions to your issue.
 
  
 
-### Related tutorials
+## Related tutorials
 
-- [How to control an ESP32 or ESP8266 with Alexa and Google Home]({{ site.github.url }}/pages/tutorials/general/esp32-esp8266-alexa-google-home.html)
-- [Switch tutorial part 1: turn a relay on and off]({{ site.github.url }}/pages/tutorials/switch/part-1.html)
-- [Switch tutorial part 3: multiple relays and buttons]({{ site.github.url }}/pages/tutorials/switch/part-3.html)
-- [Smart button]({{ site.github.url }}/pages/tutorials/custom-device-types/smart-button/push-button.html)
+- [How to control an ESP32 or ESP8266 with Alexa and Google Home]({{ site.github.url }}/pages/tutorials/general/esp32-esp8266-alexa-google-home)
+- [Switch tutorial part 1: turn a relay on and off]({{ site.github.url }}/pages/tutorials/switch/part-1)
+- [Switch tutorial part 3: multiple relays and buttons]({{ site.github.url }}/pages/tutorials/switch/part-3)
+- [Smart button]({{ site.github.url }}/pages/tutorials/custom-device-types/smart-button/push-button)
 
 > This document is open source. See a typo? Please create an [issue](https://github.com/sinricpro/help-docs)

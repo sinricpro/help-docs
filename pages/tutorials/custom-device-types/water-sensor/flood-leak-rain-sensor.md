@@ -545,14 +545,14 @@ void triggerVoiceAnnouncement() {
 ### Troubleshooting
 1. Google Home or SmartThings are not Supported.
 
-2. Please refer to our [Troubleshooting]({{ site.github.url }}/pages/troubleshooting.html) page for more details.
+2. Please refer to our [Troubleshooting]({{ site.github.url }}/pages/troubleshooting) page for more details.
  
 
 ### Related tutorials
 
-- [How to control an ESP32 or ESP8266 with Alexa and Google Home]({{ site.github.url }}/pages/tutorials/general/esp32-esp8266-alexa-google-home.html)
-- [Water tank level with an HC-SR04 ultrasonic sensor]({{ site.github.url }}/pages/tutorials/custom-device-types/ultrasonic-sensor/HC-SR04.html)
-- [Capacitive soil moisture sensor (HW-390)]({{ site.github.url }}/pages/tutorials/custom-device-types/capacitive-soil-moisture-sensor/HW-390.html)
-- [MQ135 air quality sensor]({{ site.github.url }}/pages/tutorials/air-quality-sensors/mq135.html)
+- [How to control an ESP32 or ESP8266 with Alexa and Google Home]({{ site.github.url }}/pages/tutorials/general/esp32-esp8266-alexa-google-home)
+- [Water tank level with an HC-SR04 ultrasonic sensor]({{ site.github.url }}/pages/tutorials/custom-device-types/ultrasonic-sensor/HC-SR04)
+- [Capacitive soil moisture sensor (HW-390)]({{ site.github.url }}/pages/tutorials/custom-device-types/capacitive-soil-moisture-sensor/HW-390)
+- [MQ135 air quality sensor]({{ site.github.url }}/pages/tutorials/air-quality-sensors/mq135)
 
 > This document is open source. See a typo? Please create an [issue](https://github.com/sinricpro/help-docs)

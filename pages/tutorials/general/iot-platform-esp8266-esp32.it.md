@@ -9,22 +9,22 @@ Sinric Pro è una piattaforma cloud che rende i tuoi progetti IoT fai-da-te comp
 
 Non devi gestire un server, aprire porte sul router o scrivere una skill Alexa.
 
-### Cosa ottieni
+## Cosa ottieni
 
 | Funzionalità | Descrizione |
 | --- | --- |
 | Assistenti vocali | Amazon Alexa e Google Home, tramite la skill e la action ufficiali di Sinric Pro |
 | App mobile | App Sinric Pro per Android e iPhone/iPad |
-| Piattaforme smart home | Samsung SmartThings, [Homebridge (HomeKit)]({{ site.github.url }}/it/pages/homebridge.it.html), [Home Assistant]({{ site.github.url }}/it/pages/home-assistant.it.html), [IFTTT]({{ site.github.url }}/it/pages/ifttt.it.html), [Node-RED]({{ site.github.url }}/it/pages/node-red.it.html), [Comandi Rapidi di Apple]({{ site.github.url }}/it/pages/apple-shortcuts.it.html) |
+| Piattaforme smart home | Samsung SmartThings, [Homebridge (HomeKit)]({{ site.github.url }}/it/pages/homebridge.it), [Home Assistant]({{ site.github.url }}/it/pages/home-assistant.it), [IFTTT]({{ site.github.url }}/it/pages/ifttt.it), [Node-RED]({{ site.github.url }}/it/pages/node-red.it), [Comandi Rapidi di Apple]({{ site.github.url }}/it/pages/apple-shortcuts.it) |
 | Tipi di dispositivo integrati | Interruttore, dimmer, luce, termostato, TV, altoparlante, serratura, ventilatore, tapparelle, porta del garage, campanello, videocamera e sensori di temperatura, movimento, contatto e qualità dell'aria |
-| Tipi di dispositivo personalizzati | [Device template]({{ site.github.url }}/it/pages/custom-templates.it.html): trascina le capability per costruire il tuo tipo di dispositivo e generare il codice |
-| Automazioni | [Automazioni]({{ site.github.url }}/it/pages/automations.it.html) create con il drag and drop |
-| Notifiche push | Invia [notifiche push]({{ site.github.url }}/pages/device-templates/capabilities/push-notification.html) dal tuo dispositivo al tuo telefono |
-| Aggiornamenti OTA | [Aggiornamenti firmware over-the-air]({{ site.github.url }}/it/pages/ota.it.html) senza accesso fisico al dispositivo |
-| Controllo locale | L'app continua a controllare i tuoi dispositivi via Wi-Fi [quando internet non funziona]({{ site.github.url }}/it/pages/local-control.it.html) |
-| API | [API REST]({{ site.github.url }}/it/pages/api-guide.it.html) per creare le tue app e integrazioni |
+| Tipi di dispositivo personalizzati | [Device template]({{ site.github.url }}/it/pages/custom-templates.it): trascina le capability per costruire il tuo tipo di dispositivo e generare il codice |
+| Automazioni | [Automazioni]({{ site.github.url }}/it/pages/automations.it) create con il drag and drop |
+| Notifiche push | Invia [notifiche push]({{ site.github.url }}/pages/device-templates/capabilities/push-notification) dal tuo dispositivo al tuo telefono |
+| Aggiornamenti OTA | [Aggiornamenti firmware over-the-air]({{ site.github.url }}/it/pages/ota.it) senza accesso fisico al dispositivo |
+| Controllo locale | L'app continua a controllare i tuoi dispositivi via Wi-Fi [quando internet non funziona]({{ site.github.url }}/it/pages/local-control.it) |
+| API | [API REST]({{ site.github.url }}/it/pages/api-guide.it) per creare le tue app e integrazioni |
 
-### Hardware supportato
+## Hardware supportato
 
 - **ESP8266** (NodeMCU, Wemos D1 mini, ESP-01 e altri)
 - **ESP32** (compresi ESP32-S3 e le videocamere ESP32)
@@ -34,7 +34,7 @@ Non devi gestire un server, aprire porte sul router o scrivere una skill Alexa.
 
 Sono disponibili SDK per Arduino (C++), ESP-IDF, MicroPython, Python e NodeJS. Vedi l'[elenco degli SDK]({{ site.github.url }}/).
 
-### Come funziona
+## Come funziona
 
 1. Crea un dispositivo nel [Portale Sinric Pro](https://portal.sinric.pro) e copia le sue credenziali.
 2. Aggiungi la libreria Sinric Pro al tuo sketch e carica il firmware sulla scheda.
@@ -61,23 +61,23 @@ void loop() {
 }
 ```
 
-La guida completa è in [Come controllare un ESP32 o ESP8266 con Alexa e Google Home]({{ site.github.url }}/it/pages/tutorials/general/esp32-esp8266-alexa-google-home.it.html).
+La guida completa è in [Come controllare un ESP32 o ESP8266 con Alexa e Google Home]({{ site.github.url }}/it/pages/tutorials/general/esp32-esp8266-alexa-google-home.it).
 
-### Prezzi
+## Prezzi
 
 - **Piano gratuito**: 3 dispositivi. Non serve la carta di credito.
 - **Piani a pagamento**: per dispositivo all'anno, oppure dispositivi illimitati a un prezzo annuale fisso.
 
-Vedi [Prezzi]({{ site.github.url }}/it/pages/pricing.it.html) per i prezzi aggiornati.
+Vedi [Prezzi]({{ site.github.url }}/it/pages/pricing.it) per i prezzi aggiornati.
 
-### Per prodotti e aziende
+## Per prodotti e aziende
 
-Se stai realizzando un prodotto da vendere, [Sinric Pro for Business]({{ site.github.url }}/it/pages/for-business.it.html) aggiunge provisioning dei dispositivi, gestione dei dispositivi e aggiornamenti OTA per le installazioni commerciali.
+Se stai realizzando un prodotto da vendere, [Sinric Pro for Business]({{ site.github.url }}/it/pages/for-business.it) aggiunge provisioning dei dispositivi, gestione dei dispositivi e aggiornamenti OTA per le installazioni commerciali.
 
-### Per iniziare
+## Per iniziare
 
 - [Crea un account gratuito](https://portal.sinric.pro/register)
-- [Installa la libreria Sinric Pro]({{ site.github.url }}/it/pages/tutorials/general/install-sinricpro-library.it.html)
-- [Tutorial di avvio rapido]({{ site.github.url }}/it/pages/quickstarts.it.html)
+- [Installa la libreria Sinric Pro]({{ site.github.url }}/it/pages/tutorials/general/install-sinricpro-library.it)
+- [Tutorial di avvio rapido]({{ site.github.url }}/it/pages/quickstarts.it)
 
 > Questo documento è open source. Hai trovato un errore di battitura? Crea una [issue](https://github.com/sinricpro/help-docs)

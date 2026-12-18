@@ -6,13 +6,13 @@ description: Connect an LM35, LM335 or LM34 temperature sensor to an ESP32 or ES
 
 In this section we’ll walk through creating a **Temperature Sensor** using **ESP32**, **ESP8266** and then view the temperature via **Alexa, Google Home or SmartThings**.
 
-### Prerequisites : 
+## Prerequisites : 
 
 1. ESP32, ESP8266 x 1.
 2. LM35, LM335 and LM34 x 1.
 3. Jumper Wires.
 
-### Quick introduction to Temperature Sensor
+## Quick introduction to Temperature Sensor
 
 The LM35/LM34 temperature sensors are a linear integrated circuit temperature sensor that works by measuring the voltage drop between the base and emitter of a diode-connected transistor. The voltage drop between the base and emitter of a diode-connected transistor decreases at a known rate as the temperature increases.  
 
@@ -22,7 +22,7 @@ The LM35/LM34 temperature sensors are a linear integrated circuit temperature se
 
 - LM335 provides temperature measurements in Kelvin (ºK)
 
-### LM35 vs LM335 vs LM34: what is the difference?
+## LM35 vs LM335 vs LM34: what is the difference?
 
 All three sensors output an analog voltage that rises by 10 mV per degree. They differ in the temperature scale, the supply voltage and how they are wired.
 
@@ -43,7 +43,7 @@ All three sensors output an analog voltage that rises by 10 mV per degree. They 
 
 The LM35 and LM34 need at least 4 V and 5 V, so power them from the **5V / VIN** pin, not from 3.3V.
 
-### LM35, LM34 and LM335 pinout
+## LM35, LM34 and LM335 pinout
 
 Hold the TO-92 package with the **flat side facing you and the legs pointing down**. From left to right:
 
@@ -53,7 +53,7 @@ Hold the TO-92 package with the **flat side facing you and the legs pointing dow
 | LM34 | +Vs (supply) | Vout | GND |
 | LM335 | ADJ (leave unconnected) | + (output) | − (GND) |
 
-### Converting the reading to a temperature
+## Converting the reading to a temperature
 
 ```c++
 // ADC_VREF_MV: ADC reference voltage in millivolts, ADC_RESOLUTION: 4096 on ESP32, 1024 on ESP8266
@@ -64,11 +64,11 @@ float lm34_fahrenheit = millivolts / 10.0;           // LM34
 float lm335_celsius   = (millivolts / 10.0) - 273.15; // LM335 (Kelvin to Celsius)
 ```
 
-### Wiring for LM35 or LM34 with ESP8266
+## Wiring for LM35 or LM34 with ESP8266
 
 ![Sinric Pro LM35 or LM34 wiring]({{ site.github.url }}/public/img/sinricpro_temperature_sensor_LM35-and-LM34_Wiring.png) 
 
-### Wiring for LM335 with ESP8266
+## Wiring for LM335 with ESP8266
 
 ![Sinric Pro LM335 wiring]({{ site.github.url }}/public/img/sinricpro_temperature_sensor_LM335_Wiring.png) 
 
@@ -122,7 +122,7 @@ void loop()
 [View this code on GitHub Gist](https://gist.github.com/kakopappa/35beffd648f962299c7df485b7f13124)
 
  
-### Step 1 : Create a new device in Sinric Pro
+## Step 1 : Create a new device in Sinric Pro
 
 * [Login](http://portal.sinric.pro) to your Sinric Pro account, go to **Devices** menu on your left and click **Add Device** button (On top left).
 * Enter the device name **Temperature Sensor**, description **My Temperature Sensor** and select the device type as **Temperature Sensor**.
@@ -143,15 +143,15 @@ You can set the threshold here to receive a push notification via the Sinric Pro
 
 * Copy the **Device Id**, **App Key** and **App Secret** ***Keep these values secure. DO NOT SHARE THEM ON PUBLIC FORUMS !***
 
-### Step 2 : Connect to Sinric Pro 
+## Step 2 : Connect to Sinric Pro 
 
-#### Step 2.1 Install Sinric Pro Library
+### Step 2.1 Install Sinric Pro Library
 
 ![Sinric Pro install SinricPro library]({{ site.github.url }}/public/img/sinricpro_arduinoIDE-library-manager.png)
  
 You can **generate the code** using **Zero Code** feature or write it by your self. If you do not have programming experice, we recommend to use Zero Code feature in the Portal to generate the code, download and flash.
 
-#### 2.2 Complete Code
+### 2.2 Complete Code
   
 
 ```cpp
@@ -307,16 +307,16 @@ Now you should be able to view the temperature via Sinric Pro App
 
 Please note that Google Home App shows the temperature sensor as a Thermostat due to Google Home limitations.
 
-### Troubleshooting
-1. Please refer to our [Troubleshooting]({{ site.github.url }}/pages/troubleshooting.html) page for more details.
+## Troubleshooting
+1. Please refer to our [Troubleshooting]({{ site.github.url }}/pages/troubleshooting) page for more details.
  
 
-### Related tutorials
+## Related tutorials
 
-- [How to control an ESP32 or ESP8266 with Alexa and Google Home]({{ site.github.url }}/pages/tutorials/general/esp32-esp8266-alexa-google-home.html)
-- [DHT11, DHT22, AM2302 temperature and humidity sensor]({{ site.github.url }}/pages/tutorials/temperature-sensors/DHTx_AMx_RHTx.html)
-- [DS18B20 temperature sensor]({{ site.github.url }}/pages/tutorials/temperature-sensors/DS18B20.html)
-- [BME280 temperature and humidity sensor]({{ site.github.url }}/pages/tutorials/temperature-sensors/BME280.html)
-- [BMP180 temperature sensor]({{ site.github.url }}/pages/tutorials/temperature-sensors/BMP180.html)
+- [How to control an ESP32 or ESP8266 with Alexa and Google Home]({{ site.github.url }}/pages/tutorials/general/esp32-esp8266-alexa-google-home)
+- [DHT11, DHT22, AM2302 temperature and humidity sensor]({{ site.github.url }}/pages/tutorials/temperature-sensors/DHTx_AMx_RHTx)
+- [DS18B20 temperature sensor]({{ site.github.url }}/pages/tutorials/temperature-sensors/DS18B20)
+- [BME280 temperature and humidity sensor]({{ site.github.url }}/pages/tutorials/temperature-sensors/BME280)
+- [BMP180 temperature sensor]({{ site.github.url }}/pages/tutorials/temperature-sensors/BMP180)
 
 > This document is open source. See a typo? Please create an [issue](https://github.com/sinricpro/help-docs)

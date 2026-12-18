@@ -380,14 +380,14 @@ void triggerVoiceAnnouncement() {
 ### Risoluzione dei problemi
 1. Google Home e SmartThings non sono supportati.
 
-2. Per maggiori dettagli consulta la nostra pagina [Risoluzione dei problemi]({{ site.github.url }}/it/pages/troubleshooting.it.html).
+2. Per maggiori dettagli consulta la nostra pagina [Risoluzione dei problemi]({{ site.github.url }}/it/pages/troubleshooting.it).
  
 
 ### Tutorial correlati
 
-- [Come controllare un ESP32 o ESP8266 con Alexa e Google Home]({{ site.github.url }}/it/pages/tutorials/general/esp32-esp8266-alexa-google-home.it.html)
-- [Sensore di qualità dell'aria MQ135]({{ site.github.url }}/it/pages/tutorials/air-quality-sensors/mq135.it.html)
-- [Sensore capacitivo di umidità del terreno (HW-390)]({{ site.github.url }}/it/pages/tutorials/custom-device-types/capacitive-soil-moisture-sensor/HW-390.it.html)
-- [Sensore di perdite d'acqua, allagamento e pioggia]({{ site.github.url }}/it/pages/tutorials/custom-device-types/water-sensor/flood-leak-rain-sensor.it.html)
+- [Come controllare un ESP32 o ESP8266 con Alexa e Google Home]({{ site.github.url }}/it/pages/tutorials/general/esp32-esp8266-alexa-google-home.it)
+- [Sensore di qualità dell'aria MQ135]({{ site.github.url }}/it/pages/tutorials/air-quality-sensors/mq135.it)
+- [Sensore capacitivo di umidità del terreno (HW-390)]({{ site.github.url }}/it/pages/tutorials/custom-device-types/capacitive-soil-moisture-sensor/HW-390.it)
+- [Sensore di perdite d'acqua, allagamento e pioggia]({{ site.github.url }}/it/pages/tutorials/custom-device-types/water-sensor/flood-leak-rain-sensor.it)
 
 > Questo documento è open source. Hai trovato un errore? Crea una [issue](https://github.com/sinricpro/help-docs)

@@ -8,7 +8,7 @@ description: Controle sua TV com Alexa e Google Home usando um módulo transcept
 
 Nesta seção vamos controlar sua TV usando um transceptor IR e depois usar voz para controlar a TV via **Alexa, Google Home ou SmartThings**.
 
-### Pré-requisitos:
+## Pré-requisitos:
 
 1. Transceptor IR ESP8285 ESP-01M x1.
 
@@ -16,7 +16,7 @@ Neste tutorial, usaremos o Transceptor IR ESP8285 ESP-01M, uma opção popular f
 
 ![Sinric Pro ir transceiver]({{ site.github.url }}/public/img/sinricpro-ir-transceiver-esp8285.png) 
 
-### Introdução rápida ao Transceptor IR ESP8285 ESP-01M
+## Introdução rápida ao Transceptor IR ESP8285 ESP-01M
 
 Um Módulo Transceptor WIFI Wireless Infravermelho ESP8285 é uma placa de circuito que combina duas funcionalidades:
 
@@ -28,7 +28,7 @@ Um Módulo Transceptor WIFI Wireless Infravermelho ESP8285 é uma placa de circu
 
 **Para Executar Firmware**: Remova o Jumper e reconecte o programador USB
 
-### Fiação
+## Fiação
 
 ![Sinric Pro ESP8285 ESP-01M IR transceiver wiring]({{ site.github.url }}/public/img/sinricpro-ir-transceiver-esp8285-wiring.png) 
 
@@ -42,7 +42,7 @@ Um Módulo Transceptor WIFI Wireless Infravermelho ESP8285 é uma placa de circu
 
 Antes de integrarmos com Sinric Pro, é importante verificar se o relé está conectado corretamente e você pode gravar sinais IR.
 
-### Passo 1: Gravando IR
+## Passo 1: Gravando IR
 
 1. Instalar [IRremoteESP8266](https://github.com/crankyoldgit/IRremoteESP8266)
 
@@ -73,7 +73,7 @@ Copie o array **rawData**
 ![record tv remote esp82266 arduino serial]({{ site.github.url }}/public/img/sinricpro-ir-transceiver-record-tv-remote-serial-arduino.png) 
 
 
-### Passo 2: Enviando IR
+## Passo 2: Enviando IR
 
 ```c++
 #include <Arduino.h>
@@ -103,7 +103,7 @@ void loop() {
 
 Quando o sketch enviar o sinal, a TV deve ligar ou desligar. Agora você pode repetir o processo para gravar outros botões como volume para cima, para baixo, mudo etc..
 
-### Passo 3: Criar um novo dispositivo de TV no Sinric Pro
+## Passo 3: Criar um novo dispositivo de TV no Sinric Pro
 
 * [Faça login](http://portal.sinric.pro) na sua conta Sinric Pro, vá ao menu **Dispositivos** à esquerda e clique no botão **Adicionar Dispositivo** (no canto superior esquerdo).
 
@@ -117,13 +117,13 @@ Quando o sketch enviar o sinal, a TV deve ligar ou desligar. Agora você pode re
 
 * Copie o **ID do Dispositivo**, **Chave do App** e **Segredo do App** ***Mantenha esses valores seguros. NÃO OS COMPARTILHE EM FÓRUNS PÚBLICOS!***
 
-### Passo 2: Programação
+## Passo 2: Programação
 
-#### 2.1 Instalar a Biblioteca Sinric Pro
+### 2.1 Instalar a Biblioteca Sinric Pro
 
 ![Sinric Pro install SinricPro library]({{ site.github.url }}/public/img/sinricpro_arduinoIDE-library-manager.png)
 
-#### 2.2 Código Completo
+### 2.2 Código Completo
 
 Agora podemos completar o sketch de TV SinricPro com os códigos IR.
 
@@ -251,8 +251,8 @@ void loop() {
 
 Agora você deve conseguir controlar a TV via App Sinric Pro, Google Home, Alexa também.
 
-### Solução de Problemas
-Consulte nossa página de [Solução de Problemas]({{ site.github.url }}/pt/pages/troubleshooting.pt.html) para possíveis soluções para seu problema.
+## Solução de Problemas
+Consulte nossa página de [Solução de Problemas]({{ site.github.url }}/pt/pages/troubleshooting.pt) para possíveis soluções para seu problema.
 
 
 > Este documento é código aberto. Viu um erro de digitação? Por favor, crie uma [issue](https://github.com/sinricpro/help-docs)

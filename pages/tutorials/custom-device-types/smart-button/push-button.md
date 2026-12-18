@@ -228,13 +228,13 @@ void loop() {
 ### Troubleshooting
 1. Smart Buttons are only supported in SinricPro app. Alexa, Google Home or SmartThings are not Supported.
 
-2. Please refer to our [Troubleshooting]({{ site.github.url }}/pages/troubleshooting.html) page for more details.
+2. Please refer to our [Troubleshooting]({{ site.github.url }}/pages/troubleshooting) page for more details.
  
 
 ### Related tutorials
 
-- [How to control an ESP32 or ESP8266 with Alexa and Google Home]({{ site.github.url }}/pages/tutorials/general/esp32-esp8266-alexa-google-home.html)
-- [Switch tutorial part 2: toggle the relay with a button]({{ site.github.url }}/pages/tutorials/switch/part-2.html)
-- [Device templates: build your own device type]({{ site.github.url }}/pages/custom-templates.html)
+- [How to control an ESP32 or ESP8266 with Alexa and Google Home]({{ site.github.url }}/pages/tutorials/general/esp32-esp8266-alexa-google-home)
+- [Switch tutorial part 2: toggle the relay with a button]({{ site.github.url }}/pages/tutorials/switch/part-2)
+- [Device templates: build your own device type]({{ site.github.url }}/pages/custom-templates)
 
 > This document is open source. See a typo? Please create an [issue](https://github.com/sinricpro/help-docs)

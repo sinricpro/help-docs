@@ -277,7 +277,7 @@ Avise se quiser adicionar mais dispositivos, agendamentos ou um retorno local pa
 
 ### Tutoriais relacionados
 
-- [Como controlar um ESP32 ou ESP8266 com Alexa e Google Home]({{ site.github.url }}/pt/pages/tutorials/general/esp32-esp8266-alexa-google-home.pt.html)
-- [Controle de TV com um transceptor IR]({{ site.github.url }}/pt/pages/tutorials/tv/ir-transceiver-esp8285.pt.html)
-- [Tutorial de Switch parte 1: ligar e desligar um relé]({{ site.github.url }}/pt/pages/tutorials/switch/part-1.pt.html)
+- [Como controlar um ESP32 ou ESP8266 com Alexa e Google Home]({{ site.github.url }}/pt/pages/tutorials/general/esp32-esp8266-alexa-google-home.pt)
+- [Controle de TV com um transceptor IR]({{ site.github.url }}/pt/pages/tutorials/tv/ir-transceiver-esp8285.pt)
+- [Tutorial de Switch parte 1: ligar e desligar um relé]({{ site.github.url }}/pt/pages/tutorials/switch/part-1.pt)
 

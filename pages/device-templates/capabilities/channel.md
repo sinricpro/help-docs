@@ -7,18 +7,18 @@ description: Channel capability for Sinric Pro device templates. Change or skip 
 
 The Channel capability in SinricPro device templates allows you to change or increment the channel for an entertainment or video device.
 
-#### Supports
+### Supports
  - [x]  Alexa
  - [x]  Google Home
  - [ ]  SmartThings
  - [x]  SinricPro Portal
  - [x]  SinricPro App
 
-### Alexa 
+## Alexa 
 
 This capabiliy is mapped to Alexa interface [ChannelController](https://developer.amazon.com/en-US/docs/alexa/device-apis/alexa-channelcontroller.html)
 
-#### Utterances
+### Utterances
 
 <!-- Alexa Language Tabs -->
 <div class="tab">
@@ -111,12 +111,12 @@ This capabiliy is mapped to Alexa interface [ChannelController](https://develope
     <p>Alexa, pon canal dos.</p>
 </div>
 
-### Google Home
+## Google Home
 
 This capability is mapped to Google Home [Channel](https://developers.home.google.com/cloud-to-cloud/traits/channel) trait
  
  
-#### Utterances
+### Utterances
 
 <!-- Google Home Language Tabs -->
 <div class="tab">

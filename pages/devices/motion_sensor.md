@@ -38,24 +38,24 @@ Now let's complete the setup process. To do that, you must update the sample ske
 - Copy the device's ID from Sinric -> Devices.
 
 
-#### Tutorial: 
+## Tutorial: 
 - Coming soon
 
-#### Sinric Pro C++ SDK: 
+## Sinric Pro C++ SDK: 
 Complete Arduino/ESP8266/ESP32 example is available [here]()
 
-#### Sinric Pro Python SDK: 
+## Sinric Pro Python SDK: 
 Complete Python example is available [here]() 
 
-#### Supported Sinrc Pro actions and events
+## Supported Sinrc Pro actions and events
 - [setPowerState](https://github.com/sinricpro/sample_messages/tree/master/01_PowerState)
 - [motionDetected](https://github.com/sinricpro/sample_messages/tree/master/10_Motion)
 
-#### Supported Alexa capabilities
+## Supported Alexa capabilities
 - [Alexa.PowerController](https://developer.amazon.com/docs/device-apis/alexa-powercontroller.html)
 - [Alexa.MotionSensor](https://developer.amazon.com/docs/device-apis/alexa-motionSensor.html)
 
-####  Supported Google Home Traits
+##  Supported Google Home Traits
 - Coming soon
 
 > This document is open source. See a typo? Please create an [issue](https://github.com/sinricpro/help-docs)

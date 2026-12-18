@@ -7,18 +7,18 @@ description: Brightness capability for Sinric Pro device templates. Control the 
 
 The Brightness capability in SinricPro device templates allows you to control the brightness of devices, such as light bulbs.
 
-#### Supports
+### Supports
  - [x]  Alexa
  - [x]  Google Home
  - [ ]  SmartThings
  - [x]  SinricPro Portal
  - [x]  SinricPro App
 
-### Alexa 
+## Alexa 
 
 This capabiliy is mapped to Alexa interface [BrightnessController](https://developer.amazon.com/en-US/docs/alexa/device-apis/alexa-brightnesscontroller.html)
 
-#### Utterances
+### Utterances
 
 <!-- Alexa Language Tabs -->
 <div class="tab">
@@ -90,11 +90,11 @@ This capabiliy is mapped to Alexa interface [BrightnessController](https://devel
     <p>Alexa, ajusta el brillo de las luces de la cocina al setenta y cinco.</p>
 </div>
 
-### Google Home
+## Google Home
 
 This capability is mapped to Google Home [Brightness](https://developers.home.google.com/cloud-to-cloud/traits/brightness) trait
 
-#### Utterances
+### Utterances
 
 <!-- Google Home Language Tabs -->
 <div class="tab">
@@ -312,11 +312,11 @@ This capability is mapped to Google Home [Brightness](https://developers.home.go
     <p>sätt ljuset på minsta värdet</p>
 </div>
 
-### Tutorials
+## Tutorials
 
-- ##### [YYAC-3S for ESP32]({{ site.github.url }}/pages/tutorials/dimmable-switch/YYAC-3S.html)
+- [YYAC-3S for ESP32]({{ site.github.url }}/pages/tutorials/dimmable-switch/YYAC-3S)
 
-- ##### [RobotDyn's AC Light dimmer module]({{ site.github.url }}/pages/tutorials/dimmable-switch/robotdyn-ac-light-dimmer.html)
+- [RobotDyn's AC Light dimmer module]({{ site.github.url }}/pages/tutorials/dimmable-switch/robotdyn-ac-light-dimmer)
 
 > This document is open source. See a typo? Please create an [issue](https://github.com/sinricpro/help-docs)
 

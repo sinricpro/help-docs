@@ -8,7 +8,7 @@ description: Controlla la tua TV con Alexa e Google Home usando un modulo ricetr
 
 In questa sezione vedremo come controllare la tua TV con un ricetrasmettitore IR e come comandarla poi con la voce tramite **Alexa, Google Home o SmartThings**.
 
-### Prerequisiti : 
+## Prerequisiti : 
 
 1. Ricetrasmettitore IR ESP8285 ESP-01M x1. 
 
@@ -16,7 +16,7 @@ In questo tutorial useremo il ricetrasmettitore IR ESP8285 ESP-01M, un modulo mo
 
 ![Sinric Pro ir transceiver]({{ site.github.url }}/public/img/sinricpro-ir-transceiver-esp8285.png) 
 
-### Breve introduzione al ricetrasmettitore IR ESP8285 ESP-01M
+## Breve introduzione al ricetrasmettitore IR ESP8285 ESP-01M
 
 Un modulo ricetrasmettitore WIFI wireless a infrarossi ESP8285 è una scheda che riunisce due funzioni:
 
@@ -28,7 +28,7 @@ Un modulo ricetrasmettitore WIFI wireless a infrarossi ESP8285 è una scheda che
 
 **Per eseguire il firmware** : rimuovi il jumper e ricollega il programmatore USB
 
-### Cablaggio
+## Cablaggio
 
 ![Sinric Pro ESP8285 ESP-01M IR transceiver wiring]({{ site.github.url }}/public/img/sinricpro-ir-transceiver-esp8285-wiring.png) 
 
@@ -42,7 +42,7 @@ Un modulo ricetrasmettitore WIFI wireless a infrarossi ESP8285 è una scheda che
 
 Prima di passare all'integrazione con Sinric Pro, è importante verificare che il relè sia cablato correttamente e che tu riesca a registrare i segnali IR. 
 
-### Passo 1: Registrare i segnali IR
+## Passo 1: Registrare i segnali IR
 
 1. Installa [IRremoteESP8266](https://github.com/crankyoldgit/IRremoteESP8266) 
 
@@ -73,7 +73,7 @@ Copia l'array **rawData**
 ![record tv remote esp82266 arduino serial]({{ site.github.url }}/public/img/sinricpro-ir-transceiver-record-tv-remote-serial-arduino.png) 
 
 
-### Passo 2: Inviare i segnali IR
+## Passo 2: Inviare i segnali IR
 
 ```c++
 #include <Arduino.h>
@@ -103,7 +103,7 @@ void loop() {
 
 Quando lo sketch invia il segnale, la TV dovrebbe accendersi o spegnersi. Ora puoi ripetere la procedura per registrare altri tasti, come volume su, volume giù, muto ecc.
 
-### Passo 3 : Crea un nuovo dispositivo TV in Sinric Pro
+## Passo 3 : Crea un nuovo dispositivo TV in Sinric Pro
 
 * [Accedi](http://portal.sinric.pro) al tuo account Sinric Pro, apri il menu **Devices** a sinistra e fai clic sul pulsante **Add Device** (in alto a sinistra).
 
@@ -117,13 +117,13 @@ Quando lo sketch invia il segnale, la TV dovrebbe accendersi o spegnersi. Ora pu
 
 * Copia **Device Id**, **App Key** e **App Secret** ***Tieni questi valori al sicuro. NON CONDIVIDERLI SU FORUM PUBBLICI !***
 
-### Passo 2 : Scrittura del codice 
+## Passo 2 : Scrittura del codice 
 
-#### 2.1 Installa la libreria Sinric Pro
+### 2.1 Installa la libreria Sinric Pro
 
 ![Sinric Pro install SinricPro library]({{ site.github.url }}/public/img/sinricpro_arduinoIDE-library-manager.png)
 
-#### 2.2 Codice completo
+### 2.2 Codice completo
 
 Ora possiamo completare lo sketch SinricPro per la TV con i codici IR.
 
@@ -251,13 +251,13 @@ void loop() {
 
 Ora dovresti riuscire a controllare la TV anche tramite l'app Sinric Pro, Google Home e Alexa.
 
-### Risoluzione dei problemi
-Consulta la nostra pagina [Risoluzione dei problemi]({{ site.github.url }}/it/pages/troubleshooting.it.html) per trovare possibili soluzioni al tuo problema.
+## Risoluzione dei problemi
+Consulta la nostra pagina [Risoluzione dei problemi]({{ site.github.url }}/it/pages/troubleshooting.it) per trovare possibili soluzioni al tuo problema.
 
-### Tutorial correlati
+## Tutorial correlati
 
-- [Come controllare un ESP32 o ESP8266 con Alexa e Google Home]({{ site.github.url }}/it/pages/tutorials/general/esp32-esp8266-alexa-google-home.it.html)
-- [Dispositivi RF a 433MHz con un trasmettitore RF]({{ site.github.url }}/it/pages/tutorials/general/rf-transmitter-with-sinricpro.it.html)
-- [Tutorial Switch parte 1: accendere e spegnere un relè]({{ site.github.url }}/it/pages/tutorials/switch/part-1.it.html)
+- [Come controllare un ESP32 o ESP8266 con Alexa e Google Home]({{ site.github.url }}/it/pages/tutorials/general/esp32-esp8266-alexa-google-home.it)
+- [Dispositivi RF a 433MHz con un trasmettitore RF]({{ site.github.url }}/it/pages/tutorials/general/rf-transmitter-with-sinricpro.it)
+- [Tutorial Switch parte 1: accendere e spegnere un relè]({{ site.github.url }}/it/pages/tutorials/switch/part-1.it)
 
 > Questo documento è open source. Hai trovato un errore di battitura? Crea una [issue](https://github.com/sinricpro/help-docs)

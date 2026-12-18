@@ -7,7 +7,7 @@ description: Controla una tira LED RGB 5050 con un ESP32 o ESP8266 mediante Alex
 
 En esta sección vamos a crear una tira de luz LED con un **ESP32** o **ESP8266** para después controlarla con **Amazon Alexa, Google Home o SmartThings**.
 
-### Requisitos previos : 
+## Requisitos previos : 
 
 1. ESP32, ESP8266 x 1.
 2. MOSFET IRF540N, MOSFET STP16nF06L, transistor NPN S8050 o transistor NPN BC337 x 3 
@@ -18,7 +18,7 @@ En este tutorial vamos a usar transistores NPN BC337.
 
 ![Sinric Pro light strip 5050 wiring]({{ site.github.url }}/public/img/sinric_pro_light_5050-led-strip-wiring.jpg) 
 
-### Breve introducción a las tiras LED 5050
+## Breve introducción a las tiras LED 5050
 Las tiras LED 5050 son un tipo de tira LED formada por LED individuales agrupados en conjuntos de tres. Cada conjunto de tres LED se conoce como píxel. Los píxeles están dispuestos en una tira larga y delgada que se puede cortar a la medida que necesites. Las tiras LED 5050 están disponibles en varios colores, como rojo, verde, azul, blanco y amarillo. También se pueden comprar con distintos niveles de brillo. Las tiras LED 5050 son tiras LED económicas que se parecen a las tiras Neopixel, más caras. Sin embargo, los LED de las tiras 5050 no se pueden controlar individualmente. Esto significa que solo puedes usar un color a la vez para toda la tira.
 
 
@@ -32,7 +32,7 @@ Esta tabla resume las principales diferencias entre las tiras LED 5050 y las tir
 | Animaciones|    Limitadas a animaciones comunes, como el cambio de color y la atenuación  | Son posibles animaciones complejas con LED individuales
  
 
-### Pinout de la tira LED RGB 5050
+## Pinout de la tira LED RGB 5050
 
 Una tira RGB 5050 estándar (no direccionable) tiene **4 contactos**: un contacto positivo compartido y un contacto por cada color.
 
@@ -48,7 +48,7 @@ Una tira RGB 5050 estándar (no direccionable) tiene **4 contactos**: un contact
 - Comprueba la tensión impresa en la tira. Las tiras de 5V y de 12V tienen el mismo aspecto.
 - "5050" es el tamaño del encapsulado de cada LED: 5.0 mm x 5.0 mm. Cada encapsulado contiene un LED rojo, uno verde y uno azul.
 
-### Cableado
+## Cableado
 
 ![Sinric Pro light strip 5050 wiring]({{ site.github.url }}/public/img/sinric_pro_light_5050-led-strip.png) 
 ![Sinric Pro light strip 5050 wiring]({{ site.github.url }}/public/img/sinric_pro_light_5050-led-strip-wiring-without-strip.jpg) 
@@ -173,7 +173,7 @@ La tira LED cambiará de color de esta forma:
 </video>
 
  
-### Paso 1 : Crea un dispositivo nuevo en Sinric Pro
+## Paso 1 : Crea un dispositivo nuevo en Sinric Pro
 
 * [Inicia sesión](http://portal.sinric.pro) en tu cuenta de Sinric Pro, abre el menú **Devices** a la izquierda y haz clic en el botón **Add Device** (arriba a la izquierda).
 * Escribe el nombre del dispositivo **LED strip**, la descripción **My LED strip** y selecciona el tipo de dispositivo **Smart Light Bulb**.
@@ -190,13 +190,13 @@ La tira LED cambiará de color de esta forma:
 
 * Copia **Device Id**, **App Key** y **App Secret** ***Mantén estos valores seguros. ¡NO LOS COMPARTAS EN FOROS PÚBLICOS!***
 
-### Paso 2 : Conéctate a Sinric Pro 
+## Paso 2 : Conéctate a Sinric Pro 
 
-#### Paso 2.1 Instala la librería Sinric Pro
+### Paso 2.1 Instala la librería Sinric Pro
 
 ![Sinric Pro install SinricPro library]({{ site.github.url }}/public/img/sinricpro_arduinoIDE-library-manager.png)
 
-#### 2.2 Código completo
+### 2.2 Código completo
   
 
 ```cpp
@@ -395,19 +395,19 @@ Ahora también deberías poder controlarla con Alexa, GoogleHome y SmartThings.
  
 
 
-### Solución de problemas
+## Solución de problemas
 
 1. Usa una fuente de alimentación que pueda suministrar suficiente corriente para la tira LED. Las tiras LED pueden consumir mucha corriente, así que es importante usar una fuente de alimentación capaz de cubrir las necesidades de la tira.
 
-2. Consulta nuestra página de [Solución de problemas]({{ site.github.url }}/es/pages/troubleshooting.es.html) para más detalles.
+2. Consulta nuestra página de [Solución de problemas]({{ site.github.url }}/es/pages/troubleshooting.es) para más detalles.
 
  
 
-### Tutoriales relacionados
+## Tutoriales relacionados
 
-- [Cómo controlar un ESP32 o ESP8266 con Alexa y Google Home]({{ site.github.url }}/es/pages/tutorials/general/esp32-esp8266-alexa-google-home.es.html)
-- [Interruptor regulable con un dimmer de luz AC RobotDyn]({{ site.github.url }}/es/pages/tutorials/dimmable-switch/robotdyn-ac-light-dimmer.es.html)
-- [Interruptor regulable con un módulo YYAC-3S]({{ site.github.url }}/es/pages/tutorials/dimmable-switch/YYAC-3S.es.html)
-- [Tutorial del interruptor, parte 1: encender y apagar un relé]({{ site.github.url }}/es/pages/tutorials/switch/part-1.es.html)
+- [Cómo controlar un ESP32 o ESP8266 con Alexa y Google Home]({{ site.github.url }}/es/pages/tutorials/general/esp32-esp8266-alexa-google-home.es)
+- [Interruptor regulable con un dimmer de luz AC RobotDyn]({{ site.github.url }}/es/pages/tutorials/dimmable-switch/robotdyn-ac-light-dimmer.es)
+- [Interruptor regulable con un módulo YYAC-3S]({{ site.github.url }}/es/pages/tutorials/dimmable-switch/YYAC-3S.es)
+- [Tutorial del interruptor, parte 1: encender y apagar un relé]({{ site.github.url }}/es/pages/tutorials/switch/part-1.es)
 
 > Este documento es de código abierto. ¿Has visto una errata? Crea una [issue](https://github.com/sinricpro/help-docs)

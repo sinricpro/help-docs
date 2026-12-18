@@ -6,14 +6,14 @@ youtubeId: FxtsQuC9mn8
 description: Configure atualizações de firmware over-the-air (OTA) para ESP32 e ESP8266 com o Sinric Pro e atualize seus dispositivos remotamente.
 ---
 
-### Introdução 
+## Introdução 
 
 Atualizações OTA (Over-the-Air) permitem que você carregue novo firmware em seu módulo remotamente, eliminando a necessidade de conectá-lo ao seu PC. Esta capacidade é particularmente valiosa quando o acesso físico ao módulo ESP é restrito ou inconveniente.
 
 
 
 
-### Como fazer uma Atualização OTA
+## Como fazer uma Atualização OTA
 
 1. [Faça login](http://portal.sinric.pro) na sua conta Sinric Pro.
 
@@ -39,4 +39,4 @@ Você pode encontrar o código de exemplo completo aqui:
 
 {% include youtubePlayer.html id=page.youtubeId %}
 
-Se você está procurando por Atualização OTA WiFi local [aqui]({{ site.github.url }}/pt/pages/ota-updates/local-wifi-ota-update.pt.html)
+Se você está procurando por Atualização OTA WiFi local [aqui]({{ site.github.url }}/pt/pages/ota-updates/local-wifi-ota-update.pt)

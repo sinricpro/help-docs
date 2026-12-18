@@ -6,23 +6,23 @@ youtubeId: QJVbSPSztwY
 description: Erstelle in Sinric Pro mit Gerätevorlagen deinen eigenen Gerätetyp. Fähigkeiten per Drag-and-drop zusammenstellen und den Code für ESP32 und ESP8266 erzeugen.
 ---
 
-### Einführung 
+## Einführung 
 
 Mit Gerätevorlagen (Device Templates) kannst du in SinricPro deinen eigenen Gerätetyp erstellen, indem du per Drag-and-drop die Fähigkeiten zusammenstellst, die die Funktionen deines IoT-Geräts beschreiben. Sie dienen als Baupläne für benutzerdefinierte Gerätetypen in SinricPro. Du kannst deinen eigenen Gerätetyp aus den folgenden Fähigkeiten zusammenstellen.
 
 | Fähigkeiten | | |
 |----------|----------|----------|
-| [Brightness]({{ site.github.url }}/pages/device-templates/capabilities/brightness.html) | [Channel]({{ site.github.url }}/pages/device-templates/capabilities/channel.html) | [Color]({{ site.github.url }}/pages/device-templates/capabilities/color.html) |
-| [Color Temperature]({{ site.github.url }}/pages/device-templates/capabilities/color-temperature.html) | [Contact Sensor]({{ site.github.url }}/pages/device-templates/capabilities/contact-sensor.html) | [Doorbell]({{ site.github.url }}/pages/device-templates/capabilities/doorbell.html) |
-| [Equalizer]({{ site.github.url }}/pages/device-templates/capabilities/equalizer.html) | [Input Control]({{ site.github.url }}/pages/device-templates/capabilities/input-control.html) | [Lock]({{ site.github.url }}/pages/device-templates/capabilities/lock.html) |
-| [Media Control]({{ site.github.url }}/pages/device-templates/capabilities/media-control.html) | [Mode]({{ site.github.url }}/pages/device-templates/capabilities/mode.html) | [Motion Sensor]({{ site.github.url }}/pages/device-templates/capabilities/motion-sensor.html) |
-| [Open Close]({{ site.github.url }}/pages/device-templates/capabilities/open-close.html) | [Percentage]({{ site.github.url }}/pages/device-templates/capabilities/percentage.html) | [Power]({{ site.github.url }}/pages/device-templates/capabilities/power.html) |
-| [Power Level]({{ site.github.url }}/pages/device-templates/capabilities/power-level.html) | [Push Notification]({{ site.github.url }}/pages/device-templates/capabilities/push-notification.html) | [Range]({{ site.github.url }}/pages/device-templates/capabilities/range.html) |
-| [Setting]({{ site.github.url }}/pages/device-templates/capabilities/setting.html) | [Smart Button]({{ site.github.url }}/pages/device-templates/capabilities/smart-button.html) | [Start Stop]({{ site.github.url }}/pages/device-templates/capabilities/start-stop.html) |
-| [Temperature Sensor]({{ site.github.url }}/pages/device-templates/capabilities/temperature-sensor.html) | [Thermostat]({{ site.github.url }}/pages/device-templates/capabilities/thermostat.html) | [Toggle]({{ site.github.url }}/pages/device-templates/capabilities/toggle.html) |
-| [Volume]({{ site.github.url }}/pages/device-templates/capabilities/volume.html) | | |
+| [Brightness]({{ site.github.url }}/pages/device-templates/capabilities/brightness) | [Channel]({{ site.github.url }}/pages/device-templates/capabilities/channel) | [Color]({{ site.github.url }}/pages/device-templates/capabilities/color) |
+| [Color Temperature]({{ site.github.url }}/pages/device-templates/capabilities/color-temperature) | [Contact Sensor]({{ site.github.url }}/pages/device-templates/capabilities/contact-sensor) | [Doorbell]({{ site.github.url }}/pages/device-templates/capabilities/doorbell) |
+| [Equalizer]({{ site.github.url }}/pages/device-templates/capabilities/equalizer) | [Input Control]({{ site.github.url }}/pages/device-templates/capabilities/input-control) | [Lock]({{ site.github.url }}/pages/device-templates/capabilities/lock) |
+| [Media Control]({{ site.github.url }}/pages/device-templates/capabilities/media-control) | [Mode]({{ site.github.url }}/pages/device-templates/capabilities/mode) | [Motion Sensor]({{ site.github.url }}/pages/device-templates/capabilities/motion-sensor) |
+| [Open Close]({{ site.github.url }}/pages/device-templates/capabilities/open-close) | [Percentage]({{ site.github.url }}/pages/device-templates/capabilities/percentage) | [Power]({{ site.github.url }}/pages/device-templates/capabilities/power) |
+| [Power Level]({{ site.github.url }}/pages/device-templates/capabilities/power-level) | [Push Notification]({{ site.github.url }}/pages/device-templates/capabilities/push-notification) | [Range]({{ site.github.url }}/pages/device-templates/capabilities/range) |
+| [Setting]({{ site.github.url }}/pages/device-templates/capabilities/setting) | [Smart Button]({{ site.github.url }}/pages/device-templates/capabilities/smart-button) | [Start Stop]({{ site.github.url }}/pages/device-templates/capabilities/start-stop) |
+| [Temperature Sensor]({{ site.github.url }}/pages/device-templates/capabilities/temperature-sensor) | [Thermostat]({{ site.github.url }}/pages/device-templates/capabilities/thermostat) | [Toggle]({{ site.github.url }}/pages/device-templates/capabilities/toggle) |
+| [Volume]({{ site.github.url }}/pages/device-templates/capabilities/volume) | | |
 
-### Einschränkungen
+## Einschränkungen
 Wie viele Fähigkeiten du hinzufügen kannst, hängt von der Gesamtzahl deiner Lizenzen ab. Mit jeder Lizenz kannst du deinem benutzerdefinierten Gerätetyp eine Fähigkeit hinzufügen.
 
 Bei der Registrierung enthält dein erstes Abonnement 3 Geräte, du kannst also 3 Fähigkeiten hinzufügen.
@@ -31,13 +31,13 @@ Mit einem weiteren Abonnement für 1 Gerät kommst du auf 5 Geräte und kannst 5
 
 Um mehr Fähigkeiten nutzen zu können, kaufst du einfach zusätzliche Gerätelizenzen.
 
-### Wie erstellt man einen benutzerdefinierten Gerätetyp? 
+## Wie erstellt man einen benutzerdefinierten Gerätetyp? 
 
 Wir erstellen einen benutzerdefinierten Gerätetyp namens **Washing Machine** (Waschmaschine), legen verschiedene Waschmodi wie *Hot, Warm und Cold* fest, erzeugen den Code dafür und steuern das Gerät mit Amazon Alexa und Google Home.
 
-##### Weitere Tutorials: [Bodenfeuchte]({{ site.github.url }}/de/pages/tutorials/custom-device-types/capacitive-soil-moisture-sensor/HW-390.de.html), [Wasserstandsanzeige]({{ site.github.url }}/de/pages/tutorials/custom-device-types/ultrasonic-sensor/HC-SR04.de.html), [Wassersensor]({{ site.github.url }}/de/pages/tutorials/custom-device-types/water-sensor/flood-leak-rain-sensor.de.html), [Luftqualitätssensor: MQ135]({{ site.github.url }}/de/pages/tutorials/air-quality-sensors/mq135.de.html), [Gassensor]({{ site.github.url }}/de/pages/tutorials/custom-device-types/alcohol-sensor/MQ-3.de.html)
+#### Weitere Tutorials: [Bodenfeuchte]({{ site.github.url }}/de/pages/tutorials/custom-device-types/capacitive-soil-moisture-sensor/HW-390.de), [Wasserstandsanzeige]({{ site.github.url }}/de/pages/tutorials/custom-device-types/ultrasonic-sensor/HC-SR04.de), [Wassersensor]({{ site.github.url }}/de/pages/tutorials/custom-device-types/water-sensor/flood-leak-rain-sensor.de), [Luftqualitätssensor: MQ135]({{ site.github.url }}/de/pages/tutorials/air-quality-sensors/mq135.de), [Gassensor]({{ site.github.url }}/de/pages/tutorials/custom-device-types/alcohol-sensor/MQ-3.de)
 
-### Schritt 1: Gerätevorlage „Washing Machine“ erstellen
+## Schritt 1: Gerätevorlage „Washing Machine“ erstellen
 
 * [Melde dich](http://portal.sinric.pro) bei deinem Sinric Pro Konto an.
 
@@ -83,7 +83,7 @@ Wir erstellen einen benutzerdefinierten Gerätetyp namens **Washing Machine** (W
 ![Sinric Pro device capabilities]({{ site.github.url }}/public/img/create-device-template.gif)
 
    
-### Schritt 2: Gerät „Washing Machine“ anlegen
+## Schritt 2: Gerät „Washing Machine“ anlegen
 
 Jetzt legen wir aus der zuvor erstellten Gerätevorlage ein Gerät an.
 
@@ -103,7 +103,7 @@ Jetzt legen wir aus der zuvor erstellten Gerätevorlage ein Gerät an.
 
 ![Sinric Pro create a device from template]({{ site.github.url }}/public/img/sinric-pro-create-device-from-template.png)
 
-### Schritt 3: Code für das Gerät „Washing Machine“ erzeugen
+## Schritt 3: Code für das Gerät „Washing Machine“ erzeugen
 
 ![Sinric Pro code generator]({{ site.github.url }}/public/img/sinric-pro-generate-code.png)
 
@@ -118,7 +118,7 @@ neueste Version des Sinric Pro SDK (v2.9.0) verwendest. Sonst treten in deiner I
  
 Wenn du in Alexa oder Google nach Geräten suchst, wird das Gerät Washing Machine angezeigt
 
-### Schritt 4: Sprachansagen!
+## Schritt 4: Sprachansagen!
 
 ✅ So funktioniert es:
 

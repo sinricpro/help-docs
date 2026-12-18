@@ -9,7 +9,7 @@ The Open-Close capability in SinricPro device templates supports devices that ca
 ![Sinric Pro Device Template Start Stop]({{ site.github.url }}/public/img/device-templates-open-close.png)
 
 
-#### Supports
+### Supports
 
 - [ ] Alexa
 - [x] Google Home
@@ -17,15 +17,15 @@ The Open-Close capability in SinricPro device templates supports devices that ca
 - [x] SinricPro Portal
 - [x] SinricPro App
 
-### Alexa
+## Alexa
 
 Not Supported 
 
-### Google Home
+## Google Home
 
 This capability is mapped to Google Home [OpenClose](https://developers.home.google.com/cloud-to-cloud/traits/openclose) trait
 
-#### Utterances
+### Utterances
 
 <!-- Google Home Language Tabs -->
 <div class="tab">

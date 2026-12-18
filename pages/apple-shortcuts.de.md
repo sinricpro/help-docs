@@ -5,15 +5,15 @@ lang: de
 description: Erstelle einen Apple Kurzbefehl, der ein Relais an einem ESP32, ESP8266 oder Raspberry Pi über die Sinric Pro API ein- und ausschaltet.
 ---
 
-### Einführung 
+## Einführung 
 
 In diesem Tutorial erstellen wir einen Apple Kurzbefehl, der ein Relais an einem ESP8266, ESP32 oder Raspberry Pi über die Sinric Pro API ein- und ausschaltet. 
 
-### Voraussetzungen: 
+## Voraussetzungen: 
 
 Arbeite zuerst das [Tutorial - Relais ein- und ausschalten](https://help.sinric.pro/pages/tutorials/switch/part-1) durch. Dort lernst du, wie du deinen ESP oder Pi mit Sinric Pro verbindest.
 
-####  Schritt 1: Neuen API-Schlüssel in Sinric Pro erstellen
+###  Schritt 1: Neuen API-Schlüssel in Sinric Pro erstellen
 
 Melde dich im [Sinric Portal](https://portal.sinric.pro) an, wähle **Credentials**, klicke auf **New API Key**, dann auf **save** und kopiere den neu erstellten API-Schlüssel mit **Copy**
 
@@ -28,7 +28,7 @@ curl --location --request POST 'https://apple.sinric.pro/v1/shortcuts/actions' \
 ```
  
 
-####  Schritt 2: Apple Kurzbefehl erstellen
+###  Schritt 2: Apple Kurzbefehl erstellen
 
 1. Erstelle einen neuen Kurzbefehl und füge die Aktion „Inhalte von URL abrufen“ hinzu.
 2. Trage im Feld „URL“ die URL ein: `https://apple.sinric.pro/v1/shortcuts/actions`
@@ -48,7 +48,7 @@ Tippe unten auf die Wiedergabetaste, um die Anfrage zu testen!
  
 Jetzt kannst du deinen ESP8266, ESP32 oder Raspberry Pi per Apple Kurzbefehl vom Home-Bildschirm aus steuern.
 
-####  Weitere Beispiele
+###  Weitere Beispiele
 
 Ein- oder ausschalten:
 

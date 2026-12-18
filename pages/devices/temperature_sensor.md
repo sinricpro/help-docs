@@ -35,26 +35,26 @@ Now let's complete the setup process. To do that, you must update the sample ske
 - Copy the selected App key and App Secret in the Step 5 above.
 - Copy the device's ID from Sinric -> Devices.
 
-#### Tutorial
+## Tutorial
 - Coming soon
 
-#### Sinric Pro C++ SDK: 
+## Sinric Pro C++ SDK: 
 Complete Arduino/ESP8266/ESP32 example is available [here]()
 
-#### Sinric Pro Python SDK: 
+## Sinric Pro Python SDK: 
 Complete Python example is available [here]() 
 
 Handle following actions **setPowerState, setContactState**  in your IOT module if you are not using any of the SDKs we have built.
 
-#### Supported Sinrc Pro actions
+## Supported Sinrc Pro actions
 - [setPowerState](https://github.com/sinricpro/sample_messages/blob/master/01_PowerState/01_setPowerState/)
 - [currentTemperature](https://github.com/sinricpro/sample_messages/tree/master/07_Temperature/03_currentTemperature)
 
-#### Supported Alexa capabilities
+## Supported Alexa capabilities
 - [Alexa.PowerController](https://developer.amazon.com/docs/device-apis/alexa-powercontroller.html)
 - [Alexa.ContactSensor](https://developer.amazon.com/docs/device-apis/alexa-contactsensor.html) 
 
-####  Supported Google Home Traits
+##  Supported Google Home Traits
 - Coming soon
 
 > This document is open source. See a typo? Please create an [issue](https://github.com/sinricpro/help-docs)

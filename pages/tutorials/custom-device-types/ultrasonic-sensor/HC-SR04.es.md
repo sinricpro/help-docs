@@ -757,13 +757,13 @@ Eso es todo.
 ### Solución de problemas
 1. Google Home y SmartThings no son compatibles.
 
-2. Consulta nuestra página [Troubleshooting]({{ site.github.url }}/es/pages/troubleshooting.es.html) para más detalles.
+2. Consulta nuestra página [Troubleshooting]({{ site.github.url }}/es/pages/troubleshooting.es) para más detalles.
  
 
 ### Tutoriales relacionados
 
-- [Cómo controlar un ESP32 o ESP8266 con Alexa y Google Home]({{ site.github.url }}/es/pages/tutorials/general/esp32-esp8266-alexa-google-home.es.html)
-- [Sensor de fugas de agua, inundación y lluvia]({{ site.github.url }}/es/pages/tutorials/custom-device-types/water-sensor/flood-leak-rain-sensor.es.html)
-- [Sensor capacitivo de humedad del suelo (HW-390)]({{ site.github.url }}/es/pages/tutorials/custom-device-types/capacitive-soil-moisture-sensor/HW-390.es.html)
+- [Cómo controlar un ESP32 o ESP8266 con Alexa y Google Home]({{ site.github.url }}/es/pages/tutorials/general/esp32-esp8266-alexa-google-home.es)
+- [Sensor de fugas de agua, inundación y lluvia]({{ site.github.url }}/es/pages/tutorials/custom-device-types/water-sensor/flood-leak-rain-sensor.es)
+- [Sensor capacitivo de humedad del suelo (HW-390)]({{ site.github.url }}/es/pages/tutorials/custom-device-types/capacitive-soil-moisture-sensor/HW-390.es)
 
 > Este documento es de código abierto. ¿Has visto una errata? Por favor, crea un [issue](https://github.com/sinricpro/help-docs)

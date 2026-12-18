@@ -9,7 +9,7 @@ In this part, we'll guide you on building a battery powered **Capacitive Soil Mo
 Please complete the [Capacitive Soil Moisture Sensor](https://help.sinric.pro/pages/tutorials/custom-device-types/capacitive-soil-moisture-sensor/HW-390.html) to understand how to setup the soil moisture sensor with Sinric Pro.
 
 
-#### Complete Code
+### Complete Code
 
 ```cpp
 /*
@@ -173,14 +173,14 @@ void loop() {
 [View this code on GitHub Gist](https://gist.github.com/kakopappa/b9c2869a449420824fa66522db1bb6f6)
 
 
-### Troubleshooting
-1. Please refer to our [Troubleshooting]({{ site.github.url }}/pages/troubleshooting.html) page for more details.
+## Troubleshooting
+1. Please refer to our [Troubleshooting]({{ site.github.url }}/pages/troubleshooting) page for more details.
  
 
-### Related tutorials
+## Related tutorials
 
-- [How to control an ESP32 or ESP8266 with Alexa and Google Home]({{ site.github.url }}/pages/tutorials/general/esp32-esp8266-alexa-google-home.html)
-- [Capacitive soil moisture sensor (HW-390)]({{ site.github.url }}/pages/tutorials/custom-device-types/capacitive-soil-moisture-sensor/HW-390.html)
-- [Water tank level with an HC-SR04 ultrasonic sensor]({{ site.github.url }}/pages/tutorials/custom-device-types/ultrasonic-sensor/HC-SR04.html)
+- [How to control an ESP32 or ESP8266 with Alexa and Google Home]({{ site.github.url }}/pages/tutorials/general/esp32-esp8266-alexa-google-home)
+- [Capacitive soil moisture sensor (HW-390)]({{ site.github.url }}/pages/tutorials/custom-device-types/capacitive-soil-moisture-sensor/HW-390)
+- [Water tank level with an HC-SR04 ultrasonic sensor]({{ site.github.url }}/pages/tutorials/custom-device-types/ultrasonic-sensor/HC-SR04)
 
 > This document is open source. See a typo? Please create an [issue](https://github.com/sinricpro/help-docs)

@@ -5,7 +5,7 @@ lang: it
 description: Che cos'è un modulo in Sinric Pro e come una sola scheda ESP32 o ESP8266 può ospitare più dispositivi.
 ---
 
-### Introduzione 
+## Introduzione 
 
 In SinricPro un modulo è un'unità fisica autonoma, ad esempio una scheda di sviluppo ESP32. I moduli sono pensati per svolgere diversi compiti, soprattutto legati alla connettività e alla comunicazione, come stabilire e mantenere le connessioni WiFi. **Un singolo modulo può ospitare uno o più dispositivi virtuali SinricPro**.
 

@@ -7,7 +7,7 @@ description: Baue einen dimmbaren Schalter mit einem ESP32 und einem YYAC-3S AC-
 
 In diesem Abschnitt bauen wir einen **dimmbaren Schalter** mit dem **ESP32** und steuern anschließend die Helligkeit über **Amazon Alexa, Google Home oder SmartThings**.
 
-### Voraussetzungen : 
+## Voraussetzungen : 
 
 1. ESP32.
 2. YYAC-3S.
@@ -17,12 +17,12 @@ In diesem Abschnitt bauen wir einen **dimmbaren Schalter** mit dem **ESP32** und
 
 **Nicht alle Glühlampen sind dimmbar.** Prüfe das Etikett des Herstellers, um festzustellen, ob die Lampe dimmbar ist.
 
-### Kurze Einführung zum YYAC-3S
+## Kurze Einführung zum YYAC-3S
 
 Das YYAC-3S-Modul kann verwendet werden, um die AC-Stromversorgung per PWM von einem Arduino, ESP8266, ESP32 oder Pico W zu steuern. Es lässt sich zur Drehzahlregelung von AC-Motoren und zur Helligkeitssteuerung dimmbarer Glühlampen einsetzen. Die Schaltung besteht aus einem Thyristor (SCR) und einem Optokoppler auf der Eingangsseite. Das verhindert einen Rückfluss von Strom zum MCU und trennt ihn zudem von Masse, was die Nutzung sicher macht. Das Modul unterstützt einen PWM-Eingang von 0-255 und kann AC-Spannungen bis 220V mit maximal 3A steuern.
 
 
-### Verdrahtung
+## Verdrahtung
   
   ![High Voltage Connectors]({{ site.github.url }}/public/img/sinric_pro_motion_dimmer_switch_wiring.png) 
 
@@ -80,7 +80,7 @@ Der Serial Monitor der Arduino IDE zeigt das Dimmen der Lampe so an:
   <source src="{{ site.github.url }}/public/video/sinricpro-swith-with-dimmer-YYAC3S.mp4" type="video/mp4">
 </video>
 
-### Schritt 1 : Neues Gerät in Sinric Pro anlegen
+## Schritt 1 : Neues Gerät in Sinric Pro anlegen
 
 * [Melde dich](http://portal.sinric.pro) bei deinem Sinric Pro Konto an, öffne links das Menü **Devices** und klicke auf **Add Device** (oben links).
 * Gib als Gerätenamen **Dimmer**, als Beschreibung **Dimmer** ein und wähle als Gerätetyp **Switch With Dimming**.
@@ -95,13 +95,13 @@ Der Serial Monitor der Arduino IDE zeigt das Dimmen der Lampe so an:
 
 * Kopiere **Device Id**, **App Key** und **App Secret**. ***Halte diese Werte geheim. TEILE SIE NICHT IN ÖFFENTLICHEN FOREN!***
 
-### Schritt 2 : Mit Sinric Pro verbinden 
+## Schritt 2 : Mit Sinric Pro verbinden 
 
-#### Schritt 2.1 Sinric Pro Bibliothek installieren
+### Schritt 2.1 Sinric Pro Bibliothek installieren
 
 ![Sinric Pro install SinricPro library]({{ site.github.url }}/public/img/sinricpro_arduinoIDE-library-manager.png)
 
-#### 2.2 Vollständiger Code
+### 2.2 Vollständiger Code
   
 
 ```cpp
@@ -238,7 +238,7 @@ Jetzt solltest du die Helligkeit über Alexa, Google Home und die SmartThings Ap
 ![Sinric Pro dimmer with Alexa, SmartThings]({{ site.github.url }}/public/img/sinric_pro_switch_with_dimmer_alexa_google_home_smartthings.png)
 
 
-### Fehlerbehebung
+## Fehlerbehebung
 
 - Dimmt nicht? Prüfe das Etikett des Herstellers, um festzustellen, ob die Glühlampe dimmbar ist.
 
@@ -250,14 +250,14 @@ Jetzt solltest du die Helligkeit über Alexa, Google Home und die SmartThings Ap
 
 Die obige LED leuchtet, wenn das Modul das PWM-Signal vom MCU empfängt. 
 
-- Weitere Informationen findest du auf unserer Seite [Fehlerbehebung]({{ site.github.url }}/de/pages/troubleshooting.de.html).
+- Weitere Informationen findest du auf unserer Seite [Fehlerbehebung]({{ site.github.url }}/de/pages/troubleshooting.de).
 
  
 
-### Verwandte Tutorials
+## Verwandte Tutorials
 
-- [ESP32 oder ESP8266 mit Alexa und Google Home steuern]({{ site.github.url }}/de/pages/tutorials/general/esp32-esp8266-alexa-google-home.de.html)
-- [Dimmbarer Schalter mit einem RobotDyn AC-Dimmer]({{ site.github.url }}/de/pages/tutorials/dimmable-switch/robotdyn-ac-light-dimmer.de.html)
-- [RGB LED-Streifen (5050)]({{ site.github.url }}/de/pages/tutorials/light/LED-Stripe-5050.de.html)
+- [ESP32 oder ESP8266 mit Alexa und Google Home steuern]({{ site.github.url }}/de/pages/tutorials/general/esp32-esp8266-alexa-google-home.de)
+- [Dimmbarer Schalter mit einem RobotDyn AC-Dimmer]({{ site.github.url }}/de/pages/tutorials/dimmable-switch/robotdyn-ac-light-dimmer.de)
+- [RGB LED-Streifen (5050)]({{ site.github.url }}/de/pages/tutorials/light/LED-Stripe-5050.de)
 
 > Dieses Dokument ist Open Source. Hast du einen Tippfehler gefunden? Erstelle bitte ein [Issue](https://github.com/sinricpro/help-docs)

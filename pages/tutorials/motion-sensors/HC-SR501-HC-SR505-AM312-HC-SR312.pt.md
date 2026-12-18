@@ -7,7 +7,7 @@ description: Construa um sensor de movimento PIR com ESP32, ESP8266 ou Pico W. C
 
 Nesta seção vamos criar um **Sensor de Movimento** PIR usando **ESP32**, **ESP8266** ou **Raspberry Pi Pico W** e depois visualizar as mudanças de movimento via **Alexa ou SmartThings**.
 
-### Pré-requisitos:
+## Pré-requisitos:
 
 1. ESP32, ESP8266 ou Raspberry Pi Pico W x 1.
 2. HC-SR501, HC-SR505, Mini AM312, HC-SR312 x 1.
@@ -19,7 +19,7 @@ Nesta seção vamos criar um **Sensor de Movimento** PIR usando **ESP32**, **ESP
 | HC-SR505  |4.5-20V           | 2 segundos  | 2 segundos     | Repetível    | 3 metros
 | HC-SR501  |4.5-20V           | Ajustável  | Ajustável    | Ajustável    | 3 metros a 7 metros
 
-### HC-SR501 vs HC-SR505 vs AM312 (HC-SR312): qual escolher?
+## HC-SR501 vs HC-SR505 vs AM312 (HC-SR312): qual escolher?
 
 O HC-SR312 é o módulo PIR mini construído em torno do sensor AM312, então os dois nomes se referem à mesma peça.
 
@@ -29,7 +29,7 @@ O HC-SR312 é o módulo PIR mini construído em torno do sensor AM312, então os
 
 Os três têm os mesmos três pinos: **VCC**, **OUT** e **GND**. A ordem dos pinos é diferente em cada módulo, então confira as marcações na placa antes de ligar. O mesmo código funciona para todos.
 
-### Introdução rápida aos Sensores de Movimento PIR
+## Introdução rápida aos Sensores de Movimento PIR
 
 Sensores de movimento de infravermelho passivo (PIR) detectam a presença de pessoas ou animais medindo mudanças na radiação infravermelha. Sensores PIR funcionam detectando a radiação infravermelha emitida por todos os objetos que têm uma temperatura acima do zero absoluto. Quando uma pessoa ou animal se move para o campo de visão de um sensor PIR, o sensor detecta uma mudança na quantidade de radiação infravermelha e dispara um alarme ou outra saída. Sensores PIR são uma maneira versátil e econômica de detectar movimento. Eles são fáceis de usar e podem ser instalados em uma variedade de locais.
 
@@ -44,7 +44,7 @@ O HC-SR501 tem configurações ajustáveis:
 
 ![Sinric Pro esp8266 HC-SR501 ]({{ site.github.url }}/public/img/sinric_pro_pir_sensor.png) 
 
-###### Ajuste de Sensibilidade
+##### Ajuste de Sensibilidade
 
 - A distância de medição está entre 3 e 7 metros.
 
@@ -52,7 +52,7 @@ O HC-SR501 tem configurações ajustáveis:
 
 - Girando no sentido anti-horário ou à esquerda - Diminui a sensibilidade. Totalmente à esquerda cerca de 7 metros.
 
-###### Ajuste de Tempo de Atraso
+##### Ajuste de Tempo de Atraso
 
 - Tempo de atraso que define por quanto tempo a saída do HC-SR501 permanece ``HIGH`` após um movimento ser detectado. Pode ser ajustado de 1 segundo a cerca de 5 minutos.
 
@@ -61,7 +61,7 @@ O HC-SR501 tem configurações ajustáveis:
 - Girando no sentido anti-horário ou à esquerda - Diminui o atraso. Totalmente à esquerda cerca de 3 segundos.
 
 
-###### Configuração do Jumper
+##### Configuração do Jumper
 
 - **Modo de Disparo Único (L)**: Dispara um único movimento. O potenciômetro de tempo de atraso determina por quanto tempo o pino permanecerá ``HIGH``. Qualquer detecção adicional de movimento é bloqueada até retornar para ``LOW``.
 
@@ -75,7 +75,7 @@ O HC-SR501 tem configurações ajustáveis:
 
 ![Sinric Pro esp8266 PIR Multiple Trigger Mode]({{ site.github.url }}/public/img/sinric_pro_motion_pir_multi_trigger.png) 
 
-### Fiação
+## Fiação
 
 ![Sinric Pro esp8266 PIR wiring]({{ site.github.url }}/public/img/sinric_pro_pir_sensor_wiring.png) 
 
@@ -134,7 +134,7 @@ O Monitor Serial do Arduino IDE mostrará as detecções de movimento assim:
 </video>
 
  
-### Passo 1: Criar um novo dispositivo no Sinric Pro
+## Passo 1: Criar um novo dispositivo no Sinric Pro
 
 * [Faça login](http://portal.sinric.pro) na sua conta Sinric Pro, vá ao menu **Dispositivos** à esquerda e clique no botão **Adicionar Dispositivo** (no canto superior esquerdo).
 * Digite o nome do dispositivo **Sensor de Movimento**, descrição **Meu Sensor de Movimento** e selecione o tipo de dispositivo como **Motion Sensor**.
@@ -155,15 +155,15 @@ Você pode definir o limite aqui para receber uma notificação push via aplicat
 
 * Copie o **ID do Dispositivo**, **Chave do App** e **Segredo do App** ***Mantenha esses valores seguros. NÃO OS COMPARTILHE EM FÓRUNS PÚBLICOS!***
 
-### Passo 2: Conectar ao Sinric Pro
+## Passo 2: Conectar ao Sinric Pro
 
-#### Passo 2.1 Instalar a Biblioteca Sinric Pro
+### Passo 2.1 Instalar a Biblioteca Sinric Pro
 
 ![Sinric Pro install SinricPro library]({{ site.github.url }}/public/img/sinricpro_arduinoIDE-library-manager.png)
 
 Você pode **gerar o código** usando o recurso **Zero Code** ou escrevê-lo você mesmo. Se você não tem experiência em programação, recomendamos usar o recurso Zero Code no Portal para gerar o código, baixar e carregar.
 
-#### 2.2 Código Completo
+### 2.2 Código Completo
   
 
 ```cpp
@@ -293,9 +293,9 @@ via Portal
 
 Note que Google Home não é suportado.
 
-### Solução de Problemas
+## Solução de Problemas
 
-1. Consulte nossa página de [Solução de Problemas]({{ site.github.url }}/pt/pages/troubleshooting.pt.html) para mais detalhes.
+1. Consulte nossa página de [Solução de Problemas]({{ site.github.url }}/pt/pages/troubleshooting.pt) para mais detalhes.
 
  
 > Este documento é código aberto. Viu um erro de digitação? Por favor, crie uma [issue](https://github.com/sinricpro/help-docs)

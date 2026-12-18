@@ -5,7 +5,7 @@ lang: en
 description: What a module is in Sinric Pro, and how one ESP32 or ESP8266 board can host several devices.
 ---
 
-### Introduction 
+## Introduction 
 
 A module in the context of SinricPro is a self-contained physical unit, such as an ESP32 development board. These modules are designed to handle various tasks, primarily focusing on connectivity and communication, like establishing and maintaining WiFi connections. **A single module can host one or more virtual SinricPro devices**.
 

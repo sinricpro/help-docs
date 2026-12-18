@@ -6,18 +6,18 @@ description: Power Level capability for Sinric Pro device templates. Set the pow
 
 The Power Level capability in SinricPro device templates allows you to  control the power level of your smart home device.
 
-#### Supports
+### Supports
  - [x]  Alexa
  - [ ]  Google Home
  - [ ]  SmartThings
  - [x]  SinricPro Portal
  - [x]  SinricPro App
  
-### Alexa 
+## Alexa 
 
 This capabiliy is mapped to Alexa interface [PowerLevelController](https://developer.amazon.com/en-US/docs/alexa/device-apis/alexa-powerlevelcontroller.html)
 
-#### Utterances
+### Utterances
 
 <!-- Alexa Language Tabs -->
 <div class="tab">
@@ -80,14 +80,14 @@ This capabiliy is mapped to Alexa interface [PowerLevelController](https://devel
 
 
 
-### Google Home
+## Google Home
  
 Not supported
 
-### Tutorials
+## Tutorials
 
-- ##### [YYAC-3S for ESP32]({{ site.github.url }}/pages/tutorials/dimmable-switch/YYAC-3S.html)
+- [YYAC-3S for ESP32]({{ site.github.url }}/pages/tutorials/dimmable-switch/YYAC-3S)
 
-- ##### [RobotDyn's AC Light dimmer module]({{ site.github.url }}/pages/tutorials/dimmable-switch/robotdyn-ac-light-dimmer.html)
+- [RobotDyn's AC Light dimmer module]({{ site.github.url }}/pages/tutorials/dimmable-switch/robotdyn-ac-light-dimmer)
 
 > This document is open source. See a typo? Please create an [issue](https://github.com/sinricpro/help-docs)

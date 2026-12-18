@@ -364,6 +364,6 @@ Alexa, Qual é o álcool (nome do modo) no Sensor de Gás (nome do dispositivo)
 ### Solução de Problemas
 1. Google Home ou SmartThings não são suportados.
 
-2. Consulte nossa página de [Solução de Problemas]({{ site.github.url }}/pt/pages/troubleshooting.pt.html) para mais detalhes.
+2. Consulte nossa página de [Solução de Problemas]({{ site.github.url }}/pt/pages/troubleshooting.pt) para mais detalhes.
  
 > Este documento é código aberto. Viu um erro de digitação? Por favor, crie uma [issue](https://github.com/sinricpro/help-docs)

@@ -380,14 +380,14 @@ void triggerVoiceAnnouncement() {
 ### Fehlerbehebung
 1. Google Home oder SmartThings werden nicht unterstützt.
 
-2. Weitere Details findest du auf unserer Seite [Troubleshooting]({{ site.github.url }}/de/pages/troubleshooting.de.html).
+2. Weitere Details findest du auf unserer Seite [Troubleshooting]({{ site.github.url }}/de/pages/troubleshooting.de).
  
 
 ### Verwandte Tutorials
 
-- [ESP32 oder ESP8266 mit Alexa und Google Home steuern]({{ site.github.url }}/de/pages/tutorials/general/esp32-esp8266-alexa-google-home.de.html)
-- [MQ135 Luftqualitätssensor]({{ site.github.url }}/de/pages/tutorials/air-quality-sensors/mq135.de.html)
-- [Kapazitiver Bodenfeuchtesensor (HW-390)]({{ site.github.url }}/de/pages/tutorials/custom-device-types/capacitive-soil-moisture-sensor/HW-390.de.html)
-- [Wasserleck-, Flut- und Regensensor]({{ site.github.url }}/de/pages/tutorials/custom-device-types/water-sensor/flood-leak-rain-sensor.de.html)
+- [ESP32 oder ESP8266 mit Alexa und Google Home steuern]({{ site.github.url }}/de/pages/tutorials/general/esp32-esp8266-alexa-google-home.de)
+- [MQ135 Luftqualitätssensor]({{ site.github.url }}/de/pages/tutorials/air-quality-sensors/mq135.de)
+- [Kapazitiver Bodenfeuchtesensor (HW-390)]({{ site.github.url }}/de/pages/tutorials/custom-device-types/capacitive-soil-moisture-sensor/HW-390.de)
+- [Wasserleck-, Flut- und Regensensor]({{ site.github.url }}/de/pages/tutorials/custom-device-types/water-sensor/flood-leak-rain-sensor.de)
 
 > This document is open source. See a typo? Please create an [issue](https://github.com/sinricpro/help-docs)

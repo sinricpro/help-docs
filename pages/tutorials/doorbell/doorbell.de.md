@@ -9,14 +9,14 @@ description: Baue eine smarte Türklingel mit einem Taster und einem ESP32, ESP8
 
 In diesem Abschnitt zeigen wir dir, wie du eine **Türklingel** mit einem Taster baust, der an einen **ESP32**, **ESP8266** oder **Raspberry Pi Pico W** angeschlossen ist, und wie du dann eine Benachrichtigung in Alexa, Google Home oder der Sinric Pro App erhältst.
 
-### Voraussetzungen : 
+## Voraussetzungen : 
 
 1. ESP32, ESP8266 oder Raspberry Pi Pico W x 1.
 2. Taster x 1.
 3. 1K ~ 10K Widerstand x 1
 3. Jumperkabel.
 
-### Verdrahtung des Türklingel-Tasters
+## Verdrahtung des Türklingel-Tasters
 
 Wir verdrahten den Taster nach dem Pull-Down-Prinzip. Wird der Taster gedrückt, liest digitalRead ein HIGH-Signal (1).
 
@@ -28,7 +28,7 @@ Wir verdrahten den Taster nach dem Pull-Down-Prinzip. Wird der Taster gedrückt,
 | ESP8266   |    4 (D2)  |
 | Pico W    |    7    |
 
-### Tasterzustand auslesen
+## Tasterzustand auslesen
 
 Prüfen wir, ob der Sensor richtig verdrahtet ist und funktioniert. 
 
@@ -82,9 +82,9 @@ void loop() {
 
 ![Sinric Pro pull-down arduino serial monitor]({{ site.github.url }}/public/img/sinricpro-pushbutton-pull-down.png)
 
-### Schritt 1 : Mit Sinric Pro verbinden 
+## Schritt 1 : Mit Sinric Pro verbinden 
 
-#### Ein neues Gerät anlegen: doorbell
+### Ein neues Gerät anlegen: doorbell
 
 * [Melde dich an](http://portal.sinric.pro) bei deinem Sinric Pro Konto und gehe links im Menü zu **Devices**.
 
@@ -102,11 +102,11 @@ Sobald du auf Speichern klickst, erkennt Amazon Alexa das soeben erstellte Gerä
 
 Erhältst du die Push-Benachrichtigung nicht, bitte Alexa einfach, nach Geräten zu suchen
 
-#### Schritt 1.1 Sinric Pro Bibliothek installieren
+### Schritt 1.1 Sinric Pro Bibliothek installieren
 
 ![Sinric Pro install SinricPro library]({{ site.github.url }}/public/img/sinricpro_arduinoIDE-library-manager.png)
 
-#### 2.2 Vollständiger Code
+### 2.2 Vollständiger Code
 
 
 ```cpp
@@ -232,17 +232,17 @@ void loop() {
 
 {% include youtubePlayer.html id=page.youtubeId2 %}
 
-### Fehlerbehebung
+## Fehlerbehebung
 
 - Taster reagiert zu empfindlich? Du kannst `debounce_delay` anpassen oder die vorgeschlagene Lösung in [issues/346](https://github.com/sinricpro/esp8266-esp32-sdk/issues/346) ausprobieren
 
-- Mögliche Lösungen für dein Problem findest du auf unserer Seite [Troubleshooting]({{ site.github.url }}/de/pages/troubleshooting.de.html).
+- Mögliche Lösungen für dein Problem findest du auf unserer Seite [Troubleshooting]({{ site.github.url }}/de/pages/troubleshooting.de).
 
-### Verwandte Tutorials
+## Verwandte Tutorials
 
-- [ESP32 oder ESP8266 mit Alexa und Google Home steuern]({{ site.github.url }}/de/pages/tutorials/general/esp32-esp8266-alexa-google-home.de.html)
-- [Tür- und Fensterkontaktsensor]({{ site.github.url }}/de/pages/tutorials/contact-sensors/contact.de.html)
-- [PIR-Bewegungsmelder (HC-SR501, HC-SR505, AM312)]({{ site.github.url }}/de/pages/tutorials/motion-sensors/HC-SR501-HC-SR505-AM312-HC-SR312.de.html)
-- [Raspberry Pi WebRTC Kamera]({{ site.github.url }}/de/pages/tutorials/camera/raspberrypi-webrtc-alexa-googlehome-camera.de.html)
+- [ESP32 oder ESP8266 mit Alexa und Google Home steuern]({{ site.github.url }}/de/pages/tutorials/general/esp32-esp8266-alexa-google-home.de)
+- [Tür- und Fensterkontaktsensor]({{ site.github.url }}/de/pages/tutorials/contact-sensors/contact.de)
+- [PIR-Bewegungsmelder (HC-SR501, HC-SR505, AM312)]({{ site.github.url }}/de/pages/tutorials/motion-sensors/HC-SR501-HC-SR505-AM312-HC-SR312.de)
+- [Raspberry Pi WebRTC Kamera]({{ site.github.url }}/de/pages/tutorials/camera/raspberrypi-webrtc-alexa-googlehome-camera.de)
 
 > This document is open source. See a typo? Please create an [issue](https://github.com/sinricpro/help-docs)

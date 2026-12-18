@@ -7,7 +7,7 @@ description: Controle uma fita LED RGB 5050 com ESP32 ou ESP8266 usando Alexa e 
 
 Nesta seção vamos criar uma Fita LED usando **ESP32**, **ESP8266** e depois controlá-la via **Amazon Alexa, Google Home ou SmartThings**.
 
-### Pré-requisitos:
+## Pré-requisitos:
 
 1. ESP32, ESP8266 x 1.
 2. MOSFET IRF540N, MOSFET STP16nF06L, transistor NPN S8050 ou transistor NPN BC337 x 3
@@ -18,7 +18,7 @@ Neste tutorial vamos usar transistores NPN BC337.
 
 ![Sinric Pro light strip 5050 wiring]({{ site.github.url }}/public/img/sinric_pro_light_5050-led-strip-wiring.jpg) 
 
-### Introdução rápida às fitas LED 5050
+## Introdução rápida às fitas LED 5050
 As fitas LED 5050 são um tipo de fita LED feita de LEDs individuais que são agrupados em conjuntos de três. Cada conjunto de três LEDs é conhecido como um pixel. Os pixels são organizados em uma fita longa e fina, e podem ser cortados no comprimento para atender às suas necessidades. As fitas LED 5050 estão disponíveis em uma variedade de cores, incluindo vermelho, verde, azul, branco e amarelo. Elas também podem ser compradas em diferentes níveis de brilho. As fitas LED 5050 são fitas LED acessíveis que parecem similares às fitas Neopixel mais caras. No entanto, os LEDs nas fitas LED 5050 não podem ser controlados individualmente. Isso significa que você só pode usar uma cor para toda a fita por vez.
 
 
@@ -32,7 +32,7 @@ Aqui está uma tabela que resume as principais diferenças entre fitas LED 5050 
 | Animações|    Limitado a animações comuns como mudança de cor e dimmer  | Animações complexas com LEDs individuais são possíveis
  
 
-### Pinagem da fita LED RGB 5050
+## Pinagem da fita LED RGB 5050
 
 Uma fita RGB 5050 comum (não endereçável) tem **4 contatos**: um positivo compartilhado e um para cada cor.
 
@@ -48,7 +48,7 @@ Uma fita RGB 5050 comum (não endereçável) tem **4 contatos**: um positivo com
 - Confira a tensão impressa na fita. Fitas de 5V e de 12V têm a mesma aparência.
 - "5050" é o tamanho de cada encapsulamento de LED: 5,0 mm x 5,0 mm. Cada encapsulamento contém um LED vermelho, um verde e um azul.
 
-### Fiação
+## Fiação
 
 ![Sinric Pro light strip 5050 wiring]({{ site.github.url }}/public/img/sinric_pro_light_5050-led-strip.png) 
 ![Sinric Pro light strip 5050 wiring]({{ site.github.url }}/public/img/sinric_pro_light_5050-led-strip-wiring-without-strip.jpg) 
@@ -173,7 +173,7 @@ A Fita LED mudará as cores assim:
 </video>
 
  
-### Passo 1: Criar um novo dispositivo no Sinric Pro
+## Passo 1: Criar um novo dispositivo no Sinric Pro
 
 * [Faça login](http://portal.sinric.pro) na sua conta Sinric Pro, vá ao menu **Dispositivos** à esquerda e clique no botão **Adicionar Dispositivo** (no canto superior esquerdo).
 * Digite o nome do dispositivo **Fita LED**, descrição **Minha Fita LED** e selecione o tipo de dispositivo como **Smart Light Bulb**.
@@ -190,13 +190,13 @@ A Fita LED mudará as cores assim:
 
 * Copie o **ID do Dispositivo**, **Chave do App** e **Segredo do App** ***Mantenha esses valores seguros. NÃO OS COMPARTILHE EM FÓRUNS PÚBLICOS!***
 
-### Passo 2: Conectar ao Sinric Pro
+## Passo 2: Conectar ao Sinric Pro
 
-#### Passo 2.1 Instalar a Biblioteca Sinric Pro
+### Passo 2.1 Instalar a Biblioteca Sinric Pro
 
 ![Sinric Pro install SinricPro library]({{ site.github.url }}/public/img/sinricpro_arduinoIDE-library-manager.png)
 
-#### 2.2 Código Completo
+### 2.2 Código Completo
   
 
 ```cpp
@@ -395,11 +395,11 @@ Agora você deve conseguir controlar via Alexa, GoogleHome e SmartThings também
  
 
 
-### Solução de Problemas
+## Solução de Problemas
 
 1. Use uma fonte de alimentação que pode fornecer corrente suficiente para a fita LED. As fitas LED podem consumir muita corrente, então é importante usar uma fonte de alimentação que possa fornecer corrente suficiente para atender às necessidades da fita.
 
-2. Consulte nossa página de [Solução de Problemas]({{ site.github.url }}/pt/pages/troubleshooting.pt.html) para mais detalhes.
+2. Consulte nossa página de [Solução de Problemas]({{ site.github.url }}/pt/pages/troubleshooting.pt) para mais detalhes.
 
  
 > Este documento é código aberto. Viu um erro de digitação? Por favor, crie uma [issue](https://github.com/sinricpro/help-docs)

@@ -6,13 +6,13 @@ description: Control a relay with MicroPython on a Raspberry Pi Pico W using Tho
 
 In this guide, we’ll show you how to set up MicroPython on your Raspberry Pi Pico W, create a Sinric Pro smart switch, and control it using popular smart home platforms like Alexa, Google Home, and SmartThings.
 
-### Prerequisites : 
+## Prerequisites : 
 
 1. Raspberry Pi Pico W dev board x 1.
 2. SPDT Relay controller x 1.
 3. Jumper Wires.
 
-### Install MicroPython on Your Raspberry Pi Pico W
+## Install MicroPython on Your Raspberry Pi Pico W
 
 1. Download the latest MicroPython firmware for the Raspberry Pi Pico W from: [https://rpf.io/pico-w-firmware](https://rpf.io/pico-w-firmware)
 
@@ -28,7 +28,7 @@ In this guide, we’ll show you how to set up MicroPython on your Raspberry Pi P
 The Pico W will automatically reboot and disconnect—this is normal. Once complete, MicroPython will be installed and ready to use.
 
 
-### Test the Installation:
+## Test the Installation:
 
 1. Open the **Thonny editor**.
 
@@ -44,7 +44,7 @@ print("Hello, MicroPython!")
 ![sinricpro micropython thonny hello world]({{ site.github.url }}/public/img/sinricpro-thonny-sinricpro-hello-world.png) 
 
 
-### Setup SinricPro library
+## Setup SinricPro library
 
 1. Download the latest Wheel `.whl` from [https://github.com/sinricpro/micropython-sinricpro-sdk/releases](https://github.com/sinricpro/micropython-sinricpro-sdk/releases)
 
@@ -59,9 +59,9 @@ print("Hello, MicroPython!")
 ![Sinric Pro Pymakr]({{ site.github.url }}/public/img/sinricpro-thonny-installed-whl.png)
 
 
-### Sinric Pro integration
+## Sinric Pro integration
 
-### Step 1 : Create a new device in Sinric Pro
+## Step 1 : Create a new device in Sinric Pro
 
 * [Login](http://portal.sinric.pro) to your Sinric Pro account, go to **Devices** menu on your left and click **Add Device** button (On top left).
 * Enter the device name **Switch**, description **My First Switch** and select the device type as **Switch**.
@@ -83,7 +83,7 @@ To receive push notifications when your device goes online or offline, enable th
 
 * Copy the **Device Id**, **App Key** and **App Secret** ***Keep these values secure. DO NOT SHARE THEM ON PUBLIC FORUMS !***
 
-### Step 2 : Coding 
+## Step 2 : Coding 
    
 Paste the following code in `main.py`
 
@@ -171,10 +171,10 @@ That's it.
 
 Now the device is connected to Sinric Pro server and you can control it via Sinric Pro App, Alexa Skill, Google Home Action or SmartThings
 
-### Related tutorials
+## Related tutorials
 
-- [How to control an ESP32 or ESP8266 with Alexa and Google Home]({{ site.github.url }}/pages/tutorials/general/esp32-esp8266-alexa-google-home.html)
-- [Relay with MicroPython on ESP32]({{ site.github.url }}/pages/tutorials/switch/micropython/how-to-turn-on-and-off-a-relay-using-micropython.html)
-- [Switch tutorial part 1: turn a relay on and off]({{ site.github.url }}/pages/tutorials/switch/part-1.html)
+- [How to control an ESP32 or ESP8266 with Alexa and Google Home]({{ site.github.url }}/pages/tutorials/general/esp32-esp8266-alexa-google-home)
+- [Relay with MicroPython on ESP32]({{ site.github.url }}/pages/tutorials/switch/micropython/how-to-turn-on-and-off-a-relay-using-micropython)
+- [Switch tutorial part 1: turn a relay on and off]({{ site.github.url }}/pages/tutorials/switch/part-1)
 
 > This document is open source. See a typo? Please create an [issue](https://github.com/sinricpro/help-docs)

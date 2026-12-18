@@ -8,7 +8,7 @@ description: IFTTT Webhooks mit Sinric Pro verbinden. Geräteereignisse an IFTTT
 
 **So verbindest du IFTTT Webhooks mit Sinric Pro**
 
-### Ereignisse an IFTTT senden
+## Ereignisse an IFTTT senden
 
 Melde dich bei deinem IFTTT Konto an. Den API Key findest du über den Link **Documentation** oben rechts auf der [Seite des Webhooks-Dienstes](https://ifttt.com/maker_webhooks/).
 
@@ -38,7 +38,7 @@ Die folgenden Daten werden als Nutzlast verwendet
 
 **value3** = deviceId, die Geräte-ID aus der Nachricht
  
-### Von IFTTT zu Sinric Pro
+## Von IFTTT zu Sinric Pro
 
 Eine Aktion an Sinric Pro zu senden ist einfach. 
 

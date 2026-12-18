@@ -6,18 +6,18 @@ description: Volume capability for Sinric Pro device templates. Set, adjust and 
  
 The Volume capability in SinricPro device templates allows you to control the device's volume.
 
-#### Supports
+### Supports
  - [x]  Alexa
  - [x]  Google Home
  - [ ]  SmartThings
  - [x]  SinricPro Portal
  - [x]  SinricPro App
 
-### Alexa 
+## Alexa 
 
 This capabiliy is mapped to Alexa interface [Speaker](https://developer.amazon.com/en-US/docs/alexa/device-apis/alexa-speaker.html)
 
-#### Utterances
+### Utterances
 
 <!-- Alexa Language Tabs -->
 <div class="tab">
@@ -92,7 +92,7 @@ This capabiliy is mapped to Alexa interface [Speaker](https://developer.amazon.c
     <p>Alexa, activa los altavoces.</p>
 </div>
 
-### Google Home
+## Google Home
 
 This capability is mapped to Google Home [Volume](https://developers.home.google.com/cloud-to-cloud/traits/volume) trait
 

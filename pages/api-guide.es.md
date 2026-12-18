@@ -7,7 +7,7 @@ description: Guía de la API REST de Sinric Pro. Crea una clave de API, autentí
 
 SinricPro usa REST para su API. Esto significa que intercambia los datos en JSON y sigue las prácticas habituales de HTTP para la comunicación.
 
-### Autenticación : 
+## Autenticación : 
 
 Para interactuar con la API de SinricPro necesitas una clave de API. Puedes crear y gestionar tus claves de API en el panel de SinricPro, dentro de la sección Credentials. Para crear una nueva clave de API, haz clic [aquí](https://portal.sinric.pro/credential/new/apikey)
 
@@ -15,7 +15,7 @@ Para interactuar con la API de SinricPro necesitas una clave de API. Puedes crea
 ![Sinric Pro - Create a new API key]({{ site.github.url }}/public/img/sinricpro-create-new-api-key.png)
  
 
-#### Obtener todos los dispositivos
+### Obtener todos los dispositivos
 
 *Solicitud*
 
@@ -37,7 +37,7 @@ curl -H "X-SINRIC-API-KEY: {YOUR-API-KEY-HERE}" https://api.sinric.pro/api/v1/de
 ```
 
 
-#### Obtener un dispositivo
+### Obtener un dispositivo
 
 *Solicitud*
 
@@ -59,7 +59,7 @@ curl -H "X-SINRIC-API-KEY: {YOUR-API-KEY-HERE}" https://api.sinric.pro/api/v1/de
 ```
 
 
-#### Encender un dispositivo
+### Encender un dispositivo
 
 *Solicitud*
 
@@ -82,7 +82,7 @@ Nota: `value` es una cadena de texto. Usa `JSON.stringify()`
 ```
  
 
-#### Escuchar los cambios de estado de un dispositivo
+### Escuchar los cambios de estado de un dispositivo
 
 SinricPro da prioridad a la velocidad y evita los bloqueos. Todas las solicitudes de comandos se ponen en cola y se procesan de forma asíncrona, por lo que la respuesta puede no ser inmediata. Para recibir la confirmación o supervisar de forma continua el estado de un dispositivo, suscríbete a las actualizaciones a través de nuestro endpoint SSE (Server-Sent Events).
 
@@ -105,7 +105,7 @@ curl -N --http2 -H "Accept:text/event-stream" -H "X-SINRIC-API-KEY: {YOUR-API-KE
 ```
 
 
-#### Abrir la puerta del garaje 
+### Abrir la puerta del garaje 
 
 *Solicitud*
 
@@ -118,7 +118,7 @@ curl --location 'https://api.sinric.pro/api/v1/devices/{device_id}/action' \
 
 Nota: `value` es una cadena de texto. Usa `JSON.stringify()`
 
-#### Abrir las persianas
+### Abrir las persianas
 
 *Solicitud*
 
@@ -131,7 +131,7 @@ curl --location 'https://api.sinric.pro/api/v1/devices/{device_id}/action' \
 
 Nota: `value` es una cadena de texto. Usa `JSON.stringify()`
 
-#### Activar el timbre
+### Activar el timbre
 
 *Solicitud*
 
@@ -145,7 +145,7 @@ curl --location 'https://api.sinric.pro/api/v1/devices/{device_id}/action' \
 Nota: `value` es una cadena de texto. Usa `JSON.stringify()`
 
 
-#### Tipo de dispositivo personalizado con Range o Mode
+### Tipo de dispositivo personalizado con Range o Mode
 
 Nota: las capacidades como **Range** o **Mode** requieren el parámetro adicional `instanceId`
 
@@ -169,7 +169,7 @@ curl --location 'https://api.sinric.pro/api/v1/devices/{device_id}/action' \
 
 Nota: `value` es una cadena de texto. Usa `JSON.stringify()`
 
-#### Buscar dispositivos en tu cuenta
+### Buscar dispositivos en tu cuenta
 
 *Solicitud*
 
@@ -190,5 +190,5 @@ La lista completa de endpoints de la API está disponible [aquí](https://apidoc
 
 ¿Buscas más ejemplos?
 
- - [IFTTT]({{ site.github.url }}/es/pages/ifttt.es.html)  
- - [Apple Shortcuts]({{ site.github.url }}/es/pages/apple-shortcuts.es.html)
+ - [IFTTT]({{ site.github.url }}/es/pages/ifttt.es)  
+ - [Apple Shortcuts]({{ site.github.url }}/es/pages/apple-shortcuts.es)

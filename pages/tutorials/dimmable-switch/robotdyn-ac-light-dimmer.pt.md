@@ -7,7 +7,7 @@ description: Ligue um módulo dimmer de luz AC RobotDyn a um ESP32 ou ESP8266. B
 
 Nesta seção vamos criar um **Dimmer de luz com RobotDyn** e depois controlar o brilho da luz via **Alexa, GoogleHome ou SmartThings**.
 
-### Pré-requisitos:
+## Pré-requisitos:
 
 1. ESP32 ou ESP8266 x 1.
 2. Dimmer de Luz AC RobotDyn.
@@ -17,11 +17,11 @@ Nesta seção vamos criar um **Dimmer de luz com RobotDyn** e depois controlar o
 
 **Nem todas as lâmpadas são dimerizáveis.** Verifique a etiqueta do fabricante para ver se a lâmpada é dimerizable.
 
-### Introdução rápida ao Módulo Dimmer de Luz AC RobotDyn
+## Introdução rápida ao Módulo Dimmer de Luz AC RobotDyn
 
 O Módulo Dimmer de Luz AC RobotDyn é um dispositivo que permite controlar o brilho de luzes AC usando um microcontrolador. É um módulo pequeno e fácil de usar que pode ser usado com microcontroladores, como o ESP8266, ESP32. O módulo funciona usando um triac para controlar o fluxo de corrente para a lâmpada. O triac é um dispositivo semicondutor que pode ser usado para ligar e desligar corrente AC. O Módulo Dimmer de Luz AC RobotDyn usa um sinal PWM para controlar o triac, que por sua vez controla o brilho da lâmpada.
 
-### Fiação do Dimmer de Luz AC RobotDyn
+## Fiação do Dimmer de Luz AC RobotDyn
 
 Você pode usar a tabela de mapeamento de pinos abaixo para conectar seu ESP32/ESP8266 com o módulo Dimmer de Luz AC RobotDyn.
 
@@ -65,11 +65,11 @@ Conecte o módulo RobotDyn ao microcontrolador da seguinte forma:
 | ESP32     |    4              | 2
 
 
-### Biblioteca RBDdimmer (RBDdimmer.h)
+## Biblioteca RBDdimmer (RBDdimmer.h)
 
 O código deste tutorial usa a biblioteca [RBDdimmer](https://github.com/RobotDynOfficial/RBDDimmer) da RobotDyn. Baixe-a do GitHub como arquivo ZIP e adicione-a na Arduino IDE em **Sketch > Include Library > Add .ZIP Library**.
 
-#### Parâmetros do construtor dimmerLamp
+### Parâmetros do construtor dimmerLamp
 
 ```c++
 #include <RBDdimmer.h>
@@ -88,7 +88,7 @@ dimmerLamp dimmer(outputPin);
 
 No ESP32, os GPIO 34, 35, 36 e 39 são somente entrada. Podem ser usados para o pino de zero-cross, mas não para o pino de saída PWM.
 
-#### Funções
+### Funções
 
 | Função | Descrição |
 | --- | --- |
@@ -145,7 +145,7 @@ O Monitor Serial do Arduino IDE mostrará o dimmer assim:
   <source src="{{ site.github.url }}/public/video/sinricpro-swith-with-dimmer-RobotDyn.mp4" type="video/mp4">
 </video>
 
-### Passo 1: Criar um novo dispositivo no Sinric Pro
+## Passo 1: Criar um novo dispositivo no Sinric Pro
 
 * [Faça login](http://portal.sinric.pro) na sua conta Sinric Pro, vá ao menu **Dispositivos** à esquerda e clique no botão **Adicionar Dispositivo** (no canto superior esquerdo).
 * Digite o nome do dispositivo **Dimmer**, descrição **Dimmer** e selecione o tipo de dispositivo como **Switch With Dimming**.
@@ -160,13 +160,13 @@ O Monitor Serial do Arduino IDE mostrará o dimmer assim:
 
 * Copie o **ID do Dispositivo**, **Chave do App** e **Segredo do App** ***Mantenha esses valores seguros. NÃO OS COMPARTILHE EM FÓRUNS PÚBLICOS!***
 
-### Passo 2: Conectar ao Sinric Pro
+## Passo 2: Conectar ao Sinric Pro
 
-#### Passo 2.1 Instalar a Biblioteca Sinric Pro
+### Passo 2.1 Instalar a Biblioteca Sinric Pro
 
 ![Sinric Pro install SinricPro library]({{ site.github.url }}/public/img/sinricpro_arduinoIDE-library-manager.png)
 
-#### 2.2 Código Completo
+### 2.2 Código Completo
 
 
 ```cpp
@@ -300,7 +300,7 @@ void loop() {
 ![Sinric Pro dimmer with Alexa, SmartThings]({{ site.github.url }}/public/img/sinric_pro_switch_with_dimmer_alexa_google_home_smartthings.png)
 
 
-### Solução de Problemas
+## Solução de Problemas
 
 - Não dimeriza? Verifique a etiqueta do fabricante para ver se a lâmpada é dimerizable.
 
@@ -312,7 +312,7 @@ void loop() {
 
 O LED acima acende quando o módulo recebe o sinal PWM do MCU.
 
-- Consulte nossa página de [Solução de Problemas]({{ site.github.url }}/pt/pages/troubleshooting.pt.html) para mais detalhes.
+- Consulte nossa página de [Solução de Problemas]({{ site.github.url }}/pt/pages/troubleshooting.pt) para mais detalhes.
 
  
 > Este documento é código aberto. Viu um erro de digitação? Por favor, crie uma [issue](https://github.com/sinricpro/help-docs)

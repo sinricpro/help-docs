@@ -7,7 +7,7 @@ description: Costruisci un interruttore con dimmer con un ESP32 e un modulo dimm
 
 In questa sezione vediamo come creare un **interruttore con dimmer** con un **ESP32** e poi regolare la luminosità della luce tramite **Amazon Alexa, GoogleHome o SmartThings**.
 
-### Prerequisiti : 
+## Prerequisiti : 
 
 1. ESP32.
 2. YYAC-3S.
@@ -17,12 +17,12 @@ In questa sezione vediamo come creare un **interruttore con dimmer** con un **ES
 
 **Non tutte le lampadine sono dimmerabili.** Controlla l'etichetta del produttore per verificare che la lampadina lo sia.
 
-### Breve introduzione allo YYAC-3S
+## Breve introduzione allo YYAC-3S
 
 Il modulo YYAC-3S permette di regolare l'alimentazione in corrente alternata tramite PWM da un Arduino, ESP8266, ESP32 o Pico W. Si può usare per regolare la velocità dei motori AC e la luminosità delle lampadine dimmerabili. Il circuito è composto da un SCR e da un optoaccoppiatore sul lato di ingresso. Questo impedisce alla corrente di rifluire verso l'MCU e lo isola anche dalla massa, rendendone sicuro l'utilizzo. Il modulo accetta un ingresso PWM da 0 a 255 e può controllare tensioni AC fino a 220V con una corrente massima di 3A.
 
 
-### Cablaggio
+## Cablaggio
   
   ![High Voltage Connectors]({{ site.github.url }}/public/img/sinric_pro_motion_dimmer_switch_wiring.png) 
 
@@ -80,7 +80,7 @@ Il Monitor seriale di Arduino IDE mostrerà la regolazione della lampadina in qu
   <source src="{{ site.github.url }}/public/video/sinricpro-swith-with-dimmer-YYAC3S.mp4" type="video/mp4">
 </video>
 
-### Passo 1 : Crea un nuovo dispositivo in Sinric Pro
+## Passo 1 : Crea un nuovo dispositivo in Sinric Pro
 
 * [Accedi](http://portal.sinric.pro) al tuo account Sinric Pro, apri il menu **Devices** a sinistra e fai clic sul pulsante **Add Device** (in alto a sinistra).
 * Inserisci il nome del dispositivo **Dimmer**, la descrizione **Dimmer** e seleziona il tipo di dispositivo **Switch With Dimming**.
@@ -95,13 +95,13 @@ Il Monitor seriale di Arduino IDE mostrerà la regolazione della lampadina in qu
 
 * Copia **Device Id**, **App Key** e **App Secret** ***Tieni questi valori al sicuro. NON CONDIVIDERLI SU FORUM PUBBLICI !***
 
-### Passo 2 : Collegati a Sinric Pro 
+## Passo 2 : Collegati a Sinric Pro 
 
-#### Passo 2.1 Installa la libreria Sinric Pro
+### Passo 2.1 Installa la libreria Sinric Pro
 
 ![Sinric Pro install SinricPro library]({{ site.github.url }}/public/img/sinricpro_arduinoIDE-library-manager.png)
 
-#### 2.2 Codice completo
+### 2.2 Codice completo
   
 
 ```cpp
@@ -238,7 +238,7 @@ Ora dovresti poter regolare il livello di luminosità dalle app Alexa, Google Ho
 ![Sinric Pro dimmer with Alexa, SmartThings]({{ site.github.url }}/public/img/sinric_pro_switch_with_dimmer_alexa_google_home_smartthings.png)
 
 
-### Risoluzione dei problemi
+## Risoluzione dei problemi
 
 - La luce non si regola ? Controlla l'etichetta del produttore per verificare che la lampadina sia dimmerabile.
 
@@ -250,14 +250,14 @@ Ora dovresti poter regolare il livello di luminosità dalle app Alexa, Google Ho
 
 Il LED qui sopra si accende quando il modulo riceve il segnale PWM dall'MCU. 
 
-- Per maggiori dettagli consulta la nostra pagina [Risoluzione dei problemi]({{ site.github.url }}/it/pages/troubleshooting.it.html).
+- Per maggiori dettagli consulta la nostra pagina [Risoluzione dei problemi]({{ site.github.url }}/it/pages/troubleshooting.it).
 
  
 
-### Tutorial correlati
+## Tutorial correlati
 
-- [Come controllare un ESP32 o ESP8266 con Alexa e Google Home]({{ site.github.url }}/it/pages/tutorials/general/esp32-esp8266-alexa-google-home.it.html)
-- [Interruttore con dimmer con un dimmer AC RobotDyn]({{ site.github.url }}/it/pages/tutorials/dimmable-switch/robotdyn-ac-light-dimmer.it.html)
-- [Striscia LED RGB (5050)]({{ site.github.url }}/it/pages/tutorials/light/LED-Stripe-5050.it.html)
+- [Come controllare un ESP32 o ESP8266 con Alexa e Google Home]({{ site.github.url }}/it/pages/tutorials/general/esp32-esp8266-alexa-google-home.it)
+- [Interruttore con dimmer con un dimmer AC RobotDyn]({{ site.github.url }}/it/pages/tutorials/dimmable-switch/robotdyn-ac-light-dimmer.it)
+- [Striscia LED RGB (5050)]({{ site.github.url }}/it/pages/tutorials/light/LED-Stripe-5050.it)
 
 > Questo documento è open source. Hai trovato un errore? Apri una [issue](https://github.com/sinricpro/help-docs)

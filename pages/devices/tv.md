@@ -36,16 +36,16 @@ Now let's complete the setup process. To do that, you must update the sample ske
 - Copy the device's ID from Sinric -> Devices.
 
 
-#### Tutorial
+## Tutorial
 - Coming soon
 
-#### Sinric Pro C++ SDK: 
+## Sinric Pro C++ SDK: 
 Complete Arduino/ESP8266/ESP32 example is available [here]()
 
-#### Sinric Pro Python SDK: 
+## Sinric Pro Python SDK: 
 Complete Python example is available [here]() 
 
-#### Supported Sinrc Pro actions and events
+## Supported Sinrc Pro actions and events
 - [setPowerState](https://github.com/sinricpro/sample_messages/blob/master/01_PowerState/01_setPowerState/)
 - [setVolume](https://github.com/sinricpro/sample_messages/tree/master/12_SetVolume)
 - [adjustVolume](https://github.com/sinricpro/sample_messages/tree/master/13_AdjustVolume)
@@ -55,14 +55,14 @@ Complete Python example is available [here]()
 - [changeChannel](https://github.com/sinricpro/sample_messages/tree/master/16_ChangeChannel)
 - [skipChannels](https://github.com/sinricpro/sample_messages/tree/master/17_SkipChannels)
 
-#### Supported Alexa capabilities
+## Supported Alexa capabilities
 - [Alexa.PowerController](https://developer.amazon.com/docs/device-apis/alexa-powercontroller.html)
 - [Alexa.Speaker](https://developer.amazon.com/docs/device-apis/alexa-speaker.html)
 - [Alexa.PlaybackController](https://developer.amazon.com/docs/device-apis/alexa-playbackController.html)
 - [Alexa.InputController](https://developer.amazon.com/docs/device-apis/alexa-inputController.html)
 - [Alexa.ChannelController](https://developer.amazon.com/docs/device-apis/alexa-channelController.html)
 
-####  Supported Google Home Traits
+##  Supported Google Home Traits
 - Coming soon
 
 > This document is open source. See a typo? Please create an [issue](https://github.com/sinricpro/help-docs)

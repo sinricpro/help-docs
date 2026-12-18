@@ -3,17 +3,19 @@ title: Home
 weight: 0
 lang: en
 permalink: /
+seo_title: "Sinric Pro Docs: ESP32, ESP8266 and Raspberry Pi with Alexa and Google Home"
+description: "Guides, code and API reference for connecting ESP32, ESP8266, Raspberry Pi and Arduino devices to Alexa, Google Home, SmartThings and Home Assistant with Sinric Pro."
 ---
  
 Welcome to **Sinric Pro** documentation.
 
 **Quick Start**
- - [Control an ESP32 or ESP8266 with Alexa and Google Home]({{ site.github.url }}/pages/tutorials/general/esp32-esp8266-alexa-google-home.html)
- - [Install the Sinric Pro library]({{ site.github.url }}/pages/tutorials/general/install-sinricpro-library.html)
- - More tutorials [here]({{ site.github.url }}/pages/quickstarts.html)
+ - [Control an ESP32 or ESP8266 with Alexa and Google Home]({{ site.github.url }}/pages/tutorials/general/esp32-esp8266-alexa-google-home)
+ - [Install the Sinric Pro library]({{ site.github.url }}/pages/tutorials/general/install-sinricpro-library)
+ - More tutorials [here]({{ site.github.url }}/pages/quickstarts)
 
 **AI assistants**
- - [MCP Server & Skill]({{ site.github.url }}/pages/mcp-server.html) for Claude Code, Codex, Cursor and other AI coding assistants
+ - [MCP Server & Skill]({{ site.github.url }}/pages/mcp-server) for Claude Code, Codex, Cursor and other AI coding assistants
  - [llms.txt]({{ site.github.url }}/llms.txt): index of this documentation for AI tools
 
 **API**
@@ -33,18 +35,18 @@ Welcome to **Sinric Pro** documentation.
  - [x]  [Arduino SAMD21, Adafruit SAMD21, SAMD51, nRF52, STM32, Teensy, SAM DUE SDK](https://github.com/khoih-prog/SinricPro_Generic) *(Community Maintained)*
   
 **Integrations**
- - [Amazon Alexa]({{ site.github.url }}/pages/alexa.html)
- - [Google Home]({{ site.github.url }}/pages/google-home.html)
- - [Samsung SmartThings]({{ site.github.url }}/pages/smartthings.html)
- - [IFTTT]({{ site.github.url }}/pages/ifttt.html)  
- - [Homebridge (Homekit)]({{ site.github.url }}/pages/homebridge.html)  
- - [Home Assistant]({{ site.github.url }}/pages/home-assistant.html)
- - [Apple Shortcuts]({{ site.github.url }}/pages/apple-shortcuts.html)
- - [Node-Red]({{ site.github.url }}/pages/node-red.html)
+ - [Amazon Alexa]({{ site.github.url }}/pages/alexa)
+ - [Google Home]({{ site.github.url }}/pages/google-home)
+ - [Samsung SmartThings]({{ site.github.url }}/pages/smartthings)
+ - [IFTTT]({{ site.github.url }}/pages/ifttt)  
+ - [Homebridge (Homekit)]({{ site.github.url }}/pages/homebridge)  
+ - [Home Assistant]({{ site.github.url }}/pages/home-assistant)
+ - [Apple Shortcuts]({{ site.github.url }}/pages/apple-shortcuts)
+ - [Node-Red]({{ site.github.url }}/pages/node-red)
  
 ## Where to go next?
 
- * To try out Sinric, check out our [Quickstart guide]({{ site.github.url }}/pages/quickstarts.html)
+ * To try out Sinric, check out our [Quickstart guide]({{ site.github.url }}/pages/quickstarts)
  * Example code is available on GitHub
     - [ESP8266, ESP32, Raspberry Pi Pico W SDK](https://github.com/sinricpro/esp8266-esp32-sdk/tree/master/examples)
     - [Micropython SDK](https://github.com/sinricpro/micropython-sinricpro-sdk/tree/main/examples)

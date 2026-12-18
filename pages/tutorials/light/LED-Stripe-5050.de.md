@@ -7,7 +7,7 @@ description: Steuere einen 5050 RGB LED-Streifen mit einem ESP32 oder ESP8266 ü
 
 In diesem Abschnitt zeigen wir dir, wie du einen LED-Lichtstreifen mit **ESP32**, **ESP8266** baust und ihn dann über **Amazon Alexa, Google Home oder SmartThings** steuerst.
 
-### Voraussetzungen : 
+## Voraussetzungen : 
 
 1. ESP32, ESP8266 x 1.
 2. IRF540N MOSFET, STP16nF06L MOSFET, S8050 NPN-Transistor oder BC337 NPN-Transistor x 3 
@@ -18,7 +18,7 @@ In diesem Tutorial verwenden wir BC337 NPN-Transistoren.
 
 ![Sinric Pro light strip 5050 wiring]({{ site.github.url }}/public/img/sinric_pro_light_5050-led-strip-wiring.jpg) 
 
-### Kurze Einführung zu 5050 LED-Streifen
+## Kurze Einführung zu 5050 LED-Streifen
 5050 LED-Streifen sind eine Art von LED-Streifen, die aus einzelnen LEDs bestehen, die in Dreiergruppen angeordnet sind. Jede Dreiergruppe wird als Pixel bezeichnet. Die Pixel sind auf einem langen, dünnen Streifen angeordnet und können auf die benötigte Länge zugeschnitten werden. 5050 LED-Streifen sind in verschiedenen Farben erhältlich, darunter Rot, Grün, Blau, Weiß und Gelb. Sie sind außerdem in verschiedenen Helligkeitsstufen erhältlich. 5050 LED-Streifen sind preisgünstige LED-Streifen, die den teureren Neopixel-Streifen ähnlich aussehen. Die LEDs in 5050 LED-Streifen können jedoch nicht einzeln angesteuert werden. Das bedeutet, dass du immer nur eine Farbe für den gesamten Streifen gleichzeitig verwenden kannst.
 
 
@@ -32,7 +32,7 @@ Hier ist eine Tabelle, die die wichtigsten Unterschiede zwischen 5050 LED-Streif
 | Animationen|    Beschränkt auf gängige Animationen wie Farbwechsel und Dimmen  | Komplexe Animationen mit einzelnen LEDs möglich
  
 
-### Pinout des 5050 RGB LED-Streifens
+## Pinout des 5050 RGB LED-Streifens
 
 Ein Standard-(nicht adressierbarer) 5050 RGB-Streifen hat **4 Pads**: ein gemeinsames Plus-Pad und je ein Pad pro Farbe.
 
@@ -48,7 +48,7 @@ Ein Standard-(nicht adressierbarer) 5050 RGB-Streifen hat **4 Pads**: ein gemein
 - Prüfe die auf dem Streifen aufgedruckte Spannung. 5V- und 12V-Streifen sehen gleich aus.
 - „5050“ ist die Größe jedes LED-Gehäuses: 5,0 mm x 5,0 mm. Jedes Gehäuse enthält eine rote, eine grüne und eine blaue LED.
 
-### Verdrahtung
+## Verdrahtung
 
 ![Sinric Pro light strip 5050 wiring]({{ site.github.url }}/public/img/sinric_pro_light_5050-led-strip.png) 
 ![Sinric Pro light strip 5050 wiring]({{ site.github.url }}/public/img/sinric_pro_light_5050-led-strip-wiring-without-strip.jpg) 
@@ -173,7 +173,7 @@ Der LED-Streifen wechselt die Farben so:
 </video>
 
  
-### Schritt 1 : Ein neues Gerät in Sinric Pro anlegen
+## Schritt 1 : Ein neues Gerät in Sinric Pro anlegen
 
 * [Melde dich an](http://portal.sinric.pro) bei deinem Sinric Pro Konto, gehe links im Menü zu **Devices** und klicke oben links auf **Add Device**.
 * Gib den Gerätenamen **LED strip**, die Beschreibung **My LED strip** ein und wähle als Gerätetyp **Smart Light Bulb**.
@@ -190,13 +190,13 @@ Der LED-Streifen wechselt die Farben so:
 
 * Kopiere **Device Id**, **App Key** und **App Secret** ***Halte diese Werte geheim. TEILE SIE NICHT IN ÖFFENTLICHEN FOREN!***
 
-### Schritt 2 : Mit Sinric Pro verbinden 
+## Schritt 2 : Mit Sinric Pro verbinden 
 
-#### Schritt 2.1 Sinric Pro Bibliothek installieren
+### Schritt 2.1 Sinric Pro Bibliothek installieren
 
 ![Sinric Pro install SinricPro library]({{ site.github.url }}/public/img/sinricpro_arduinoIDE-library-manager.png)
 
-#### 2.2 Vollständiger Code
+### 2.2 Vollständiger Code
   
 
 ```cpp
@@ -395,19 +395,19 @@ Jetzt kannst du den Streifen auch über Alexa, GoogleHome und SmartThings steuer
  
 
 
-### Fehlerbehebung
+## Fehlerbehebung
 
 1. Verwende ein Netzteil, das genug Strom für den LED-Streifen liefern kann. LED-Streifen können viel Strom verbrauchen, deshalb ist es wichtig, ein Netzteil zu verwenden, das den Strombedarf des Streifens deckt.
 
-2. Mehr Details findest du auf unserer Seite [Troubleshooting]({{ site.github.url }}/de/pages/troubleshooting.de.html).
+2. Mehr Details findest du auf unserer Seite [Troubleshooting]({{ site.github.url }}/de/pages/troubleshooting.de).
 
  
 
-### Verwandte Tutorials
+## Verwandte Tutorials
 
-- [ESP32 oder ESP8266 mit Alexa und Google Home steuern]({{ site.github.url }}/de/pages/tutorials/general/esp32-esp8266-alexa-google-home.de.html)
-- [Dimmbarer Schalter mit einem RobotDyn AC Lichtdimmer]({{ site.github.url }}/de/pages/tutorials/dimmable-switch/robotdyn-ac-light-dimmer.de.html)
-- [Dimmbarer Schalter mit einem YYAC-3S Modul]({{ site.github.url }}/de/pages/tutorials/dimmable-switch/YYAC-3S.de.html)
-- [Switch-Tutorial Teil 1: ein Relais ein- und ausschalten]({{ site.github.url }}/de/pages/tutorials/switch/part-1.de.html)
+- [ESP32 oder ESP8266 mit Alexa und Google Home steuern]({{ site.github.url }}/de/pages/tutorials/general/esp32-esp8266-alexa-google-home.de)
+- [Dimmbarer Schalter mit einem RobotDyn AC Lichtdimmer]({{ site.github.url }}/de/pages/tutorials/dimmable-switch/robotdyn-ac-light-dimmer.de)
+- [Dimmbarer Schalter mit einem YYAC-3S Modul]({{ site.github.url }}/de/pages/tutorials/dimmable-switch/YYAC-3S.de)
+- [Switch-Tutorial Teil 1: ein Relais ein- und ausschalten]({{ site.github.url }}/de/pages/tutorials/switch/part-1.de)
 
 > This document is open source. See a typo? Please create an [issue](https://github.com/sinricpro/help-docs)

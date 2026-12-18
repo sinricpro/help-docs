@@ -42,7 +42,7 @@ Der erste Schritt beim Anlegen eines neuen Geräts besteht darin, grundlegende I
     - Blinds
     - Garage Door
     - Camera
-    - Custom Devices (Sobald du ein eigenes Gerät unter [Device Template]({{ site.github.url }}/de/pages/custom-templates.de.html) angelegt hast, erscheint es hier)
+    - Custom Devices (Sobald du ein eigenes Gerät unter [Device Template]({{ site.github.url }}/de/pages/custom-templates.de) angelegt hast, erscheint es hier)
 
   - *Hinweis*: Klicke auf den Link `(How to create a custom device type?)`, wenn du erfahren möchtest, wie man einen eigenen Gerätetyp anlegt.
 
@@ -162,7 +162,7 @@ Zum Beispiel könntest du Custom Settings nutzen, um:
 - eine **Standard-Helligkeitsstufe** für den Start zu konfigurieren.
 
 
-[Vollständiges Settings-Tutorial]({{ site.github.url }}/de/pages/tutorials/general/sinricpro-settings-tutorial.de.html)
+[Vollständiges Settings-Tutorial]({{ site.github.url }}/de/pages/tutorials/general/sinricpro-settings-tutorial.de)
 
 ---
 

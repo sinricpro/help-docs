@@ -7,13 +7,13 @@ description: Controlla un relè con MicroPython su ESP32 usando l'estensione Pym
 
 In questa guida ti accompagniamo passo dopo passo nella configurazione di MicroPython sul tuo ESP32, nella creazione di uno Switch Sinric Pro e infine nel suo controllo con piattaforme smart home come Alexa, Google Home e SmartThings
 
-### Prerequisiti : 
+## Prerequisiti : 
 
 1. Scheda di sviluppo ESP32 x 1.
 2. Modulo relè SPDT x 1.
 3. Cavetti jumper.
 
-### Configurare MicroPython su ESP32
+## Configurare MicroPython su ESP32
 
 1. Installa con pip: `pip install esptool` (serve Python 3.7 o successivo)
 
@@ -28,7 +28,7 @@ In questa guida ti accompagniamo passo dopo passo nella configurazione di MicroP
 `esptool --chip esp32 --port <COM-PORT> --baud 460800 write_flash -z 0x1000 ESP32_GENERIC-20231005-v1.21.0.bin`
 
 
-### Verifica l'installazione:
+## Verifica l'installazione:
 
 1. Usa un programma di terminale seriale (ad es. PuTTY, CoolTerm, Thonny).
 
@@ -52,7 +52,7 @@ print("Hello, MicroPython!")
 
 Per i dettagli consulta la documentazione di MicroPython: [https://docs.micropython.org/en/latest/esp32/quickref.html](https://docs.micropython.org/en/latest/esp32/quickref.html)
 
-### Configurare l'IDE
+## Configurare l'IDE
 
 Per programmare il nostro ESP32 con MicroPython useremo **VS Code** con l'estensione **Pymakr**. Configuriamo quindi l'estensione **Pymakr**
 
@@ -68,7 +68,7 @@ Ricarica VS Code quando ti viene richiesto.
 
 Fai clic sull'icona "Pymakr" nella barra laterale sinistra di VS Code.
 
-### Cablaggio
+## Cablaggio
 
 ![Sinric Pro esp8266 relay wiring]({{ site.github.url }}/public/img/sinric-pro-relay-esp32-switch.png) 
 
@@ -104,9 +104,9 @@ Al termine del caricamento devi eseguire un **Hard reset device**. L'ESP32 si ri
 
 Ora il relè dovrebbe accendersi e spegnersi ogni 5 secondi. Se il relè funziona correttamente, è il momento di passare all'integrazione con Sinric Pro.
 
-### Integrazione con Sinric Pro
+## Integrazione con Sinric Pro
 
-### Passo 1 : Crea un nuovo dispositivo in Sinric Pro
+## Passo 1 : Crea un nuovo dispositivo in Sinric Pro
 
 * [Accedi](http://portal.sinric.pro) al tuo account Sinric Pro, apri il menu **Devices** a sinistra e fai clic sul pulsante **Add Device** (in alto a sinistra).
 * Inserisci il nome del dispositivo **Switch**, la descrizione **My First Switch** e seleziona il tipo di dispositivo **Switch**.
@@ -128,9 +128,9 @@ Per ricevere notifiche push quando il dispositivo va online o offline, attiva l'
 
 * Copia **Device Id**, **App Key** e **App Secret** ***Tieni questi valori al sicuro. NON CONDIVIDERLI SU FORUM PUBBLICI !***
 
-### Passo 2 : Scrittura del codice 
+## Passo 2 : Scrittura del codice 
 
-#### 2.1 Installa la libreria Sinric Pro per MicroPython
+### 2.1 Installa la libreria Sinric Pro per MicroPython
 
 Con mpremote:
 
@@ -147,7 +147,7 @@ mip.install("github:sinricpro/micropython-sinricpro-sdk")`
 
 ![Sinric Pro MicroPython SDK installtion]({{ site.github.url }}/public/img/sinricpro-micropython-install.png)
 
-#### 2.2 Codice completo
+### 2.2 Codice completo
 
 Incolla il codice seguente in `main.py`
 
@@ -237,10 +237,10 @@ Tutto qui.
 
 Ora il dispositivo è connesso al server Sinric Pro e puoi controllarlo tramite l'app Sinric Pro, la skill Alexa, la action Google Home o SmartThings
 
-### Tutorial correlati
+## Tutorial correlati
 
-- [Come controllare un ESP32 o ESP8266 con Alexa e Google Home]({{ site.github.url }}/it/pages/tutorials/general/esp32-esp8266-alexa-google-home.it.html)
-- [Relè con MicroPython su Raspberry Pi Pico W (Thonny)]({{ site.github.url }}/it/pages/tutorials/switch/micropython/how-to-turn-on-and-off-a-relay-using-micropython-raspberry-pi-picow-with-thonny.it.html)
-- [Tutorial Switch parte 1: accendere e spegnere un relè]({{ site.github.url }}/it/pages/tutorials/switch/part-1.it.html)
+- [Come controllare un ESP32 o ESP8266 con Alexa e Google Home]({{ site.github.url }}/it/pages/tutorials/general/esp32-esp8266-alexa-google-home.it)
+- [Relè con MicroPython su Raspberry Pi Pico W (Thonny)]({{ site.github.url }}/it/pages/tutorials/switch/micropython/how-to-turn-on-and-off-a-relay-using-micropython-raspberry-pi-picow-with-thonny.it)
+- [Tutorial Switch parte 1: accendere e spegnere un relè]({{ site.github.url }}/it/pages/tutorials/switch/part-1.it)
 
 > Questo documento è open source. Hai trovato un errore? Apri una [issue](https://github.com/sinricpro/help-docs)

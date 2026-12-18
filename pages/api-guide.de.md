@@ -7,7 +7,7 @@ description: Leitfaden zur Sinric Pro REST API. API-Schlüssel erstellen, authen
 
 SinricPro verwendet REST für seine API. Das heißt, die Daten werden als JSON ausgetauscht, und die Kommunikation folgt den üblichen HTTP-Konventionen.
 
-### Authentifizierung: 
+## Authentifizierung: 
 
 Um mit der SinricPro API zu arbeiten, brauchst du einen API-Schlüssel. Du kannst deine API-Schlüssel im SinricPro Dashboard im Bereich Credentials erstellen und verwalten. Um einen neuen API-Schlüssel zu erstellen, klicke [hier](https://portal.sinric.pro/credential/new/apikey)
 
@@ -15,7 +15,7 @@ Um mit der SinricPro API zu arbeiten, brauchst du einen API-Schlüssel. Du kanns
 ![Sinric Pro - Create a new API key]({{ site.github.url }}/public/img/sinricpro-create-new-api-key.png)
  
 
-#### Alle Geräte abrufen
+### Alle Geräte abrufen
 
 *Anfrage*
 
@@ -37,7 +37,7 @@ curl -H "X-SINRIC-API-KEY: {YOUR-API-KEY-HERE}" https://api.sinric.pro/api/v1/de
 ```
 
 
-#### Ein Gerät abrufen
+### Ein Gerät abrufen
 
 *Anfrage*
 
@@ -59,7 +59,7 @@ curl -H "X-SINRIC-API-KEY: {YOUR-API-KEY-HERE}" https://api.sinric.pro/api/v1/de
 ```
 
 
-#### Ein Gerät einschalten
+### Ein Gerät einschalten
 
 *Anfrage*
 
@@ -82,7 +82,7 @@ Hinweis: `value` ist ein String. Verwende `JSON.stringify()`
 ```
  
 
-#### Auf Zustandsänderungen eines Geräts lauschen
+### Auf Zustandsänderungen eines Geräts lauschen
 
 SinricPro ist auf Geschwindigkeit ausgelegt und vermeidet Blockierungen. Alle Befehlsanfragen kommen in eine Warteschlange und werden asynchron verarbeitet, die Antwort kommt also unter Umständen nicht sofort. Um eine Bestätigung zu erhalten oder den Gerätestatus laufend zu überwachen, abonniere die Aktualisierungen über unseren SSE-Endpunkt (Server-Sent Events).
 
@@ -105,7 +105,7 @@ curl -N --http2 -H "Accept:text/event-stream" -H "X-SINRIC-API-KEY: {YOUR-API-KE
 ```
 
 
-#### Garagentor öffnen 
+### Garagentor öffnen 
 
 *Anfrage*
 
@@ -118,7 +118,7 @@ curl --location 'https://api.sinric.pro/api/v1/devices/{device_id}/action' \
 
 Hinweis: `value` ist ein String. Verwende `JSON.stringify()`
 
-#### Jalousien öffnen
+### Jalousien öffnen
 
 *Anfrage*
 
@@ -131,7 +131,7 @@ curl --location 'https://api.sinric.pro/api/v1/devices/{device_id}/action' \
 
 Hinweis: `value` ist ein String. Verwende `JSON.stringify()`
 
-#### Türklingel auslösen
+### Türklingel auslösen
 
 *Anfrage*
 
@@ -145,7 +145,7 @@ curl --location 'https://api.sinric.pro/api/v1/devices/{device_id}/action' \
 Hinweis: `value` ist ein String. Verwende `JSON.stringify()`
 
 
-#### Benutzerdefinierter Gerätetyp mit Range oder Mode
+### Benutzerdefinierter Gerätetyp mit Range oder Mode
 
 Hinweis: Fähigkeiten wie **Range** oder **Mode** benötigen zusätzlich den Parameter `instanceId`
 
@@ -169,7 +169,7 @@ curl --location 'https://api.sinric.pro/api/v1/devices/{device_id}/action' \
 
 Hinweis: `value` ist ein String. Verwende `JSON.stringify()`
 
-#### Geräte in deinem Konto finden
+### Geräte in deinem Konto finden
 
 *Anfrage*
 
@@ -190,5 +190,5 @@ Alle API-Endpunkte findest du [hier](https://apidocs.sinric.pro/)
 
 Du suchst weitere Beispiele?
 
- - [IFTTT]({{ site.github.url }}/de/pages/ifttt.de.html)  
- - [Apple Shortcuts]({{ site.github.url }}/de/pages/apple-shortcuts.de.html)
+ - [IFTTT]({{ site.github.url }}/de/pages/ifttt.de)  
+ - [Apple Shortcuts]({{ site.github.url }}/de/pages/apple-shortcuts.de)

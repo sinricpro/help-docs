@@ -7,7 +7,7 @@ description: Verdrahte ein RobotDyn AC-Dimmermodul mit einem ESP32 oder ESP8266.
 
 In diesem Abschnitt bauen wir einen **Lichtdimmer mit RobotDyn** und steuern anschließend die Helligkeit über **Alexa, Google Home oder SmartThings**.
 
-### Voraussetzungen : 
+## Voraussetzungen : 
 
 1. ESP32 oder ESP8266 x 1.
 2. RobotDyn AC-Dimmer.
@@ -17,11 +17,11 @@ In diesem Abschnitt bauen wir einen **Lichtdimmer mit RobotDyn** und steuern ans
 
 **Nicht alle Glühlampen sind dimmbar.** Prüfe das Etikett des Herstellers, um festzustellen, ob die Lampe dimmbar ist.
 
-### Kurze Einführung zum RobotDyn AC-Dimmermodul
+## Kurze Einführung zum RobotDyn AC-Dimmermodul
 
 Das RobotDyn AC-Dimmermodul ist ein Gerät, mit dem du die Helligkeit von AC-Leuchtmitteln über einen Mikrocontroller steuern kannst. Es ist ein kleines und einfach zu nutzendes Modul, das mit Mikrocontrollern wie dem ESP8266 oder ESP32 verwendet werden kann. Das Modul arbeitet mit einem Triac, um den Stromfluss zur Lampe zu steuern. Der Triac ist ein Halbleiterbauteil, mit dem sich AC-Strom ein- und ausschalten lässt. Das RobotDyn AC-Dimmermodul nutzt ein PWM-Signal, um den Triac zu steuern, der wiederum die Helligkeit der Lampe regelt.
 
-### Verdrahtung des RobotDyn AC-Dimmers
+## Verdrahtung des RobotDyn AC-Dimmers
 
 Mit der folgenden Pin-Zuordnungstabelle kannst du deinen ESP32/ESP8266 mit dem RobotDyn AC-Dimmermodul verbinden.
 
@@ -65,11 +65,11 @@ Verbinde das RobotDyn-Modul wie folgt mit dem Mikrocontroller:
 | ESP32     |    4              | 2
 
 
-### RBDdimmer Bibliothek (RBDdimmer.h)
+## RBDdimmer Bibliothek (RBDdimmer.h)
 
 Der Code in diesem Tutorial nutzt die [RBDdimmer](https://github.com/RobotDynOfficial/RBDDimmer) Bibliothek von RobotDyn. Lade sie als ZIP-Datei von GitHub herunter und füge sie in der Arduino IDE über **Sketch > Include Library > Add .ZIP Library** hinzu.
 
-#### Parameter des dimmerLamp-Konstruktors
+### Parameter des dimmerLamp-Konstruktors
 
 ```c++
 #include <RBDdimmer.h>
@@ -88,7 +88,7 @@ dimmerLamp dimmer(outputPin);
 
 Auf einem ESP32 sind die GPIOs 34, 35, 36 und 39 reine Eingänge. Sie können für den Zero-Cross-Pin genutzt werden, aber nicht für den PWM-Ausgangspin.
 
-#### Funktionen
+### Funktionen
 
 | Funktion | Beschreibung |
 | --- | --- |
@@ -163,7 +163,7 @@ Der Serial Monitor der Arduino IDE zeigt das Dimmen so an:
   <source src="{{ site.github.url }}/public/video/sinricpro-swith-with-dimmer-RobotDyn.mp4" type="video/mp4">
 </video>
 
-### Schritt 1 : Neues Gerät in Sinric Pro anlegen
+## Schritt 1 : Neues Gerät in Sinric Pro anlegen
 
 * [Melde dich](http://portal.sinric.pro) bei deinem Sinric Pro Konto an, öffne links das Menü **Devices** und klicke auf **Add Device** (oben links).
 * Gib als Gerätenamen **Dimmer**, als Beschreibung **Dimmer** ein und wähle als Gerätetyp **Switch With Dimming**.
@@ -178,13 +178,13 @@ Der Serial Monitor der Arduino IDE zeigt das Dimmen so an:
 
 * Kopiere **Device Id**, **App Key** und **App Secret**. ***Halte diese Werte geheim. TEILE SIE NICHT IN ÖFFENTLICHEN FOREN!***
 
-### Schritt 2 : Mit Sinric Pro verbinden 
+## Schritt 2 : Mit Sinric Pro verbinden 
 
-#### Schritt 2.1 Sinric Pro Bibliothek installieren
+### Schritt 2.1 Sinric Pro Bibliothek installieren
 
 ![Sinric Pro install SinricPro library]({{ site.github.url }}/public/img/sinricpro_arduinoIDE-library-manager.png)
 
-#### 2.2 Vollständiger Code
+### 2.2 Vollständiger Code
 
 
 ```cpp
@@ -318,7 +318,7 @@ void loop() {
 ![Sinric Pro dimmer with Alexa, SmartThings]({{ site.github.url }}/public/img/sinric_pro_switch_with_dimmer_alexa_google_home_smartthings.png)
 
 
-### Fehlerbehebung
+## Fehlerbehebung
 
 - Dimmt nicht? Prüfe das Etikett des Herstellers, um festzustellen, ob die Glühlampe dimmbar ist.
 
@@ -330,15 +330,15 @@ void loop() {
 
 Die obige LED leuchtet, wenn das Modul das PWM-Signal vom MCU empfängt. 
 
-- Weitere Informationen findest du auf unserer Seite [Fehlerbehebung]({{ site.github.url }}/de/pages/troubleshooting.de.html).
+- Weitere Informationen findest du auf unserer Seite [Fehlerbehebung]({{ site.github.url }}/de/pages/troubleshooting.de).
 
  
 
-### Verwandte Tutorials
+## Verwandte Tutorials
 
-- [ESP32 oder ESP8266 mit Alexa und Google Home steuern]({{ site.github.url }}/de/pages/tutorials/general/esp32-esp8266-alexa-google-home.de.html)
-- [Dimmbarer Schalter mit einem YYAC-3S-Modul]({{ site.github.url }}/de/pages/tutorials/dimmable-switch/YYAC-3S.de.html)
-- [RGB LED-Streifen (5050)]({{ site.github.url }}/de/pages/tutorials/light/LED-Stripe-5050.de.html)
-- [Switch Tutorial Teil 1: ein Relais ein- und ausschalten]({{ site.github.url }}/de/pages/tutorials/switch/part-1.de.html)
+- [ESP32 oder ESP8266 mit Alexa und Google Home steuern]({{ site.github.url }}/de/pages/tutorials/general/esp32-esp8266-alexa-google-home.de)
+- [Dimmbarer Schalter mit einem YYAC-3S-Modul]({{ site.github.url }}/de/pages/tutorials/dimmable-switch/YYAC-3S.de)
+- [RGB LED-Streifen (5050)]({{ site.github.url }}/de/pages/tutorials/light/LED-Stripe-5050.de)
+- [Switch Tutorial Teil 1: ein Relais ein- und ausschalten]({{ site.github.url }}/de/pages/tutorials/switch/part-1.de)
 
 > Dieses Dokument ist Open Source. Hast du einen Tippfehler gefunden? Erstelle bitte ein [Issue](https://github.com/sinricpro/help-docs)

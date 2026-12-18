@@ -7,18 +7,18 @@ description: Controla un relé con un ESP32, ESP8266 o Raspberry Pi usando Alexa
 
 En esta sección veremos cómo crear un **Switch** de Sinric Pro para **ESP32**, **ESP8266** o **Raspberry Pi Zero W** y cómo controlarlo después con **Alexa, Google Home o SmartThings**.
 
-### Requisitos previos : 
+## Requisitos previos : 
 
 1. ESP32, ESP8266 o RaspPi W x 1.
 2. Controlador de relé SPDT x 1.
 3. Cables puente.
 
 ![Sinric Pro esp8266 esp32 picow]({{ site.github.url }}/public/img/esp32-esp8266-picow.png) 
-### Introducción rápida al relé
+## Introducción rápida al relé
 
 Un relé es un interruptor accionado eléctricamente que se puede encender o apagar mediante una señal de bajo voltaje. Es similar a un interruptor normal en el sentido de que permite o no el paso de corriente, pero se puede controlar con un voltaje mucho menor. Esto hace que los relés sean ideales para MCU en los que es necesario controlar un circuito de alto voltaje con una señal de bajo voltaje.
 
-#### Cómo funciona
+### Cómo funciona
 
 El funcionamiento de un relé puede variar según el fabricante, el cableado y el tipo de controlador de relé que se use. Algunos controladores de relé requieren una señal de nivel alto del MCU para activar el relé, mientras que otros requieren una señal de nivel bajo. Es importante revisar las especificaciones del controlador de relé antes de usarlo, para asegurarte de que es compatible con tu MCU.
 
@@ -48,7 +48,7 @@ El módulo de relé de la imagen anterior tiene un único conector con tres zóc
 
 Los contactos normalmente abiertos (NO) y normalmente cerrados (NC) te permiten usar un pin para controlar dos circuitos independientes según tus necesidades. Por ejemplo, podrías usar un pin para controlar la alimentación de una bombilla y otro pin para controlar la alimentación de un motor. Cuando el pin está en alto/bajo, la bombilla se encenderá; en caso contrario, se encenderá el motor.
 
-### Cableado
+## Cableado
 
 ![Sinric Pro esp8266 relay wiring]({{ site.github.url }}/public/img/sinric-pro-relay-esp32-switch.png) 
 
@@ -91,7 +91,7 @@ void loop() {
 [Ver este código en GitHub Gist](https://gist.github.com/kakopappa/baf926bc8b0821f048fe53540e254212)
 
 
-### Paso 1 : Crea un nuevo dispositivo en Sinric Pro
+## Paso 1 : Crea un nuevo dispositivo en Sinric Pro
 
 * [Inicia sesión](http://portal.sinric.pro) en tu cuenta de Sinric Pro, ve al menú **Devices** a la izquierda y haz clic en el botón **Add Device** (arriba a la izquierda).
 * Escribe el nombre del dispositivo **Switch**, la descripción **My First Switch** y selecciona el tipo de dispositivo **Switch**.
@@ -113,16 +113,16 @@ Para recibir notificaciones push cuando tu dispositivo se conecte o desconecte, 
 
 * Copia **Device Id**, **App Key** y **App Secret** ***Mantén estos valores seguros. ¡NO LOS COMPARTAS EN FOROS PÚBLICOS!***
 
-### Paso 2 : Programación 
+## Paso 2 : Programación 
 
-#### 2.1 Instala la librería Sinric Pro
+### 2.1 Instala la librería Sinric Pro
 
 ![Sinric Pro install SinricPro library]({{ site.github.url }}/public/img/sinricpro_arduinoIDE-library-manager.png)
 
 
 Puedes **generar el código** usando la función **Zero Code** o escribirlo tú mismo. Si no tienes experiencia programando, te recomendamos usar la función Zero Code en el Portal para generar el código, descargarlo y flashearlo.
 
-#### 2.2 Código completo
+### 2.2 Código completo
 
 
 ```cpp
@@ -220,7 +220,7 @@ Ahora deberías poder controlar el relé a través del Portal como en el siguien
   <source src="{{ site.github.url }}/public/video/portal-relay-on-off.mp4" type="video/mp4">
 </video>
 
-### Paso 3 : Vincula la skill de Alexa de [Sinric Pro](https://www.amazon.com/dp/B07ZT5VDT8) con tu cuenta.
+## Paso 3 : Vincula la skill de Alexa de [Sinric Pro](https://www.amazon.com/dp/B07ZT5VDT8) con tu cuenta.
 
 <div align="center">
   <table >
@@ -240,7 +240,7 @@ Ahora deberías poder controlar el relé a través del Portal como en el siguien
   </table>
 </div>
 
-### Paso 4 : Vincula la action de Google Home de [Sinric Pro](https://assistant.google.com/services/a/uid/000000c715375dd7?hl=en) con tu cuenta.
+## Paso 4 : Vincula la action de Google Home de [Sinric Pro](https://assistant.google.com/services/a/uid/000000c715375dd7?hl=en) con tu cuenta.
 
 <div align="center">
   <table >
@@ -260,7 +260,7 @@ Ahora deberías poder controlar el relé a través del Portal como en el siguien
   </table>
 </div>
 
-### Paso 5 : Vincula [Sinric Pro](https://assistant.google.com/services/a/uid/000000c715375dd7?hl=en) con SmartThings en tu cuenta.
+## Paso 5 : Vincula [Sinric Pro](https://assistant.google.com/services/a/uid/000000c715375dd7?hl=en) con SmartThings en tu cuenta.
 
 <div align="center">
   <table >
@@ -278,18 +278,18 @@ Ahora deberías poder controlar el relé a través del Portal como en el siguien
   </table>
 </div> 
 
-Continúa con la [parte 2]({{ site.github.url }}/es/pages/tutorials/switch/part-2.es.html) de esta serie de artículos para aprender a añadir un pulsador que controle el relé.
+Continúa con la [parte 2]({{ site.github.url }}/es/pages/tutorials/switch/part-2.es) de esta serie de artículos para aprender a añadir un pulsador que controle el relé.
 
 
-### Solución de problemas
-Consulta nuestra página de [Solución de problemas]({{ site.github.url }}/es/pages/troubleshooting.es.html) para posibles soluciones a tu problema.
+## Solución de problemas
+Consulta nuestra página de [Solución de problemas]({{ site.github.url }}/es/pages/troubleshooting.es) para posibles soluciones a tu problema.
 
-### Tutoriales relacionados
+## Tutoriales relacionados
 
-- [Cómo controlar un ESP32 o ESP8266 con Alexa y Google Home]({{ site.github.url }}/es/pages/tutorials/general/esp32-esp8266-alexa-google-home.es.html)
-- [Tutorial de Switch, parte 2: controla el relé con un pulsador]({{ site.github.url }}/es/pages/tutorials/switch/part-2.es.html)
-- [Tutorial de Switch, parte 3: varios relés y pulsadores]({{ site.github.url }}/es/pages/tutorials/switch/part-3.es.html)
-- [Relé con MicroPython en ESP32]({{ site.github.url }}/es/pages/tutorials/switch/micropython/how-to-turn-on-and-off-a-relay-using-micropython.es.html)
-- [Interruptor regulable con un regulador de luz AC RobotDyn]({{ site.github.url }}/es/pages/tutorials/dimmable-switch/robotdyn-ac-light-dimmer.es.html)
+- [Cómo controlar un ESP32 o ESP8266 con Alexa y Google Home]({{ site.github.url }}/es/pages/tutorials/general/esp32-esp8266-alexa-google-home.es)
+- [Tutorial de Switch, parte 2: controla el relé con un pulsador]({{ site.github.url }}/es/pages/tutorials/switch/part-2.es)
+- [Tutorial de Switch, parte 3: varios relés y pulsadores]({{ site.github.url }}/es/pages/tutorials/switch/part-3.es)
+- [Relé con MicroPython en ESP32]({{ site.github.url }}/es/pages/tutorials/switch/micropython/how-to-turn-on-and-off-a-relay-using-micropython.es)
+- [Interruptor regulable con un regulador de luz AC RobotDyn]({{ site.github.url }}/es/pages/tutorials/dimmable-switch/robotdyn-ac-light-dimmer.es)
 
 > Este documento es de código abierto. ¿Ves un error? Por favor, crea un [issue](https://github.com/sinricpro/help-docs)

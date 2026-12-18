@@ -9,7 +9,7 @@ Sinric Pro tiene una **skill oficial de Alexa Smart Home**. Una vez vinculada la
 
 No necesitas escribir tu propia skill, y tu dispositivo no tiene que estar en la misma red que tu Echo.
 
-### Vincula la skill de Sinric Pro
+## Vincula la skill de Sinric Pro
 
 * Abre la app Amazon Alexa.
 * Ve a **Skills y juegos**.
@@ -20,26 +20,26 @@ No necesitas escribir tu propia skill, y tu dispositivo no tiene que estar en la
 
 Tus dispositivos de Sinric Pro aparecen ahora en **Dispositivos** en la app Alexa.
 
-### Añadir más dispositivos después
+## Añadir más dispositivos después
 
 Crea el dispositivo en el [Portal de Sinric Pro](https://portal.sinric.pro) y vuelve a decir *"Alexa, descubre dispositivos"*. No tienes que vincular la skill otra vez.
 
 El nombre del dispositivo en Sinric Pro es el nombre que Alexa reconoce. Elige un nombre fácil de pronunciar y distinto del de tus otros dispositivos.
 
-### Qué puedes decir
+## Qué puedes decir
 
 *"Alexa, enciende Switch"*, *"Alexa, pon la lámpara al 50 por ciento"*, *"Alexa, ¿cuál es la temperatura del salón?"*
 
-Los comandos de voz de cada tipo de dispositivo están en [Utterances]({{ site.github.url }}/pages/utterances.html) (en inglés).
+Los comandos de voz de cada tipo de dispositivo están en [Utterances]({{ site.github.url }}/pages/utterances) (en inglés).
 
-### Rutinas y anuncios
+## Rutinas y anuncios
 
 Sensores como los de contacto, los de movimiento y los timbres pueden activar rutinas de Alexa:
 
-- [Enviar anuncios a Alexa]({{ site.github.url }}/es/pages/tutorials/general/how-to-send-announcements-to-alexa.es.html)
-- [Tutorial del timbre]({{ site.github.url }}/es/pages/tutorials/doorbell/doorbell.es.html)
+- [Enviar anuncios a Alexa]({{ site.github.url }}/es/pages/tutorials/general/how-to-send-announcements-to-alexa.es)
+- [Tutorial del timbre]({{ site.github.url }}/es/pages/tutorials/doorbell/doorbell.es)
 
-### Solución de problemas
+## Solución de problemas
 
 **Alexa no encuentra el dispositivo**
 
@@ -49,15 +49,15 @@ Sensores como los de contacto, los de movimiento y los timbres pueden activar ru
 
 **Alexa dice que el dispositivo no responde**
 
-- El dispositivo está desconectado. Comprueba en el Portal que está conectado y consulta la página [Troubleshooting]({{ site.github.url }}/es/pages/troubleshooting.es.html).
+- El dispositivo está desconectado. Comprueba en el Portal que está conectado y consulta la página [Troubleshooting]({{ site.github.url }}/es/pages/troubleshooting.es).
 
 **¿Usas Espalexa o fauxmoESP?**
 
-Esas librerías emulan un puente Hue en tu red local y no forman parte de Sinric Pro. Consulta [¿Espalexa o fauxmoESP "Device Not Found"?]({{ site.github.url }}/es/pages/tutorials/general/device-not-found-fauxmoESP-espalexa.es.html).
+Esas librerías emulan un puente Hue en tu red local y no forman parte de Sinric Pro. Consulta [¿Espalexa o fauxmoESP "Device Not Found"?]({{ site.github.url }}/es/pages/tutorials/general/device-not-found-fauxmoESP-espalexa.es).
 
-### Empezar
+## Empezar
 
-- [Cómo controlar un ESP32 o ESP8266 con Alexa y Google Home]({{ site.github.url }}/es/pages/tutorials/general/esp32-esp8266-alexa-google-home.es.html)
-- [Tutoriales de inicio rápido]({{ site.github.url }}/es/pages/quickstarts.es.html)
+- [Cómo controlar un ESP32 o ESP8266 con Alexa y Google Home]({{ site.github.url }}/es/pages/tutorials/general/esp32-esp8266-alexa-google-home.es)
+- [Tutoriales de inicio rápido]({{ site.github.url }}/es/pages/quickstarts.es)
 
 > This document is open source. See a typo? Please create an [issue](https://github.com/sinricpro/help-docs)

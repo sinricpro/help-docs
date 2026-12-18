@@ -4,9 +4,9 @@ layout: post
 description: Control multiple relays with multiple push buttons on one ESP32 or ESP8266, with Alexa and Google Home.
 ---
 
-In this section, we will continue from [Part 2]({{ site.github.url }}/pages/tutorials/switch/part-2.html) and add multiple relays and tactile buttons (aka push buttons)
+In this section, we will continue from [Part 2]({{ site.github.url }}/pages/tutorials/switch/part-2) and add multiple relays and tactile buttons (aka push buttons)
 
-### Prerequisites : 
+## Prerequisites : 
 
 Following components are required.
 
@@ -18,9 +18,9 @@ Following components are required.
 | 10K ohm resistor            |    4     | 
 | Jumper Wires                |    4     | 
  
-### Wiring
+## Wiring
  
-We are going to use Pull-Down method to wire our push button. If you are not sure what that means, please refer [Part 2]({{ site.github.url }}/pages/tutorials/switch/part-2.html) for more details.
+We are going to use Pull-Down method to wire our push button. If you are not sure what that means, please refer [Part 2]({{ site.github.url }}/pages/tutorials/switch/part-2) for more details.
 
 
 | MCU       | Pin     | Component     |
@@ -241,17 +241,17 @@ void loop()
 [View this code on GitHub Gist](https://gist.github.com/kakopappa/4c23e8fa19ffe37730cb0995dc2e15a9)
 
  
-### Troubleshooting
-Please refer to our [Troubleshooting]({{ site.github.url }}/pages/troubleshooting.html) page for possible solutions to your issue.
+## Troubleshooting
+Please refer to our [Troubleshooting]({{ site.github.url }}/pages/troubleshooting) page for possible solutions to your issue.
 
 
  
 
-### Related tutorials
+## Related tutorials
 
-- [How to control an ESP32 or ESP8266 with Alexa and Google Home]({{ site.github.url }}/pages/tutorials/general/esp32-esp8266-alexa-google-home.html)
-- [Switch tutorial part 1: turn a relay on and off]({{ site.github.url }}/pages/tutorials/switch/part-1.html)
-- [Switch tutorial part 2: toggle the relay with a button]({{ site.github.url }}/pages/tutorials/switch/part-2.html)
-- [Modules: several devices on one board]({{ site.github.url }}/pages/modules.html)
+- [How to control an ESP32 or ESP8266 with Alexa and Google Home]({{ site.github.url }}/pages/tutorials/general/esp32-esp8266-alexa-google-home)
+- [Switch tutorial part 1: turn a relay on and off]({{ site.github.url }}/pages/tutorials/switch/part-1)
+- [Switch tutorial part 2: toggle the relay with a button]({{ site.github.url }}/pages/tutorials/switch/part-2)
+- [Modules: several devices on one board]({{ site.github.url }}/pages/modules)
 
 > This document is open source. See a typo? Please create an [issue](https://github.com/sinricpro/help-docs)

@@ -7,13 +7,21 @@ youtubeId2: HEMifE1Xm7E
 description: Resolva problemas comuns do Sinric Pro no ESP32 e ESP8266. Conexão instável, dispositivo offline, Alexa ou Google Home sem resposta.
 ---
 
-### Dicas de solução de problemas 
+## Dicas de solução de problemas 
 
 * Sempre comece tentando nossos sketches de exemplo, alterando apenas as credenciais. Eles foram totalmente testados e funcionam corretamente.
 
 * Há um problema conhecido no ESP32 e ESP8266 onde o WiFi fica instável quando ADC é usado.
 
-* Habilite o logging e verifique erros e desconexões. Para habilitar logs do Sinric Pro SDK, adicione ``#define ENABLE_DEBUG`` no topo do sketch.
+* Habilite os logs do SDK para ver o que está sendo enviado e recebido, e para verificar erros e desconexões. Adicione `#define ENABLE_DEBUG` **antes** de `#include "SinricPro.h"`:
+
+    ```c++
+    #define ENABLE_DEBUG
+    #include "SinricPro.h"
+    ...
+    ```
+
+    Abra o Monitor Serial para ver os logs.
 
     * Para habilitar logs do ESP8266, no Arduino IDE:
 

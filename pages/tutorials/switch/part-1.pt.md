@@ -7,7 +7,7 @@ description: Controle um relé com ESP32, ESP8266 ou Raspberry Pi usando Alexa, 
 
 Nesta seção vamos criar um **Interruptor** Sinric Pro para **ESP32**, **ESP8266** ou **Raspberry Pi Zero W** e depois controlar via **Alexa, Google Home ou SmartThings**.
 
-### Pré-requisitos:
+## Pré-requisitos:
 
 1. ESP32, ESP8266 ou RaspPi W x 1.
 2. Controlador de relé SPDT x 1.
@@ -15,11 +15,11 @@ Nesta seção vamos criar um **Interruptor** Sinric Pro para **ESP32**, **ESP826
 
 ![Sinric Pro esp8266 esp32 picow]({{ site.github.url }}/public/img/esp32-esp8266-picow.png) 
 
-### Introdução rápida ao Relé
+## Introdução rápida ao Relé
 
 Um relé é um interruptor operado eletricamente que pode ser ligado ou desligado por um sinal de baixa tensão. É como um interruptor regular no sentido de que permite que a corrente flua ou não, mas pode ser controlado por uma tensão muito menor. Isso torna os relés ideais para MCUs onde é necessário controlar um circuito de alta tensão com um sinal de baixa tensão.
 
-#### Como funciona
+### Como funciona
 
 A operação de um relé pode variar dependendo do fabricante, da fiação e do tipo de controlador de relé sendo usado. Alguns controladores de relé requerem um sinal de alto nível do MCU para ativar o relé, enquanto outros requerem um sinal de baixo nível. É importante verificar as especificações do controlador de relé antes de usá-lo para garantir que seja compatível com seu MCU.
 
@@ -48,7 +48,7 @@ O módulo relé acima tem um único conector com três soquetes: **Comum (COM)**
 
 Os contatos normalmente aberto (NO) e normalmente fechado (NC) permitem que você use um pino para controlar dois circuitos separados dependendo de seus requisitos. Por exemplo, você poderia usar um pino para controlar a energia de uma lâmpada e outro pino para controlar a energia de um motor. Quando o pino estiver alto/baixo, a lâmpada acenderá, caso contrário o motor ligará.
 
-### Fiação
+## Fiação
 
 ![Sinric Pro esp8266 relay wiring]({{ site.github.url }}/public/img/sinric-pro-relay-esp32-switch.png) 
 
@@ -91,7 +91,7 @@ void loop() {
 [View this code on GitHub Gist](https://gist.github.com/kakopappa/baf926bc8b0821f048fe53540e254212)
 
 
-### Passo 1: Criar um novo dispositivo no Sinric Pro
+## Passo 1: Criar um novo dispositivo no Sinric Pro
 
 * [Faça login](http://portal.sinric.pro) na sua conta Sinric Pro, vá ao menu **Dispositivos** à esquerda e clique no botão **Adicionar Dispositivo** (no canto superior esquerdo).
 * Digite o nome do dispositivo **Interruptor**, descrição **Meu Primeiro Interruptor** e selecione o tipo de dispositivo como **Switch**.
@@ -112,15 +112,15 @@ Para receber notificações push quando seu dispositivo ficar online ou offline,
 
 * Copie o **ID do Dispositivo**, **Chave do App** e **Segredo do App** ***Mantenha esses valores seguros. NÃO OS COMPARTILHE EM FÓRUNS PÚBLICOS!***
 
-### Passo 2: Programação
+## Passo 2: Programação
 
-#### 2.1 Instalar a Biblioteca Sinric Pro
+### 2.1 Instalar a Biblioteca Sinric Pro
 
 ![Sinric Pro install SinricPro library]({{ site.github.url }}/public/img/sinricpro_arduinoIDE-library-manager.png)
 
 Você pode **gerar o código** usando o recurso **Zero Code** ou escrevê-lo você mesmo. Se você não tem experiência em programação, recomendamos usar o recurso Zero Code no Portal para gerar o código, baixar e carregar.
 
-#### 2.2 Código Completo
+### 2.2 Código Completo
 
 
 ```cpp
@@ -218,7 +218,7 @@ Agora você deve conseguir controlar o relé via Portal como no vídeo abaixo.
   <source src="{{ site.github.url }}/public/video/portal-relay-on-off.mp4" type="video/mp4">
 </video>
 
-### Passo 3: Vincular a Skill [Sinric Pro](https://www.amazon.com/dp/B07ZT5VDT8) da Alexa com sua conta.
+## Passo 3: Vincular a Skill [Sinric Pro](https://www.amazon.com/dp/B07ZT5VDT8) da Alexa com sua conta.
 
 <div align="center">
   <table >
@@ -238,7 +238,7 @@ Agora você deve conseguir controlar o relé via Portal como no vídeo abaixo.
   </table>
 </div>
 
-### Passo 4: Vincular a ação [Sinric Pro](https://assistant.google.com/services/a/uid/000000c715375dd7?hl=en) do Google Home com sua conta.
+## Passo 4: Vincular a ação [Sinric Pro](https://assistant.google.com/services/a/uid/000000c715375dd7?hl=en) do Google Home com sua conta.
 
 <div align="center">
   <table >
@@ -258,7 +258,7 @@ Agora você deve conseguir controlar o relé via Portal como no vídeo abaixo.
   </table>
 </div>
 
-### Passo 5: Vincular [Sinric Pro](https://assistant.google.com/services/a/uid/000000c715375dd7?hl=en) SmartThings com sua conta.
+## Passo 5: Vincular [Sinric Pro](https://assistant.google.com/services/a/uid/000000c715375dd7?hl=en) SmartThings com sua conta.
 
 <div align="center">
   <table >
@@ -276,9 +276,9 @@ Agora você deve conseguir controlar o relé via Portal como no vídeo abaixo.
   </table>
 </div> 
 
-Continue para a [Parte 2]({{ site.github.url }}/pt/pages/tutorials/switch/part-2.html) desta série de artigos para aprender como adicionar um botão para alternar o relé.
+Continue para a [Parte 2]({{ site.github.url }}/pt/pages/tutorials/switch/part-2) desta série de artigos para aprender como adicionar um botão para alternar o relé.
 
-### Solução de Problemas
-Consulte nossa página de [Solução de Problemas]({{ site.github.url }}/pt/pages/troubleshooting.html) para possíveis soluções para seu problema.
+## Solução de Problemas
+Consulte nossa página de [Solução de Problemas]({{ site.github.url }}/pt/pages/troubleshooting) para possíveis soluções para seu problema.
 
 > Este documento é código aberto. Viu um erro de digitação? Por favor, crie uma [issue](https://github.com/sinricpro/help-docs)

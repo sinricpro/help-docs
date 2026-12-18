@@ -7,13 +7,13 @@ description: Conecte um sensor de temperatura LM35, LM335 ou LM34 a um ESP32 ou 
 
 Nesta seção vamos criar um **Sensor de Temperatura** usando **ESP32**, **ESP8266** e depois visualizar a temperatura via **Alexa, Google Home ou SmartThings**.
 
-### Pré-requisitos:
+## Pré-requisitos:
 
 1. ESP32, ESP8266 x 1.
 2. LM35, LM335 e LM34 x 1.
 3. Cabos Jumper.
 
-### Introdução rápida ao Sensor de Temperatura
+## Introdução rápida ao Sensor de Temperatura
 
 Os sensores de temperatura LM35/LM34 são sensores de temperatura de circuito integrado linear que funcionam medindo a queda de tensão entre a base e o emissor de um transistor conectado como diodo. A queda de tensão entre a base e o emissor de um transistor conectado como diodo diminui a uma taxa conhecida à medida que a temperatura aumenta.
 
@@ -23,7 +23,7 @@ Os sensores de temperatura LM35/LM34 são sensores de temperatura de circuito in
 
 - LM335 fornece medições de temperatura em Kelvin (ºK)
 
-### LM35 vs LM335 vs LM34: qual é a diferença?
+## LM35 vs LM335 vs LM34: qual é a diferença?
 
 Os três sensores fornecem uma tensão analógica que sobe 10 mV por grau. Eles diferem na escala de temperatura, na tensão de alimentação e na forma de ligação.
 
@@ -44,7 +44,7 @@ Os três sensores fornecem uma tensão analógica que sobe 10 mV por grau. Eles 
 
 O LM35 e o LM34 precisam de pelo menos 4 V e 5 V, então alimente-os pelo pino **5V / VIN**, e não pelo 3.3V.
 
-### Pinagem do LM35, LM34 e LM335
+## Pinagem do LM35, LM34 e LM335
 
 Segure o encapsulamento TO-92 com o **lado plano voltado para você e os terminais para baixo**. Da esquerda para a direita:
 
@@ -54,11 +54,11 @@ Segure o encapsulamento TO-92 com o **lado plano voltado para você e os termina
 | LM34 | +Vs (alimentação) | Vout | GND |
 | LM335 | ADJ (deixe desconectado) | + (saída) | − (GND) |
 
-### Fiação para LM35 ou LM34 com ESP8266
+## Fiação para LM35 ou LM34 com ESP8266
 
 ![Sinric Pro LM35 or LM34 wiring]({{ site.github.url }}/public/img/sinricpro_temperature_sensor_LM35-and-LM34_Wiring.png) 
 
-### Fiação para LM335 com ESP8266
+## Fiação para LM335 com ESP8266
 
 ![Sinric Pro LM335 wiring]({{ site.github.url }}/public/img/sinricpro_temperature_sensor_LM335_Wiring.png) 
 
@@ -112,7 +112,7 @@ void loop()
 [View this code on GitHub Gist](https://gist.github.com/kakopappa/35beffd648f962299c7df485b7f13124)
 
  
-### Passo 1: Criar um novo dispositivo no Sinric Pro
+## Passo 1: Criar um novo dispositivo no Sinric Pro
 
 * [Faça login](http://portal.sinric.pro) na sua conta Sinric Pro, vá ao menu **Dispositivos** à esquerda e clique no botão **Adicionar Dispositivo** (no canto superior esquerdo).
 * Digite o nome do dispositivo **Sensor de Temperatura**, descrição **Meu Sensor de Temperatura** e selecione o tipo de dispositivo como **Temperature Sensor**.
@@ -133,15 +133,15 @@ Você pode definir o limite aqui para receber uma notificação push via aplicat
 
 * Copie o **ID do Dispositivo**, **Chave do App** e **Segredo do App** ***Mantenha esses valores seguros. NÃO OS COMPARTILHE EM FÓRUNS PÚBLICOS!***
 
-### Passo 2: Conectar ao Sinric Pro
+## Passo 2: Conectar ao Sinric Pro
 
-#### Passo 2.1 Instalar a Biblioteca Sinric Pro
+### Passo 2.1 Instalar a Biblioteca Sinric Pro
 
 ![Sinric Pro install SinricPro library]({{ site.github.url }}/public/img/sinricpro_arduinoIDE-library-manager.png)
  
 Você pode **gerar o código** usando o recurso **Zero Code** ou escrevê-lo você mesmo. Se você não tem experiência em programação, recomendamos usar o recurso Zero Code no Portal para gerar o código, baixar e carregar.
 
-#### 2.2 Código Completo
+### 2.2 Código Completo
   
 
 ```cpp
@@ -297,7 +297,7 @@ Agora você deve conseguir visualizar a temperatura via App Sinric Pro
 
 Note que o aplicativo Google Home mostra o sensor de temperatura como um Termostato devido às limitações do Google Home.
 
-### Solução de Problemas
-1. Consulte nossa página de [Solução de Problemas]({{ site.github.url }}/pt/pages/troubleshooting.pt.html) para mais detalhes.
+## Solução de Problemas
+1. Consulte nossa página de [Solução de Problemas]({{ site.github.url }}/pt/pages/troubleshooting.pt) para mais detalhes.
  
 > Este documento é código aberto. Viu um erro de digitação? Por favor, crie uma [issue](https://github.com/sinricpro/help-docs)

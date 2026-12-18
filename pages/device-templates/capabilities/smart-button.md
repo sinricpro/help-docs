@@ -7,7 +7,7 @@ description: Smart Button capability for Sinric Pro device templates. Add a push
 The Device Templates in SinricPro feature a simple push button in the SinricPro mobile app that triggers actions on your device when pressed.
  
 
-#### Supports
+### Supports
 
 - [ ] Alexa
 - [ ] Google Home
@@ -15,11 +15,11 @@ The Device Templates in SinricPro feature a simple push button in the SinricPro 
 - [x] SinricPro Portal
 - [x] SinricPro App
 
-### Alexa
+## Alexa
 
 Not Supported
  
-### Google Home
+## Google Home
 
 Not Supported
 

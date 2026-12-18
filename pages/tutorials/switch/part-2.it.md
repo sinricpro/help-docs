@@ -5,11 +5,11 @@ lang: it
 description: Aggiungi un pulsante a un relè ESP32 o ESP8266 per comandarlo a mano e con Alexa o Google Home, mantenendo lo stato sincronizzato.
 ---
 
-In questa sezione proseguiamo dalla [Parte 1]({{ site.github.url }}/it/pages/tutorials/switch/part-1.it.html) e aggiungiamo un pulsante per accendere e spegnere il relè. Aggiorneremo anche il nuovo stato del relè sul server Sinric Pro.
+In questa sezione proseguiamo dalla [Parte 1]({{ site.github.url }}/it/pages/tutorials/switch/part-1.it) e aggiungiamo un pulsante per accendere e spegnere il relè. Aggiorneremo anche il nuovo stato del relè sul server Sinric Pro.
 
 
 ![sinricpro relay push button esp8266]({{ site.github.url }}/public/img/sinric_pro_relay_push_button_esp8266.png) 
-### Prerequisiti : 
+## Prerequisiti : 
 
 
 | Componente    | Quantità |
@@ -20,11 +20,11 @@ In questa sezione proseguiamo dalla [Parte 1]({{ site.github.url }}/it/pages/tut
 | Resistenza da 10K ohm            |    1     | 
 | Cavetti jumper                |    1     | 
 
-### Breve introduzione al pulsante e al debouncing
+## Breve introduzione al pulsante e al debouncing
 
 Quando vengono premuti, i pulsanti generano spesso segnali spuri. Questo accade perché il contatto meccanico all'interno del pulsante può rimbalzare leggermente al momento della pressione. Di conseguenza il pulsante può inviare più segnali all'MCU anche se è stato premuto una sola volta. Il procedimento con cui si eliminano questi segnali si chiama debouncing (antirimbalzo). Per eliminare il rumore del pulsante possiamo registrare un cambio di stato e poi ignorare gli ingressi successivi per qualche millisecondo.
 
-### Cablaggio
+## Cablaggio
 
 Ci sono due modi per collegare un pulsante.
 
@@ -228,19 +228,19 @@ void loop() {
   <source src="{{ site.github.url }}/public/video/relay-on-off-switch.mp4" type="video/mp4">
 </video>
 
-Prosegui con la [Parte 3]({{ site.github.url }}/it/pages/tutorials/switch/part-2.it.html) di questa serie di articoli per imparare a gestire più pulsanti con più  relè.
+Prosegui con la [Parte 3]({{ site.github.url }}/it/pages/tutorials/switch/part-2.it) di questa serie di articoli per imparare a gestire più pulsanti con più  relè.
 
 
-### Risoluzione dei problemi
-Consulta la nostra pagina [Risoluzione dei problemi]({{ site.github.url }}/it/pages/troubleshooting.it.html) per trovare possibili soluzioni al tuo problema.
+## Risoluzione dei problemi
+Consulta la nostra pagina [Risoluzione dei problemi]({{ site.github.url }}/it/pages/troubleshooting.it) per trovare possibili soluzioni al tuo problema.
 
  
 
-### Tutorial correlati
+## Tutorial correlati
 
-- [Come controllare un ESP32 o ESP8266 con Alexa e Google Home]({{ site.github.url }}/it/pages/tutorials/general/esp32-esp8266-alexa-google-home.it.html)
-- [Tutorial Switch, parte 1: accendere e spegnere un relè]({{ site.github.url }}/it/pages/tutorials/switch/part-1.it.html)
-- [Tutorial Switch, parte 3: più relè e pulsanti]({{ site.github.url }}/it/pages/tutorials/switch/part-3.it.html)
-- [Pulsante smart]({{ site.github.url }}/it/pages/tutorials/custom-device-types/smart-button/push-button.it.html)
+- [Come controllare un ESP32 o ESP8266 con Alexa e Google Home]({{ site.github.url }}/it/pages/tutorials/general/esp32-esp8266-alexa-google-home.it)
+- [Tutorial Switch, parte 1: accendere e spegnere un relè]({{ site.github.url }}/it/pages/tutorials/switch/part-1.it)
+- [Tutorial Switch, parte 3: più relè e pulsanti]({{ site.github.url }}/it/pages/tutorials/switch/part-3.it)
+- [Pulsante smart]({{ site.github.url }}/it/pages/tutorials/custom-device-types/smart-button/push-button.it)
 
 > Questo documento è open source. Hai trovato un errore? Crea una [issue](https://github.com/sinricpro/help-docs)

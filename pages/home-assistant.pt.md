@@ -44,7 +44,7 @@ Copie a chave de API. Ela **não** é a App Key usada no código do seu disposit
 
 Seus dispositivos Sinric Pro agora aparecem no Home Assistant.
 
-### Dispositivos compatíveis
+## Dispositivos compatíveis
 
 | Tipo de dispositivo Sinric Pro | Plataforma do Home Assistant | Recursos |
 | --- | --- | --- |
@@ -65,9 +65,9 @@ Seus dispositivos Sinric Pro agora aparecem no Home Assistant.
 | Motion Sensor | `binary_sensor` | Movimento detectado / não detectado |
 | Temperature Sensor | `sensor` | Temperatura, umidade |
 
-Tipos de dispositivo personalizados criados com [modelos de dispositivo]({{ site.github.url }}/pt/pages/custom-templates.pt.html) ainda não são compatíveis.
+Tipos de dispositivo personalizados criados com [modelos de dispositivo]({{ site.github.url }}/pt/pages/custom-templates.pt) ainda não são compatíveis.
 
-### Use os alertas do Sinric Pro em automações
+## Use os alertas do Sinric Pro em automações
 
 A integração dispara um evento `sinricpro_alert` para cada alerta do Sinric Pro. Exemplo:
 
@@ -83,7 +83,7 @@ automation:
           message: "{% raw %}{{ trigger.event.data.message }}{% endraw %}"
 ```
 
-### Solução de problemas
+## Solução de problemas
 
 **Erro "Invalid API key"**
 

@@ -5,9 +5,9 @@ lang: pt
 description: Controle vários relés com vários botões em um único ESP32 ou ESP8266, com Alexa e Google Home.
 ---
 
-Nesta seção, continuaremos da [Parte 2]({{ site.github.url }}/pt/pages/tutorials/switch/part-2.pt.html) e adicionaremos múltiplos relés e botões táteis (também conhecidos como botões push)
+Nesta seção, continuaremos da [Parte 2]({{ site.github.url }}/pt/pages/tutorials/switch/part-2.pt) e adicionaremos múltiplos relés e botões táteis (também conhecidos como botões push)
 
-### Pré-requisitos:
+## Pré-requisitos:
 
 Os seguintes componentes são necessários.
 
@@ -19,9 +19,9 @@ Os seguintes componentes são necessários.
 | Resistor de 10K ohm         |    4     | 
 | Cabos jumper                |    4     | 
  
-### Fiação
+## Fiação
  
-Vamos usar o método Pull-Down para conectar nosso botão push. Se você não tem certeza do que isso significa, consulte a [Parte 2]({{ site.github.url }}/pt/pages/tutorials/switch/part-2.pt.html) para mais detalhes.
+Vamos usar o método Pull-Down para conectar nosso botão push. Se você não tem certeza do que isso significa, consulte a [Parte 2]({{ site.github.url }}/pt/pages/tutorials/switch/part-2.pt) para mais detalhes.
 
 
 | MCU       | Pino    | Componente    |
@@ -242,8 +242,8 @@ void loop()
 [View this code on GitHub Gist](https://gist.github.com/kakopappa/4c23e8fa19ffe37730cb0995dc2e15a9)
 
  
-### Solução de Problemas
-Consulte nossa página de [Solução de Problemas]({{ site.github.url }}/pt/pages/troubleshooting.pt.html) para possíveis soluções para seu problema.
+## Solução de Problemas
+Consulte nossa página de [Solução de Problemas]({{ site.github.url }}/pt/pages/troubleshooting.pt) para possíveis soluções para seu problema.
 
 
  

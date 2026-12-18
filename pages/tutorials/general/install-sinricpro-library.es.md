@@ -9,7 +9,7 @@ La librería Sinric Pro (también llamada SDK de Sinric Pro) conecta tu **ESP32*
 
 La librería es de código abierto: [github.com/sinricpro/esp8266-esp32-sdk](https://github.com/sinricpro/esp8266-esp32-sdk)
 
-### Instalación en Arduino IDE
+## Instalación en Arduino IDE
 
 1. Abre el Gestor de bibliotecas: **Herramientas > Administrar bibliotecas**.
 2. Busca **SinricPro** y haz clic en **Instalar**.
@@ -22,7 +22,7 @@ La librería es de código abierto: [github.com/sinricpro/esp8266-esp32-sdk](htt
 
 La librería necesita que también esté instalado el paquete de placas (Arduino core) de tu placa: **esp32**, **esp8266** o **Raspberry Pi Pico/RP2040**.
 
-### Instalación en PlatformIO (VS Code)
+## Instalación en PlatformIO (VS Code)
 
 Añade `sinricpro/SinricPro` a `lib_deps` en tu `platformio.ini`. PlatformIO descarga la librería y sus dependencias en la siguiente compilación.
 
@@ -42,13 +42,13 @@ lib_deps = sinricpro/SinricPro
 
 Hay un `platformio.ini` completo disponible [aquí](https://github.com/sinricpro/esp8266-esp32-sdk/blob/master/examples/platformio/platformio.ini).
 
-### Descarga e instalación manual
+## Descarga e instalación manual
 
 1. Descarga la última versión como archivo ZIP desde [GitHub releases](https://github.com/sinricpro/esp8266-esp32-sdk/releases).
 2. En Arduino IDE elige **Programa > Incluir biblioteca > Añadir biblioteca .ZIP** y selecciona el archivo.
 3. Instala ArduinoJson y WebSockets desde el Gestor de bibliotecas.
 
-### Usa la librería en tu sketch
+## Usa la librería en tu sketch
 
 ```c++
 #include <SinricPro.h>
@@ -57,9 +57,9 @@ Hay un `platformio.ini` completo disponible [aquí](https://github.com/sinricpro
 
 `SinricPro.h` es el archivo de cabecera principal. Cada tipo de dispositivo tiene su propia cabecera, por ejemplo `SinricProSwitch.h`, `SinricProLight.h` o `SinricProTemperaturesensor.h`. Consulta los [ejemplos](https://github.com/sinricpro/esp8266-esp32-sdk/tree/master/examples) de cada tipo de dispositivo y la [documentación completa del SDK](https://sinricpro.github.io/esp8266-esp32-sdk-documentation/).
 
-Para ver un primer sketch completo, consulta [Cómo controlar un ESP32 o ESP8266 con Alexa y Google Home]({{ site.github.url }}/es/pages/tutorials/general/esp32-esp8266-alexa-google-home.es.html).
+Para ver un primer sketch completo, consulta [Cómo controlar un ESP32 o ESP8266 con Alexa y Google Home]({{ site.github.url }}/es/pages/tutorials/general/esp32-esp8266-alexa-google-home.es).
 
-### Solución de problemas
+## Solución de problemas
 
 **fatal error: SinricPro.h: No such file or directory**
 
@@ -73,9 +73,9 @@ Falta una dependencia. Instala **ArduinoJson** (7.0.3 o posterior) y **WebSocket
 
 Actualiza ArduinoJson, WebSockets y el paquete de placas (Arduino core) a sus últimas versiones. La librería requiere Arduino core 3.x.
 
-Si tienes problemas de conexión después de subir el sketch, consulta la página de [Solución de problemas]({{ site.github.url }}/es/pages/troubleshooting.es.html).
+Si tienes problemas de conexión después de subir el sketch, consulta la página de [Solución de problemas]({{ site.github.url }}/es/pages/troubleshooting.es).
 
-### Otros SDK
+## Otros SDK
 
 La librería de Arduino anterior es compatible con ESP32, ESP8266 y RP2040. Para otras placas y lenguajes:
 

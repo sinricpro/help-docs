@@ -5,15 +5,15 @@ lang: es
 description: Crea un atajo de Apple que enciende y apaga un relé conectado a un ESP32, ESP8266 o Raspberry Pi mediante la API de Sinric Pro.
 ---
 
-### Introducción 
+## Introducción 
 
 En este tutorial vamos a crear un atajo de Apple para encender y apagar un relé conectado a un ESP8266, ESP32 o Raspberry Pi mediante la API de Sinric Pro. 
 
-### Requisitos previos : 
+## Requisitos previos : 
 
 Completa primero el [Tutorial: encender y apagar un relé](https://help.sinric.pro/pages/tutorials/switch/part-1) para aprender a conectar tu ESP o tu Pi a Sinric Pro.
 
-####  Paso 1: Crea una nueva clave de API en Sinric Pro
+###  Paso 1: Crea una nueva clave de API en Sinric Pro
 
 Inicia sesión en el [Portal de Sinric](https://portal.sinric.pro), selecciona **Credentials** y haz clic en **New API Key**; después haz clic en **save** y en **Copy** para copiar la clave de API recién creada
 
@@ -28,7 +28,7 @@ curl --location --request POST 'https://apple.sinric.pro/v1/shortcuts/actions' \
 ```
  
 
-####  Paso 2: Crea el atajo de Apple
+###  Paso 2: Crea el atajo de Apple
 
 1. Crea un atajo nuevo y añade la acción Obtener contenido de URL.
 2. En el campo URL, introduce la URL: `https://apple.sinric.pro/v1/shortcuts/actions`
@@ -48,7 +48,7 @@ curl --location --request POST 'https://apple.sinric.pro/v1/shortcuts/actions' \
  
 Ahora puedes controlar tu ESP8266, ESP32 o Raspberry Pi con un atajo de Apple desde la pantalla de inicio.
 
-####  Más ejemplos
+###  Más ejemplos
 
 Encender o apagar:
 

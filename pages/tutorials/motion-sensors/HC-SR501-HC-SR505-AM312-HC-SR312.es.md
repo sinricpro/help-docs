@@ -7,7 +7,7 @@ description: Crea un sensor de movimiento PIR con un ESP32, ESP8266 o Pico W. Co
 
 En esta sección veremos cómo crear un **sensor de movimiento** PIR con **ESP32**, **ESP8266** o **Raspberry Pi Pico W** y cómo ver después los cambios de movimiento a través de **Alexa o SmartThings**.
 
-### Requisitos previos : 
+## Requisitos previos : 
 
 1. ESP32, ESP8266 o Raspberry Pi Pico W x 1.
 2. HC-SR501, HC-SR505, Mini AM312, HC-SR312 x 1.
@@ -19,7 +19,7 @@ En esta sección veremos cómo crear un **sensor de movimiento** PIR con **ESP32
 | HC-SR505  |4,5-20V           | 2 segundos  | 2 segundos     | Repetible    | 3 metros
 | HC-SR501  |4,5-20V           | Ajustable  | Ajustable    | Ajustable    | 3 a 7 metros
 
-### HC-SR501 vs HC-SR505 vs AM312 (HC-SR312): ¿cuál elegir?
+## HC-SR501 vs HC-SR505 vs AM312 (HC-SR312): ¿cuál elegir?
 
 El HC-SR312 es el módulo PIR mini construido alrededor del sensor AM312, así que los dos nombres se refieren a la misma pieza.
 
@@ -29,7 +29,7 @@ El HC-SR312 es el módulo PIR mini construido alrededor del sensor AM312, así q
 
 Los tres tienen los mismos tres pines: **VCC**, **OUT** y **GND**. El orden de los pines es distinto en cada módulo, así que revisa las etiquetas de la placa antes de cablear. El mismo código funciona para los tres.
 
-### Introducción rápida a los sensores de movimiento PIR
+## Introducción rápida a los sensores de movimiento PIR
 
 Los sensores de movimiento de infrarrojo pasivo (PIR) detectan la presencia de personas o animales midiendo cambios en la radiación infrarroja. Los sensores PIR funcionan detectando la radiación infrarroja emitida por todos los objetos con una temperatura por encima del cero absoluto. Cuando una persona o animal se mueve dentro del campo de visión de un sensor PIR, el sensor detecta un cambio en la cantidad de radiación infrarroja y activa una alarma u otra salida. Los sensores PIR son una forma versátil y económica de detectar movimiento. Son fáciles de usar y se pueden instalar en una gran variedad de ubicaciones.
 
@@ -44,7 +44,7 @@ El HC-SR501 tiene configuraciones ajustables:
 
 ![Sinric Pro esp8266 HC-SR501 ]({{ site.github.url }}/public/img/sinric_pro_pir_sensor.png) 
 
-###### Ajuste de sensibilidad
+##### Ajuste de sensibilidad
 
 - La distancia de medición va de 3 a 7 metros.
 
@@ -52,7 +52,7 @@ El HC-SR501 tiene configuraciones ajustables:
 
 - Girar en sentido antihorario o hacia la izquierda: reduce la sensibilidad. Totalmente a la izquierda, unos 7 metros.
 
-###### Ajuste del tiempo de retardo
+##### Ajuste del tiempo de retardo
 
 - Tiempo de retardo que define cuánto tiempo permanece en ``HIGH`` la salida del HC-SR501 después de detectarse un movimiento. Se puede ajustar de 1 segundo a unos 5 minutos.
 
@@ -61,7 +61,7 @@ El HC-SR501 tiene configuraciones ajustables:
 - Girar en sentido antihorario o hacia la izquierda: reduce el retardo. Totalmente a la izquierda, unos 3 segundos.
 
 
-###### Selección con jumper
+##### Selección con jumper
 
 - **Modo de activación única (L)**: activa un solo movimiento. El potenciómetro de tiempo de retardo determina cuánto tiempo permanecerá el pin en ``HIGH``. Cualquier otra detección de movimiento queda bloqueada hasta que pasa a ``LOW``.
 
@@ -75,7 +75,7 @@ El HC-SR501 tiene configuraciones ajustables:
 
 ![Sinric Pro esp8266 PIR Multiple Trigger Mode]({{ site.github.url }}/public/img/sinric_pro_motion_pir_multi_trigger.png) 
 
-### Cableado
+## Cableado
 
 ![Sinric Pro esp8266 PIR wiring]({{ site.github.url }}/public/img/sinric_pro_pir_sensor_wiring.png) 
 
@@ -134,7 +134,7 @@ El Monitor Serie de Arduino IDE mostrará las detecciones de movimiento así:
 </video>
 
  
-### Paso 1 : Crea un nuevo dispositivo en Sinric Pro
+## Paso 1 : Crea un nuevo dispositivo en Sinric Pro
 
 * [Inicia sesión](http://portal.sinric.pro) en tu cuenta de Sinric Pro, ve al menú **Devices** a la izquierda y haz clic en el botón **Add Device** (arriba a la izquierda).
 * Escribe el nombre del dispositivo **Motion Sensor**, la descripción **My Motion Sensor** y selecciona el tipo de dispositivo **Motion Sensor**.
@@ -155,15 +155,15 @@ Aquí puedes establecer el umbral para recibir una notificación push a través 
 
 * Copia **Device Id**, **App Key** y **App Secret** ***Mantén estos valores seguros. ¡NO LOS COMPARTAS EN FOROS PÚBLICOS!***
 
-### Paso 2 : Conéctate a Sinric Pro 
+## Paso 2 : Conéctate a Sinric Pro 
 
-#### Paso 2.1 Instala la librería Sinric Pro
+### Paso 2.1 Instala la librería Sinric Pro
 
 ![Sinric Pro install SinricPro library]({{ site.github.url }}/public/img/sinricpro_arduinoIDE-library-manager.png)
 
 Puedes **generar el código** usando la función **Zero Code** o escribirlo tú mismo. Si no tienes experiencia programando, te recomendamos usar la función Zero Code en el Portal para generar el código, descargarlo y flashearlo.
 
-#### 2.2 Código completo
+### 2.2 Código completo
   
 
 ```cpp
@@ -293,17 +293,17 @@ a través del Portal
 
 Ten en cuenta que Google Home no es compatible.
 
-### Solución de problemas
+## Solución de problemas
 
-1. Consulta nuestra página de [Solución de problemas]({{ site.github.url }}/es/pages/troubleshooting.es.html) para más detalles.
+1. Consulta nuestra página de [Solución de problemas]({{ site.github.url }}/es/pages/troubleshooting.es) para más detalles.
 
  
 
-### Tutoriales relacionados
+## Tutoriales relacionados
 
-- [Cómo controlar un ESP32 o ESP8266 con Alexa y Google Home]({{ site.github.url }}/es/pages/tutorials/general/esp32-esp8266-alexa-google-home.es.html)
-- [Sensor de contacto para puertas y ventanas]({{ site.github.url }}/es/pages/tutorials/contact-sensors/contact.es.html)
-- [Timbre inteligente]({{ site.github.url }}/es/pages/tutorials/doorbell/doorbell.es.html)
-- [Enviar anuncios a Alexa]({{ site.github.url }}/es/pages/tutorials/general/how-to-send-announcements-to-alexa.es.html)
+- [Cómo controlar un ESP32 o ESP8266 con Alexa y Google Home]({{ site.github.url }}/es/pages/tutorials/general/esp32-esp8266-alexa-google-home.es)
+- [Sensor de contacto para puertas y ventanas]({{ site.github.url }}/es/pages/tutorials/contact-sensors/contact.es)
+- [Timbre inteligente]({{ site.github.url }}/es/pages/tutorials/doorbell/doorbell.es)
+- [Enviar anuncios a Alexa]({{ site.github.url }}/es/pages/tutorials/general/how-to-send-announcements-to-alexa.es)
 
 > Este documento es de código abierto. ¿Ves un error? Por favor, crea un [issue](https://github.com/sinricpro/help-docs)

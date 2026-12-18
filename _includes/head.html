@@ -8,14 +8,6 @@
   <!-- Enable responsiveness on mobile devices-->
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
 
-  <title>
-    {% if page.title == "Home" %}
-      {{ site.title }} &middot; {{ site.tagline }}
-    {% else %}
-      {{ page.title }} &middot; {{ site.title }}
-    {% endif %}
-  </title>
- 
   <!-- CSS -->
   <link rel="stylesheet" type="text/css" href="{{ site.github.url }}/public/css/poole.css">
   <link rel="stylesheet" type="text/css" href="{{ site.github.url }}/public/css/syntax.css">
@@ -69,7 +61,28 @@
     {% endif %}
   {% endfor %}
   {% capture seo_old_canonical %}<link rel="canonical" href="{{ seo_orig_url }}" />{% endcapture %}
-  {{ seo_out | remove: seo_old_canonical | replace: seo_orig_url, seo_canonical }}
+  {% comment %}
+    seo_title (front matter) replaces the "<title> | SinricPro" and og:title that jekyll-seo-tag derives
+    from page.title, which is "Home" on the index pages. og:locale gets the region form (en_US, de_DE).
+  {% endcomment %}
+  {% assign seo_final = seo_out | remove: seo_old_canonical | replace: seo_orig_url, seo_canonical %}
+  {% if page.seo_title %}
+    {% capture seo_old_title %}<title>{{ page.title }} | {{ site.title }}</title>{% endcapture %}
+    {% capture seo_new_title %}<title>{{ page.seo_title }}</title>{% endcapture %}
+    {% capture seo_old_og %}og:title" content="{{ page.title }}"{% endcapture %}
+    {% capture seo_new_og %}og:title" content="{{ page.seo_title }}"{% endcapture %}
+    {% assign seo_final = seo_final | replace: seo_old_title, seo_new_title | replace: seo_old_og, seo_new_og %}
+  {% endif %}
+  {% case seo_lang %}
+    {% when 'pt' %}{% assign seo_og_locale = 'pt_BR' %}
+    {% when 'de' %}{% assign seo_og_locale = 'de_DE' %}
+    {% when 'it' %}{% assign seo_og_locale = 'it_IT' %}
+    {% when 'es' %}{% assign seo_og_locale = 'es_ES' %}
+    {% else %}{% assign seo_og_locale = 'en_US' %}
+  {% endcase %}
+  {% capture seo_old_locale %}og:locale" content="{{ seo_lang }}"{% endcapture %}
+  {% capture seo_new_locale %}og:locale" content="{{ seo_og_locale }}"{% endcapture %}
+  {{ seo_final | replace: seo_old_locale, seo_new_locale }}
   <link rel="canonical" {% static_href %}href="{{ seo_canonical }}"{% endstatic_href %} />
   {% assign seo_lang_list = seo_langs_found | split: ',' %}
   {% assign seo_url_list = seo_urls | split: ',' %}
@@ -77,5 +90,36 @@
   {% for l in seo_lang_list %}{% assign seo_code = l %}{% if l == 'pt' %}{% assign seo_code = 'pt-BR' %}{% endif %}
   <link rel="alternate" hreflang="{{ seo_code }}" {% static_href %}href="{{ seo_url_list[forloop.index0] }}"{% endstatic_href %} />{% if l == 'en' %}
   <link rel="alternate" hreflang="x-default" {% static_href %}href="{{ seo_url_list[forloop.index0] }}"{% endstatic_href %} />{% endif %}{% endfor %}
+  {% endif %}
+  {% comment %}
+    TechArticle and BreadcrumbList for every page below /pages/. jekyll-seo-tag already emits WebPage/WebSite.
+    Tutorials sit under the Quickstart Tutorials index, so it is added as the middle breadcrumb.
+  {% endcomment %}
+  {% if seo_base contains '/pages/' %}
+    {% if seo_lang == 'en' %}
+      {% assign bc_home = site.url | append: '/' %}{% assign bc_qs = site.url | append: '/pages/quickstarts' %}
+    {% else %}
+      {% assign bc_home = site.url | append: '/' | append: seo_lang | append: '/' %}
+      {% assign bc_qs = site.url | append: '/' | append: seo_lang | append: '/pages/quickstarts.' | append: seo_lang %}
+    {% endif %}
+    {% case seo_lang %}
+      {% when 'pt' %}{% assign bc_qs_name = 'Tutoriais de Início Rápido' %}
+      {% when 'de' %}{% assign bc_qs_name = 'Schnellstart-Tutorials' %}
+      {% when 'it' %}{% assign bc_qs_name = 'Tutorial di avvio rapido' %}
+      {% when 'es' %}{% assign bc_qs_name = 'Tutoriales de inicio rápido' %}
+      {% else %}{% assign bc_qs_name = 'Quickstart Tutorials' %}
+    {% endcase %}
+    {% assign bc_desc = page.description | default: site.description | strip_newlines | strip %}
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@graph":[
+    {"@type":"TechArticle","headline":{{ page.title | jsonify }},"description":{{ bc_desc | jsonify }},"inLanguage":"{{ seo_lang }}","mainEntityOfPage":"{{ seo_canonical }}","publisher":{"@type":"Organization","name":"Sinric Pro","url":"https://sinric.pro"}},
+    {"@type":"BreadcrumbList","itemListElement":[
+      {"@type":"ListItem","position":1,"name":"Sinric Pro Docs","item":"{{ bc_home }}"}{% if seo_base contains '/pages/tutorials/' %},
+      {"@type":"ListItem","position":2,"name":{{ bc_qs_name | jsonify }},"item":"{{ bc_qs }}"},
+      {"@type":"ListItem","position":3,"name":{{ page.title | jsonify }},"item":"{{ seo_canonical }}"}{% else %},
+      {"@type":"ListItem","position":2,"name":{{ page.title | jsonify }},"item":"{{ seo_canonical }}"}{% endif %}
+    ]}
+  ]}
+  </script>
   {% endif %}
 </head>

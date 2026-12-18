@@ -5,9 +5,9 @@ lang: it
 description: Controlla più relè con più pulsanti su un singolo ESP32 o ESP8266, con Alexa e Google Home.
 ---
 
-In questa sezione proseguiamo dalla [Parte 2]({{ site.github.url }}/it/pages/tutorials/switch/part-2.it.html) e aggiungiamo più relè e pulsanti tattili (detti anche push button)
+In questa sezione proseguiamo dalla [Parte 2]({{ site.github.url }}/it/pages/tutorials/switch/part-2.it) e aggiungiamo più relè e pulsanti tattili (detti anche push button)
 
-### Prerequisiti : 
+## Prerequisiti : 
 
 Sono necessari i seguenti componenti.
 
@@ -19,9 +19,9 @@ Sono necessari i seguenti componenti.
 | Resistenza da 10K ohm            |    4     | 
 | Cavetti jumper                |    4     | 
  
-### Cablaggio
+## Cablaggio
  
-Per collegare il nostro pulsante useremo il metodo Pull-Down. Se non sai cosa significa, consulta la [Parte 2]({{ site.github.url }}/it/pages/tutorials/switch/part-2.it.html) per maggiori dettagli.
+Per collegare il nostro pulsante useremo il metodo Pull-Down. Se non sai cosa significa, consulta la [Parte 2]({{ site.github.url }}/it/pages/tutorials/switch/part-2.it) per maggiori dettagli.
 
 
 | MCU       | Pin     | Componente     |
@@ -242,17 +242,17 @@ void loop()
 [Vedi questo codice su GitHub Gist](https://gist.github.com/kakopappa/4c23e8fa19ffe37730cb0995dc2e15a9)
 
  
-### Risoluzione dei problemi
-Consulta la nostra pagina [Risoluzione dei problemi]({{ site.github.url }}/it/pages/troubleshooting.it.html) per trovare possibili soluzioni al tuo problema.
+## Risoluzione dei problemi
+Consulta la nostra pagina [Risoluzione dei problemi]({{ site.github.url }}/it/pages/troubleshooting.it) per trovare possibili soluzioni al tuo problema.
 
 
  
 
-### Tutorial correlati
+## Tutorial correlati
 
-- [Come controllare un ESP32 o ESP8266 con Alexa e Google Home]({{ site.github.url }}/it/pages/tutorials/general/esp32-esp8266-alexa-google-home.it.html)
-- [Tutorial Switch, parte 1: accendere e spegnere un relè]({{ site.github.url }}/it/pages/tutorials/switch/part-1.it.html)
-- [Tutorial Switch, parte 2: comandare il relè con un pulsante]({{ site.github.url }}/it/pages/tutorials/switch/part-2.it.html)
-- [Moduli: più dispositivi su una scheda]({{ site.github.url }}/it/pages/modules.it.html)
+- [Come controllare un ESP32 o ESP8266 con Alexa e Google Home]({{ site.github.url }}/it/pages/tutorials/general/esp32-esp8266-alexa-google-home.it)
+- [Tutorial Switch, parte 1: accendere e spegnere un relè]({{ site.github.url }}/it/pages/tutorials/switch/part-1.it)
+- [Tutorial Switch, parte 2: comandare il relè con un pulsante]({{ site.github.url }}/it/pages/tutorials/switch/part-2.it)
+- [Moduli: più dispositivi su una scheda]({{ site.github.url }}/it/pages/modules.it)
 
 > Questo documento è open source. Hai trovato un errore? Crea una [issue](https://github.com/sinricpro/help-docs)
