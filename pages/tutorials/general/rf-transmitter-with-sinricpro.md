@@ -278,7 +278,7 @@ Let me know if you want to add more devices, schedules, or local button feedback
 
 ### Related tutorials
 
-- [How to control an ESP32 or ESP8266 with Alexa and Google Home]({{ site.github.url }}/pages/tutorials/general/esp32-esp8266-alexa-google-home.html)
-- [TV control with an IR transceiver]({{ site.github.url }}/pages/tutorials/tv/ir-transceiver-esp8285.html)
-- [Switch tutorial part 1: turn a relay on and off]({{ site.github.url }}/pages/tutorials/switch/part-1.html)
+- [How to control an ESP32 or ESP8266 with Alexa and Google Home]({{ site.github.url }}/pages/tutorials/general/esp32-esp8266-alexa-google-home)
+- [TV control with an IR transceiver]({{ site.github.url }}/pages/tutorials/tv/ir-transceiver-esp8285)
+- [Switch tutorial part 1: turn a relay on and off]({{ site.github.url }}/pages/tutorials/switch/part-1)
 

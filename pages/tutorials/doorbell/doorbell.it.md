@@ -9,14 +9,14 @@ description: Costruisci un campanello smart con un pulsante e un ESP32, ESP8266 
 
 In questa sezione vedremo come creare un **campanello** usando un pulsante (tattile) collegato a un **ESP32**, **ESP8266** o **Raspberry Pi Pico W**, per poi ricevere una notifica in Alexa, Google Home o nell'app Sinric Pro.
 
-### Prerequisiti : 
+## Prerequisiti : 
 
 1. ESP32, ESP8266 o Raspberry Pi Pico W x 1.
 2. Pulsante x 1.
 3. Resistenza da 1K ~ 10K x 1
 3. Cavetti jumper.
 
-### Cablaggio del pulsante del campanello
+## Cablaggio del pulsante del campanello
 
 Per collegare il nostro pulsante useremo la configurazione pull-down. Quando il pulsante viene premuto, digitalRead legge il segnale HIGH (1).
 
@@ -28,7 +28,7 @@ Per collegare il nostro pulsante useremo la configurazione pull-down. Quando il 
 | ESP8266   |    4 (D2)  |
 | Pico W    |    7    |
 
-### Leggere lo stato del pulsante
+## Leggere lo stato del pulsante
 
 Verifichiamo che il pulsante sia collegato correttamente e funzioni. 
 
@@ -82,9 +82,9 @@ void loop() {
 
 ![Sinric Pro pull-down arduino serial monitor]({{ site.github.url }}/public/img/sinricpro-pushbutton-pull-down.png)
 
-### Passo 1 : Collegati a Sinric Pro 
+## Passo 1 : Collegati a Sinric Pro 
 
-#### Crea un nuovo dispositivo: doorbell
+### Crea un nuovo dispositivo: doorbell
 
 * [Accedi](http://portal.sinric.pro) al tuo account Sinric Pro e vai al menu **Devices** sulla sinistra.
 
@@ -102,11 +102,11 @@ Appena fai clic sul pulsante di salvataggio, Amazon Alexa rileva automaticamente
 
 Se non hai ricevuto la notifica push, chiedi semplicemente ad Alexa di cercare i dispositivi
 
-#### Passo 1.1 Installa la libreria Sinric Pro
+### Passo 1.1 Installa la libreria Sinric Pro
 
 ![Sinric Pro install SinricPro library]({{ site.github.url }}/public/img/sinricpro_arduinoIDE-library-manager.png)
 
-#### 2.2 Codice completo
+### 2.2 Codice completo
 
 
 ```cpp
@@ -232,17 +232,17 @@ void loop() {
 
 {% include youtubePlayer.html id=page.youtubeId2 %}
 
-### Risoluzione dei problemi
+## Risoluzione dei problemi
 
 - Il pulsante è troppo sensibile? Puoi regolare `debounce_delay` o provare la soluzione proposta in [issues/346](https://github.com/sinricpro/esp8266-esp32-sdk/issues/346)
 
-- Consulta la nostra pagina [Troubleshooting]({{ site.github.url }}/it/pages/troubleshooting.it.html) per le possibili soluzioni al tuo problema.
+- Consulta la nostra pagina [Troubleshooting]({{ site.github.url }}/it/pages/troubleshooting.it) per le possibili soluzioni al tuo problema.
 
-### Tutorial correlati
+## Tutorial correlati
 
-- [Come controllare un ESP32 o ESP8266 con Alexa e Google Home]({{ site.github.url }}/it/pages/tutorials/general/esp32-esp8266-alexa-google-home.it.html)
-- [Sensore di contatto per porte e finestre]({{ site.github.url }}/it/pages/tutorials/contact-sensors/contact.it.html)
-- [Sensore di movimento PIR (HC-SR501, HC-SR505, AM312)]({{ site.github.url }}/it/pages/tutorials/motion-sensors/HC-SR501-HC-SR505-AM312-HC-SR312.it.html)
-- [Videocamera WebRTC con Raspberry Pi]({{ site.github.url }}/it/pages/tutorials/camera/raspberrypi-webrtc-alexa-googlehome-camera.it.html)
+- [Come controllare un ESP32 o ESP8266 con Alexa e Google Home]({{ site.github.url }}/it/pages/tutorials/general/esp32-esp8266-alexa-google-home.it)
+- [Sensore di contatto per porte e finestre]({{ site.github.url }}/it/pages/tutorials/contact-sensors/contact.it)
+- [Sensore di movimento PIR (HC-SR501, HC-SR505, AM312)]({{ site.github.url }}/it/pages/tutorials/motion-sensors/HC-SR501-HC-SR505-AM312-HC-SR312.it)
+- [Videocamera WebRTC con Raspberry Pi]({{ site.github.url }}/it/pages/tutorials/camera/raspberrypi-webrtc-alexa-googlehome-camera.it)
 
 > Questo documento è open source. Hai trovato un errore di battitura? Crea una [issue](https://github.com/sinricpro/help-docs)

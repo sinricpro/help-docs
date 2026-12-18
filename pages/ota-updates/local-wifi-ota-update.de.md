@@ -136,4 +136,4 @@ Beim nächsten Mal kannst du statt des COM-Ports den OTA-Host (SinricProOTATestD
 
 ![Sinric Pro OTA Hosts Selection]({{ site.github.url }}/public/img/sinricpro-ota-devices.png) 
 
-### Deine Arduino IDE und der ESP müssen im selben Netzwerk sein!
+## Deine Arduino IDE und der ESP müssen im selben Netzwerk sein!

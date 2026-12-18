@@ -10,7 +10,7 @@ Este guia mostra como conectar um **ESP32** ou **ESP8266** (NodeMCU, Wemos D1 mi
 
 Você não precisa escrever uma skill Alexa nem uma action do Google Home, e não precisa abrir nenhuma porta no roteador.
 
-### Como funciona
+## Como funciona
 
 ![Sinric Pro esp8266 esp32 picow]({{ site.github.url }}/public/img/esp32-esp8266-picow.png)
 
@@ -20,16 +20,16 @@ Você não precisa escrever uma skill Alexa nem uma action do Google Home, e nã
 
 Como é a placa que se conecta ao servidor, isso funciona de qualquer lugar e em qualquer rede doméstica.
 
-O Sinric Pro é uma skill oficial Alexa Smart Home e uma action oficial do Google Home. Não usa emulação de dispositivos. Se você vem do Espalexa ou fauxmoESP, veja [Espalexa ou fauxmoESP "Device Not Found"?]({{ site.github.url }}/pt/pages/tutorials/general/device-not-found-fauxmoESP-espalexa.pt.html).
+O Sinric Pro é uma skill oficial Alexa Smart Home e uma action oficial do Google Home. Não usa emulação de dispositivos. Se você vem do Espalexa ou fauxmoESP, veja [Espalexa ou fauxmoESP "Device Not Found"?]({{ site.github.url }}/pt/pages/tutorials/general/device-not-found-fauxmoESP-espalexa.pt).
 
-### O que você precisa
+## O que você precisa
 
 1. Uma placa de desenvolvimento ESP32 ou ESP8266.
 2. Um módulo relé ou um LED para controlar.
 3. Arduino IDE ou PlatformIO.
-4. Uma [conta Sinric Pro](https://portal.sinric.pro/register) gratuita. Os limites do plano gratuito estão na página de [preços]({{ site.github.url }}/pt/pages/pricing.pt.html).
+4. Uma [conta Sinric Pro](https://portal.sinric.pro/register) gratuita. Os limites do plano gratuito estão na página de [preços]({{ site.github.url }}/pt/pages/pricing.pt).
 
-### Passo 1: Criar um dispositivo no Sinric Pro
+## Passo 1: Criar um dispositivo no Sinric Pro
 
 * [Faça login](https://portal.sinric.pro) na sua conta Sinric Pro, abra o menu **Devices** à esquerda e clique em **Add Device**.
 * Digite o nome do dispositivo **Switch**, a descrição **My First Switch** e selecione o tipo de dispositivo **Switch**.
@@ -45,15 +45,15 @@ O Sinric Pro é uma skill oficial Alexa Smart Home e uma action oficial do Googl
 
 O nome do dispositivo é o que você vai dizer para a Alexa ou o Google Home, então escolha um nome fácil de pronunciar.
 
-### Passo 2: Instalar a biblioteca Sinric Pro
+## Passo 2: Instalar a biblioteca Sinric Pro
 
 Na Arduino IDE abra **Ferramentas > Gerenciar Bibliotecas**, procure por **SinricPro** e clique em **Instalar**.
 
 ![Sinric Pro install SinricPro library]({{ site.github.url }}/public/img/sinricpro_arduinoIDE-library-manager.png)
 
-Para PlatformIO, dependências e erros comuns, veja [How to install the Sinric Pro library]({{ site.github.url }}/pt/pages/tutorials/general/install-sinricpro-library.pt.html).
+Para PlatformIO, dependências e erros comuns, veja [How to install the Sinric Pro library]({{ site.github.url }}/pt/pages/tutorials/general/install-sinricpro-library.pt).
 
-### Passo 3: Enviar o código
+## Passo 3: Enviar o código
 
 O mesmo sketch funciona no ESP32 e no ESP8266. Informe os dados do seu Wi-Fi e os três valores do Passo 1.
 
@@ -110,9 +110,9 @@ void loop() {
 
 Se você não quiser escrever código, o recurso **Zero Code** do Portal pode gerar o sketch para você.
 
-Quando a placa se conecta, o dispositivo aparece como online no [Portal](https://portal.sinric.pro) e você pode ligá-lo e desligá-lo por lá. Para a fiação de um relé, veja o [Tutorial de Interruptor Parte 1]({{ site.github.url }}/pt/pages/tutorials/switch/part-1.pt.html).
+Quando a placa se conecta, o dispositivo aparece como online no [Portal](https://portal.sinric.pro) e você pode ligá-lo e desligá-lo por lá. Para a fiação de um relé, veja o [Tutorial de Interruptor Parte 1]({{ site.github.url }}/pt/pages/tutorials/switch/part-1.pt).
 
-### Passo 4: Conectar à Amazon Alexa
+## Passo 4: Conectar à Amazon Alexa
 
 * Abra o app Amazon Alexa.
 * Vá em **Skills e jogos**.
@@ -122,9 +122,9 @@ Quando a placa se conecta, o dispositivo aparece como online no [Portal](https:/
 * Peça para a Alexa procurar novos dispositivos: *"Alexa, descobrir dispositivos"*.
 * Diga *"Alexa, ligar Switch"*.
 
-Mais sobre descoberta de dispositivos, rotinas e solução de problemas: [Amazon Alexa]({{ site.github.url }}/pt/pages/alexa.pt.html).
+Mais sobre descoberta de dispositivos, rotinas e solução de problemas: [Amazon Alexa]({{ site.github.url }}/pt/pages/alexa.pt).
 
-### Passo 5: Conectar ao Google Home
+## Passo 5: Conectar ao Google Home
 
 * Abra o **Google Home** e toque em **Add** (Adicionar).
 * Selecione **Setup Device** (Configurar dispositivo).
@@ -135,9 +135,9 @@ Mais sobre descoberta de dispositivos, rotinas e solução de problemas: [Amazon
 
 Os nomes das opções no app podem variar um pouco conforme o idioma.
 
-Mais informações: [Google Home]({{ site.github.url }}/pt/pages/google-home.pt.html).
+Mais informações: [Google Home]({{ site.github.url }}/pt/pages/google-home.pt).
 
-### Samsung SmartThings
+## Samsung SmartThings
 
 * Abra o app SmartThings e toque no ícone **+**.
 * Selecione **Dispositivo**.
@@ -145,22 +145,22 @@ Mais informações: [Google Home]({{ site.github.url }}/pt/pages/google-home.pt.
 * Vincule sua conta.
 * Agora você pode ligar e desligar o **Switch** pelo painel.
 
-Mais informações: [Samsung SmartThings]({{ site.github.url }}/pt/pages/smartthings.pt.html).
+Mais informações: [Samsung SmartThings]({{ site.github.url }}/pt/pages/smartthings.pt).
 
-### O que mais você pode construir?
+## O que mais você pode construir?
 
 Um interruptor é só o ponto de partida. Os mesmos passos valem para outros tipos de dispositivo:
 
-- [Luz com dimmer AC RobotDyn]({{ site.github.url }}/pt/pages/tutorials/dimmable-switch/robotdyn-ac-light-dimmer.pt.html)
-- [Fita LED RGB]({{ site.github.url }}/pt/pages/tutorials/light/LED-Stripe-5050.pt.html)
-- [Sensor de temperatura (DHT11, DHT22)]({{ site.github.url }}/pt/pages/tutorials/temperature-sensors/DHTx_AMx_RHTx.pt.html)
-- [Sensor de movimento]({{ site.github.url }}/pt/pages/tutorials/motion-sensors/HC-SR501-HC-SR505-AM312-HC-SR312.pt.html)
-- [Sensor de contato (porta / janela)]({{ site.github.url }}/pt/pages/tutorials/contact-sensors/contact.pt.html)
-- [Campainha]({{ site.github.url }}/pt/pages/tutorials/doorbell/doorbell.pt.html)
-- [Controle de TV com transceptor IR]({{ site.github.url }}/pt/pages/tutorials/tv/ir-transceiver-esp8285.pt.html)
-- [Todos os tutoriais de início rápido]({{ site.github.url }}/pt/pages/quickstarts.pt.html)
+- [Luz com dimmer AC RobotDyn]({{ site.github.url }}/pt/pages/tutorials/dimmable-switch/robotdyn-ac-light-dimmer.pt)
+- [Fita LED RGB]({{ site.github.url }}/pt/pages/tutorials/light/LED-Stripe-5050.pt)
+- [Sensor de temperatura (DHT11, DHT22)]({{ site.github.url }}/pt/pages/tutorials/temperature-sensors/DHTx_AMx_RHTx.pt)
+- [Sensor de movimento]({{ site.github.url }}/pt/pages/tutorials/motion-sensors/HC-SR501-HC-SR505-AM312-HC-SR312.pt)
+- [Sensor de contato (porta / janela)]({{ site.github.url }}/pt/pages/tutorials/contact-sensors/contact.pt)
+- [Campainha]({{ site.github.url }}/pt/pages/tutorials/doorbell/doorbell.pt)
+- [Controle de TV com transceptor IR]({{ site.github.url }}/pt/pages/tutorials/tv/ir-transceiver-esp8285.pt)
+- [Todos os tutoriais de início rápido]({{ site.github.url }}/pt/pages/quickstarts.pt)
 
-### Perguntas frequentes
+## Perguntas frequentes
 
 **Preciso criar minha própria skill Alexa?**
 
@@ -172,14 +172,14 @@ Sim. Há SDKs para Raspberry Pi Pico W, Arduino UNO R4 WiFi, Nano 33 IoT, MKR Wi
 
 **Posso controlar mais de um dispositivo com uma única placa?**
 
-Sim. Um ESP32 ou ESP8266 pode hospedar vários dispositivos Sinric Pro, por exemplo uma placa de relés de 4 canais. Veja [Modules]({{ site.github.url }}/pt/pages/modules.pt.html) e a [Parte 3 do tutorial de interruptor]({{ site.github.url }}/pt/pages/tutorials/switch/part-3.pt.html).
+Sim. Um ESP32 ou ESP8266 pode hospedar vários dispositivos Sinric Pro, por exemplo uma placa de relés de 4 canais. Veja [Modules]({{ site.github.url }}/pt/pages/modules.pt) e a [Parte 3 do tutorial de interruptor]({{ site.github.url }}/pt/pages/tutorials/switch/part-3.pt).
 
 **Posso usar com Apple HomeKit ou Home Assistant?**
 
-Sim. Veja [Homebridge (HomeKit)]({{ site.github.url }}/pt/pages/homebridge.pt.html) e [Home Assistant]({{ site.github.url }}/pt/pages/home-assistant.pt.html).
+Sim. Veja [Homebridge (HomeKit)]({{ site.github.url }}/pt/pages/homebridge.pt) e [Home Assistant]({{ site.github.url }}/pt/pages/home-assistant.pt).
 
-### Solução de problemas
+## Solução de problemas
 
-Consulte a página de [Solução de Problemas]({{ site.github.url }}/pt/pages/troubleshooting.pt.html) para ver possíveis soluções.
+Consulte a página de [Solução de Problemas]({{ site.github.url }}/pt/pages/troubleshooting.pt) para ver possíveis soluções.
 
 > This document is open source. See a typo? Please create an [issue](https://github.com/sinricpro/help-docs)

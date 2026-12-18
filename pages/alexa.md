@@ -9,7 +9,7 @@ Sinric Pro has an official **Alexa Smart Home skill**. Once the skill is linked 
 
 You do not need to write your own skill, and your device does not need to be on the same network as your Echo.
 
-### Link the Sinric Pro skill
+## Link the Sinric Pro skill
 
 * Open your Amazon Alexa app.
 * Go to **Skills & Games**.
@@ -20,26 +20,26 @@ You do not need to write your own skill, and your device does not need to be on 
 
 Your Sinric Pro devices now appear under **Devices** in the Alexa app.
 
-### Add more devices later
+## Add more devices later
 
 Create the device in the [Sinric Pro Portal](https://portal.sinric.pro), then say *"Alexa, discover devices"* again. You do not have to link the skill a second time.
 
 The device name in Sinric Pro is the name Alexa listens for. Choose a name that is easy to pronounce and different from your other devices.
 
-### What you can say
+## What you can say
 
 *"Alexa, turn on the Switch"*, *"Alexa, set the Lamp to 50 percent"*, *"Alexa, what is the temperature of the Living Room Sensor?"*
 
-See [Utterances]({{ site.github.url }}/pages/utterances.html) for the voice commands of each device type.
+See [Utterances]({{ site.github.url }}/pages/utterances) for the voice commands of each device type.
 
-### Routines and announcements
+## Routines and announcements
 
 Sensors such as contact sensors, motion sensors and doorbells can trigger Alexa routines.
 
-- [How to send announcements to Alexa]({{ site.github.url }}/pages/tutorials/general/how-to-send-announcements-to-alexa.html)
-- [Doorbell tutorial]({{ site.github.url }}/pages/tutorials/doorbell/doorbell.html)
+- [How to send announcements to Alexa]({{ site.github.url }}/pages/tutorials/general/how-to-send-announcements-to-alexa)
+- [Doorbell tutorial]({{ site.github.url }}/pages/tutorials/doorbell/doorbell)
 
-### Troubleshooting
+## Troubleshooting
 
 **Alexa does not find the device**
 
@@ -49,15 +49,15 @@ Sensors such as contact sensors, motion sensors and doorbells can trigger Alexa 
 
 **Alexa says the device is not responding**
 
-- The device is offline. Check in the Portal that it is connected, and see the [Troubleshooting]({{ site.github.url }}/pages/troubleshooting.html) page.
+- The device is offline. Check in the Portal that it is connected, and see the [Troubleshooting]({{ site.github.url }}/pages/troubleshooting) page.
 
 **Using Espalexa or fauxmoESP?**
 
-Those libraries emulate a Hue bridge on your local network and are not part of Sinric Pro. See [Espalexa or fauxmoESP "Device Not Found"?]({{ site.github.url }}/pages/tutorials/general/device-not-found-fauxmoESP-espalexa.html)
+Those libraries emulate a Hue bridge on your local network and are not part of Sinric Pro. See [Espalexa or fauxmoESP "Device Not Found"?]({{ site.github.url }}/pages/tutorials/general/device-not-found-fauxmoESP-espalexa)
 
-### Get started
+## Get started
 
-- [How to control an ESP32 or ESP8266 with Alexa and Google Home]({{ site.github.url }}/pages/tutorials/general/esp32-esp8266-alexa-google-home.html)
-- [Quickstart tutorials]({{ site.github.url }}/pages/quickstarts.html)
+- [How to control an ESP32 or ESP8266 with Alexa and Google Home]({{ site.github.url }}/pages/tutorials/general/esp32-esp8266-alexa-google-home)
+- [Quickstart tutorials]({{ site.github.url }}/pages/quickstarts)
 
 > This document is open source. See a typo? Please create an [issue](https://github.com/sinricpro/help-docs)

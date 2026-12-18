@@ -136,4 +136,4 @@ Da próxima vez, você pode selecionar o host OTA (SinricProOTATestDevice) em ve
 
 ![Sinric Pro OTA Hosts Selection]({{ site.github.url }}/public/img/sinricpro-ota-devices.png) 
 
-### Seu Arduino IDE e o ESP precisam estar na mesma rede! 
+## Seu Arduino IDE e o ESP precisam estar na mesma rede! 

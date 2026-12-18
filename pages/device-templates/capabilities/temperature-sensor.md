@@ -7,19 +7,19 @@ description: Temperature Sensor capability for Sinric Pro device templates. Repo
 
 The Temperature Sensor capability in SinricPro device templates allows devices to detect and report the current temperature, such as in temperature sensors and thermostats.
 
-#### Supports
+### Supports
  - [x]  Alexa
  - [ ]  Google Home
  - [ ]  SmartThings
  - [x]  SinricPro Portal
  - [x]  SinricPro App
 
-### Alexa 
+## Alexa 
 
 This capabiliy is mapped to Alexa interface [TemperatureSensor](https://developer.amazon.com/en-US/docs/alexa/device-apis/alexa-temperaturesensor.html) and
 [HumiditySensor](https://developer.amazon.com/en-US/docs/alexa/device-apis/alexa-humiditysensor.html)
 
-#### Utterances
+### Utterances
 
 <!-- Alexa Language Tabs -->
 <div class="tab">
@@ -88,20 +88,20 @@ This capabiliy is mapped to Alexa interface [TemperatureSensor](https://develope
     <p>Alexa, ¿cuál es la temperatura de la sala de estar?</p>
 </div>
 
-### Google Home
+## Google Home
 
 Not Supported
 
-### Tutorials
+## Tutorials
 
-- ##### [DHT11 and DHT22, AM2302, RHT03]({{ site.github.url }}/pages/tutorials/temperature-sensors/DHTx_AMx_RHTx.html)
+- [DHT11 and DHT22, AM2302, RHT03]({{ site.github.url }}/pages/tutorials/temperature-sensors/DHTx_AMx_RHTx)
 
-- ##### [DS18B20 and DS1822, DS1820, MAX31820, MAX31850]({{ site.github.url }}/pages/tutorials/temperature-sensors/DS18B20.html)
+- [DS18B20 and DS1822, DS1820, MAX31820, MAX31850]({{ site.github.url }}/pages/tutorials/temperature-sensors/DS18B20)
 
-- ##### [LM35 (LM35DZ), LM335 and LM34]({{ site.github.url }}/pages/tutorials/temperature-sensors/LMx.html)
+- [LM35 (LM35DZ), LM335 and LM34]({{ site.github.url }}/pages/tutorials/temperature-sensors/LMx)
 
-- ##### [BME280]({{ site.github.url }}/pages/tutorials/temperature-sensors/BME280.html)
+- [BME280]({{ site.github.url }}/pages/tutorials/temperature-sensors/BME280)
 
-- ##### [BMP180]({{ site.github.url }}/pages/tutorials/temperature-sensors/BMP180.html)
+- [BMP180]({{ site.github.url }}/pages/tutorials/temperature-sensors/BMP180)
 
 > This document is open source. See a typo? Please create an [issue](https://github.com/sinricpro/help-docs)

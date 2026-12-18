@@ -42,7 +42,7 @@ Il primo passo nella creazione di un nuovo dispositivo consiste nel configurare 
     - Blinds
     - Garage Door
     - Camera
-    - Custom Devices (una volta creato un dispositivo personalizzato in [Device Template]({{ site.github.url }}/it/pages/custom-templates.it.html), comparirà qui)
+    - Custom Devices (una volta creato un dispositivo personalizzato in [Device Template]({{ site.github.url }}/it/pages/custom-templates.it), comparirà qui)
 
   - *Nota*: fai clic sul link `(How to create a custom device type?)` se vuoi scoprire come creare un tipo di dispositivo personalizzato.
 
@@ -162,7 +162,7 @@ Ad esempio, potresti usare le Custom Settings per:
 - configurare un **livello di luminosità predefinito** all'avvio.
 
 
-[Tutorial completo sulle impostazioni]({{ site.github.url }}/it/pages/tutorials/general/sinricpro-settings-tutorial.it.html)
+[Tutorial completo sulle impostazioni]({{ site.github.url }}/it/pages/tutorials/general/sinricpro-settings-tutorial.it)
 
 ---
 

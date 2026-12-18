@@ -11,7 +11,7 @@ Beyond simple starting and stopping, this capability can include pausing functio
 ![Sinric Pro Device Template Start Stop]({{ site.github.url }}/public/img/device-templates-start-stop-pause.png)
 
 
-#### Supports
+### Supports
 
 - [ ] Alexa
 - [x] Google Home
@@ -19,15 +19,15 @@ Beyond simple starting and stopping, this capability can include pausing functio
 - [x] SinricPro Portal
 - [x] SinricPro App
 
-### Alexa
+## Alexa
 
 Not Supported 
 
-### Google Home
+## Google Home
 
 This capability is mapped to Google Home [StartStop](https://developers.home.google.com/cloud-to-cloud/traits/startstop) trait
 
-#### Utterances
+### Utterances
 
 <!-- Google Home Language Tabs -->
 <div class="tab">

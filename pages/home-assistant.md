@@ -44,7 +44,7 @@ Copy the API Key. This is **not** the App Key used in your device code.
 
 Your Sinric Pro devices now appear in Home Assistant.
 
-### Supported devices
+## Supported devices
 
 | Sinric Pro device type | Home Assistant platform | Features |
 | --- | --- | --- |
@@ -65,9 +65,9 @@ Your Sinric Pro devices now appear in Home Assistant.
 | Motion Sensor | `binary_sensor` | Motion detected / not detected |
 | Temperature Sensor | `sensor` | Temperature, humidity |
 
-Custom device types made with [device templates]({{ site.github.url }}/pages/custom-templates.html) are not supported yet.
+Custom device types made with [device templates]({{ site.github.url }}/pages/custom-templates) are not supported yet.
 
-### Use Sinric Pro alerts in automations
+## Use Sinric Pro alerts in automations
 
 The integration fires a `sinricpro_alert` event for every Sinric Pro alert. Example:
 
@@ -83,7 +83,7 @@ automation:
           message: "{% raw %}{{ trigger.event.data.message }}{% endraw %}"
 ```
 
-### Troubleshooting
+## Troubleshooting
 
 **"Invalid API key" error**
 

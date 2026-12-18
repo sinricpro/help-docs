@@ -6,7 +6,7 @@ description: Build a dimmable switch with an ESP32 and a YYAC-3S AC dimmer modul
 
 In this section we’ll walk through creating a **Dimmable Switch** using **ESP32** and then control the light brightness via **Amazon Alexa, GoogleHome or SmartThings**.
 
-### Prerequisites : 
+## Prerequisites : 
 
 1. ESP32.
 2. YYAC-3S.
@@ -16,12 +16,12 @@ In this section we’ll walk through creating a **Dimmable Switch** using **ESP3
 
 **Not all the light bulbs are dimmable.** Please check the manufacturer's label to see if the bulb is dimmable.
 
-### Quick introduction to YYAC-3S
+## Quick introduction to YYAC-3S
 
 YYAC-3S module can used to control the supply of AC electricity using PWM from an Arduino, ESP8266, ESP32 or Pico W. It can be used to control the speed of AC motors and the brightness of dimmable light bulbs. The circuit consists of an SCR and an optocoupler on the input side. This prevents current from flowing back to the MCU and also separates it from ground, making it safe to use. The module supports a PWM input of 0-255 and can control AC voltage up to 220V with a maximum current of 3A.
 
 
-### Wiring
+## Wiring
   
   ![High Voltage Connectors]({{ site.github.url }}/public/img/sinric_pro_motion_dimmer_switch_wiring.png) 
 
@@ -79,7 +79,7 @@ Arduino IDE Serial Monitor will show light bulb dimming like this:
   <source src="{{ site.github.url }}/public/video/sinricpro-swith-with-dimmer-YYAC3S.mp4" type="video/mp4">
 </video>
 
-### Step 1 : Create a new device in Sinric Pro
+## Step 1 : Create a new device in Sinric Pro
 
 * [Login](http://portal.sinric.pro) to your Sinric Pro account, go to **Devices** menu on your left and click **Add Device** button (On top left).
 * Enter the device name **Dimmer**, description **Dimmer** and select the device type as **Switch With Dimming**.
@@ -94,13 +94,13 @@ Arduino IDE Serial Monitor will show light bulb dimming like this:
 
 * Copy the **Device Id**, **App Key** and **App Secret** ***Keep these values secure. DO NOT SHARE THEM ON PUBLIC FORUMS !***
 
-### Step 2 : Connect to Sinric Pro 
+## Step 2 : Connect to Sinric Pro 
 
-#### Step 2.1 Install Sinric Pro Library
+### Step 2.1 Install Sinric Pro Library
 
 ![Sinric Pro install SinricPro library]({{ site.github.url }}/public/img/sinricpro_arduinoIDE-library-manager.png)
 
-#### 2.2 Complete Code
+### 2.2 Complete Code
   
 
 ```cpp
@@ -237,7 +237,7 @@ Now you should be able to control the the brightness level via Alexa, Google Hom
 ![Sinric Pro dimmer with Alexa, SmartThings]({{ site.github.url }}/public/img/sinric_pro_switch_with_dimmer_alexa_google_home_smartthings.png)
 
 
-### Troubleshooting
+## Troubleshooting
 
 - Does not dim ? Please check the manufacturer’s label to see if the light bulb is dimmable.
 
@@ -249,14 +249,14 @@ Now you should be able to control the the brightness level via Alexa, Google Hom
 
 Above LED lights up when the module recevice the PWM signal from MCU. 
 
-- Please refer to our [Troubleshooting]({{ site.github.url }}/pages/troubleshooting.html) page for more details.
+- Please refer to our [Troubleshooting]({{ site.github.url }}/pages/troubleshooting) page for more details.
 
  
 
-### Related tutorials
+## Related tutorials
 
-- [How to control an ESP32 or ESP8266 with Alexa and Google Home]({{ site.github.url }}/pages/tutorials/general/esp32-esp8266-alexa-google-home.html)
-- [Dimmable switch with a RobotDyn AC light dimmer]({{ site.github.url }}/pages/tutorials/dimmable-switch/robotdyn-ac-light-dimmer.html)
-- [RGB LED strip (5050)]({{ site.github.url }}/pages/tutorials/light/LED-Stripe-5050.html)
+- [How to control an ESP32 or ESP8266 with Alexa and Google Home]({{ site.github.url }}/pages/tutorials/general/esp32-esp8266-alexa-google-home)
+- [Dimmable switch with a RobotDyn AC light dimmer]({{ site.github.url }}/pages/tutorials/dimmable-switch/robotdyn-ac-light-dimmer)
+- [RGB LED strip (5050)]({{ site.github.url }}/pages/tutorials/light/LED-Stripe-5050)
 
 > This document is open source. See a typo? Please create an [issue](https://github.com/sinricpro/help-docs)

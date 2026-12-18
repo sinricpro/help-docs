@@ -277,6 +277,6 @@ Sag Bescheid, wenn du weitere Geräte, Zeitpläne oder lokales Taster-Feedback (
 
 ### Verwandte Tutorials
 
-- [ESP32 oder ESP8266 mit Alexa und Google Home steuern]({{ site.github.url }}/de/pages/tutorials/general/esp32-esp8266-alexa-google-home.de.html)
-- [TV-Steuerung mit einem IR-Transceiver]({{ site.github.url }}/de/pages/tutorials/tv/ir-transceiver-esp8285.de.html)
-- [Switch-Tutorial Teil 1: ein Relais ein- und ausschalten]({{ site.github.url }}/de/pages/tutorials/switch/part-1.de.html)
+- [ESP32 oder ESP8266 mit Alexa und Google Home steuern]({{ site.github.url }}/de/pages/tutorials/general/esp32-esp8266-alexa-google-home.de)
+- [TV-Steuerung mit einem IR-Transceiver]({{ site.github.url }}/de/pages/tutorials/tv/ir-transceiver-esp8285.de)
+- [Switch-Tutorial Teil 1: ein Relais ein- und ausschalten]({{ site.github.url }}/de/pages/tutorials/switch/part-1.de)

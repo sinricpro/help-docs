@@ -7,13 +7,13 @@ description: Sample voice commands (utterances) for Amazon Alexa and Google Home
 
 **Sample utterances for Amazon Alexa and Google Home**
 
-#### Switch
+## Switch
 	Power:
 		Alexa, Turn on Lounge Light
 		Hey Google, Turn off Lounge Light
 		
 
-#### Switch with Dimming
+## Switch with Dimming
 	Power:
 		Alexa, Turn on the light switch 
 		Hey Google, Turn off the light switch
@@ -29,7 +29,7 @@ description: Sample voice commands (utterances) for Amazon Alexa and Google Home
 		Hey Google, What is the brightness level of my light switch?
 	
 
-#### Smart Light Bulb
+## Smart Light Bulb
 	Power:
 		Alexa, Turn on the bathroom light
 		Hey Google, Turn off the bathroom light
@@ -55,7 +55,7 @@ description: Sample voice commands (utterances) for Amazon Alexa and Google Home
 		Hey Google, What is the brightness level of bathroom light?
 		Hey Google, What is the color of the bathroom light?
 	
-#### Window AC Unit
+## Window AC Unit
 	Power:
 		Alexa, Turn on the AC
 		Hey Google, Turn off the AC
@@ -77,7 +77,7 @@ description: Sample voice commands (utterances) for Amazon Alexa and Google Home
 		Alexa, what mode is my thermostat set to?
 		Hey Google,  What is the current AC temperature?	
  
-#### Fan
+## Fan
 	Power:
 		Alexa, Turn on the fan
 		Hey Google, Turn off the fan
@@ -99,7 +99,7 @@ description: Sample voice commands (utterances) for Amazon Alexa and Google Home
 		Hey Google, What's the fan speed ?
 		Alexa, What's the fan speed ?	
 		
-#### Thermostat
+## Thermostat
 	Power:
 		Alexa, Turn on the thermostat
 		Hey Google, Turn off the thermostat
@@ -121,7 +121,7 @@ description: Sample voice commands (utterances) for Amazon Alexa and Google Home
 		Alexa, what mode is my thermostat set to?
 		Hey Google,  What is the current thermostat temperature?	
 	
-#### TV
+## TV
 	Power:
 		Alexa, Turn on the tv
 		Hey Google, Turn off the tv
@@ -180,7 +180,7 @@ description: Sample voice commands (utterances) for Amazon Alexa and Google Home
 	Apps:
 		Hey Google, Launch Youtube, NetFlix, Disney on TV
 	
-#### Smart Speaker
+## Smart Speaker
 	Power:
 		Alexa, Turn on the speaker
 		Hey Google, Turn off the speaker
@@ -221,7 +221,7 @@ description: Sample voice commands (utterances) for Amazon Alexa and Google Home
 		IPOD, LINE 1, LINE 2, LINE 3, MEDIA PLAYER, HDMI 1, HDMI 2, HDMI 3, HDMI ARC, OPTICAL 1, OPTICAL 2, PHONO, PLAYSTATION, PLAYSTATION 3, PLAYSTATION 4, 
 		SATELLITE, SMARTCAST, TUNER, TV, USB DAC, VIDEO 1, VIDEO 2, VIDEO 3, XBOX
 
-#### Lock
+## Lock
 		Alexa, lock my front door.
 		Alexa, unlock the front door.
 		
@@ -231,7 +231,7 @@ description: Sample voice commands (utterances) for Amazon Alexa and Google Home
 		For Google unlock pin is defined during the device creation.
 		
 
-#### Blinds
+## Blinds
 	Power:
 		Alexa, Turn on the bedroom blinds
 		Hey Google, Turn off the bedroom blinds
@@ -247,7 +247,7 @@ description: Sample voice commands (utterances) for Amazon Alexa and Google Home
 		Hey Google, close the bedroom blinds.
 		Hey Google, set the bedroom blinds to fifty precent.
 
-#### Garage door
+## Garage door
 	Power:
 		Alexa, Turn on the garage door
 		Hey Google, Turn off the garage door
@@ -261,23 +261,23 @@ description: Sample voice commands (utterances) for Amazon Alexa and Google Home
 		Hey Google, open the garage door.
 		Hey Google, close the garage door.	
 
-#### Temperature Sensor
+## Temperature Sensor
 	Alexa, what is the temperature the living room?
 
-#### Contact Sensor
+## Contact Sensor
 	Alexa, is the bedroom window open?
 
-#### Scene Control
+## Scene Control
 	Alexa, turn on party mode
 	Hey Google, start party mode
 
-#### Air Quality Sensor
+## Air Quality Sensor
 	Alexa, What is the [device name] Air Quality.
 	
 	Hey Google, what's the PM2.5 level in the bedroom (room where your Air Quality Sensor is)
 	Google will automatically notify you when the air quality is unhealthy. (Must enable notifications in the Google Home app. Does not support assistant)
 	https://www.youtube.com/shorts/qaczcy4XaNE
 
-#### Custom Devices
+## Custom Devices
 
-- Please take a look inside the capabilities [Here]({{ site.github.url }}/pages/custom-templates.html)
+- Please take a look inside the capabilities [Here]({{ site.github.url }}/pages/custom-templates)

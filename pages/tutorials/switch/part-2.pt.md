@@ -5,11 +5,11 @@ lang: pt
 description: Adicione um botão a um relé com ESP32 ou ESP8266 para alterná-lo manualmente e pela Alexa ou Google Home, com o estado sincronizado.
 ---
 
-Nesta seção, continuaremos da [Parte 1]({{ site.github.url }}/pt/pages/tutorials/switch/part-1.pt.html) e adicionaremos um botão para ligar e desligar o relé. Também atualizaremos o novo status do relé no servidor Sinric Pro.
+Nesta seção, continuaremos da [Parte 1]({{ site.github.url }}/pt/pages/tutorials/switch/part-1.pt) e adicionaremos um botão para ligar e desligar o relé. Também atualizaremos o novo status do relé no servidor Sinric Pro.
 
 
 ![sinricpro relay push button esp8266]({{ site.github.url }}/public/img/sinric_pro_relay_push_button_esp8266.png) 
-### Pré-requisitos:
+## Pré-requisitos:
 
 
 | Componente                  | Quantidade |
@@ -20,11 +20,11 @@ Nesta seção, continuaremos da [Parte 1]({{ site.github.url }}/pt/pages/tutoria
 | Resistor de 10K ohm         |    1     | 
 | Cabos jumper                |    1     | 
 
-### Introdução rápida ao botão push e debouncing
+## Introdução rápida ao botão push e debouncing
 
 Os botões push podem frequentemente gerar sinais falsos quando pressionados. Isso ocorre porque o interruptor mecânico que compõe o botão pode saltar ou vibrar ligeiramente quando é pressionado. Isso pode fazer com que o botão envie múltiplos sinais para o MCU, mesmo que tenha sido pressionado apenas uma vez. O processo de eliminar esses sinais gerados é chamado de debouncing. Para eliminar o ruído do botão push, podemos registrar uma mudança de estado e então ignorar entradas adicionais por alguns milissegundos.
 
-### Fiação
+## Fiação
 
 Existem duas maneiras de conectar um botão push.
 
@@ -228,11 +228,11 @@ void loop() {
   <source src="{{ site.github.url }}/public/video/relay-on-off-switch.mp4" type="video/mp4">
 </video>
 
-Continue para a [Parte 3]({{ site.github.url }}/pt/pages/tutorials/switch/part-3.html) desta série de artigos para aprender como controlar múltiplos botões push com múltiplos relés.
+Continue para a [Parte 3]({{ site.github.url }}/pt/pages/tutorials/switch/part-3) desta série de artigos para aprender como controlar múltiplos botões push com múltiplos relés.
 
 
-### Solução de Problemas
-Consulte nossa página de [Solução de Problemas]({{ site.github.url }}/pt/pages/troubleshooting.pt.html) para possíveis soluções para seu problema.
+## Solução de Problemas
+Consulte nossa página de [Solução de Problemas]({{ site.github.url }}/pt/pages/troubleshooting.pt) para possíveis soluções para seu problema.
 
  
 > Este documento é código aberto. Viu um erro de digitação? Por favor, crie uma [issue](https://github.com/sinricpro/help-docs)

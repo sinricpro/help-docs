@@ -7,7 +7,7 @@ description: Collega Sinric Pro a Google Home. Collega Sinric Pro nell'app Googl
 
 Sinric Pro ha una **action Google Home** ufficiale. Una volta collegata al tuo account Sinric Pro, i tuoi dispositivi compaiono nell'app Google Home e possono essere controllati con l'Assistente Google, dall'app Google Home e dalle automazioni di Google Home.
 
-### Collega Sinric Pro in Google Home
+## Collega Sinric Pro in Google Home
 
 * Apri **Google Home** e tocca **Add** (Aggiungi).
 * Seleziona **Setup Device** (Configura dispositivo).
@@ -19,21 +19,21 @@ I nomi delle voci nell'app possono variare leggermente in base alla lingua.
 
 I tuoi dispositivi Sinric Pro ora compaiono nell'app Google Home. Assegnali a una stanza per controllarli con il nome della stanza.
 
-### Aggiungere altri dispositivi in seguito
+## Aggiungere altri dispositivi in seguito
 
 Crea il dispositivo nel [Portale Sinric Pro](https://portal.sinric.pro), poi di' *"Hey Google, sincronizza i miei dispositivi"*.
 
-### Cosa puoi dire
+## Cosa puoi dire
 
 *"Hey Google, accendi Switch"*, *"Hey Google, imposta la lampada al 50 percento"*.
 
-I comandi vocali per ogni tipo di dispositivo sono in [Utterances]({{ site.github.url }}/pages/utterances.html) (in inglese).
+I comandi vocali per ogni tipo di dispositivo sono in [Utterances]({{ site.github.url }}/pages/utterances) (in inglese).
 
-### Annunci e automazioni
+## Annunci e automazioni
 
-- [Inviare annunci a Google Home]({{ site.github.url }}/it/pages/tutorials/general/how-to-send-announcements-to-google-home.it.html)
+- [Inviare annunci a Google Home]({{ site.github.url }}/it/pages/tutorials/general/how-to-send-announcements-to-google-home.it)
 
-### Risoluzione dei problemi
+## Risoluzione dei problemi
 
 **Il dispositivo non compare in Google Home**
 
@@ -43,11 +43,11 @@ I comandi vocali per ogni tipo di dispositivo sono in [Utterances]({{ site.githu
 
 **Google Home dice che il dispositivo è offline**
 
-- Controlla nel Portale che il dispositivo sia connesso e consulta la pagina [Troubleshooting]({{ site.github.url }}/it/pages/troubleshooting.it.html).
+- Controlla nel Portale che il dispositivo sia connesso e consulta la pagina [Troubleshooting]({{ site.github.url }}/it/pages/troubleshooting.it).
 
-### Per iniziare
+## Per iniziare
 
-- [Come controllare un ESP32 o ESP8266 con Alexa e Google Home]({{ site.github.url }}/it/pages/tutorials/general/esp32-esp8266-alexa-google-home.it.html)
-- [Tutorial di avvio rapido]({{ site.github.url }}/it/pages/quickstarts.it.html)
+- [Come controllare un ESP32 o ESP8266 con Alexa e Google Home]({{ site.github.url }}/it/pages/tutorials/general/esp32-esp8266-alexa-google-home.it)
+- [Tutorial di avvio rapido]({{ site.github.url }}/it/pages/quickstarts.it)
 
 > This document is open source. See a typo? Please create an [issue](https://github.com/sinricpro/help-docs)

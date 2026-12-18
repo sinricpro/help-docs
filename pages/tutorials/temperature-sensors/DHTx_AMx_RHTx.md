@@ -6,18 +6,18 @@ description: Connect a DHT11, DHT22, AM2302 or RHT03 temperature and humidity se
 
 In this section we’ll walk through creating a **Temperature Sensor** using **ESP32**, **ESP8266** and then view the temperature via **Alexa, Google Home or SmartThings**.
 
-### Prerequisites : 
+## Prerequisites : 
 
 1. ESP32, ESP8266 x 1.
 2. DHT11 or DHT22, AM2302, RHT03 x 1.
 3. Jumper Wires.
 
-### Quick introduction to Temperature Sensor
+## Quick introduction to Temperature Sensor
 
 The DHT and AM series are low-cost digital sensor for sensing temperature and humidity. It uses a capacitive humidity sensor and a thermistor to measure the surrounding air and then spits out a digital signal on the data pin. 
 
 
-### Wiring
+## Wiring
 
 ![Sinric Pro esp8266 DHT22 wiring]({{ site.github.url }}/public/img/sinric_pro_temperature_sensor_dht_tutorial.png) 
 
@@ -30,7 +30,7 @@ Note: Some DHT22 sensors do not come with a pull-up resistor, so you may need to
 | ESP8266   |    14 (D5)    |
 
 
-### Setup arduino-DHT library 
+## Setup arduino-DHT library 
 
 We will be using [arduino-DHT](https://github.com/markruys/arduino-DHT) library to read the temperature and humidity from our sensor. Goto [arduino-DHT](https://github.com/markruys/arduino-DHT) and download the library as a zip file. 
 
@@ -86,7 +86,7 @@ Arduino IDE Serial Monitor will show the current temperature like this
 
 ![Sinric Pro DHT Temperature Sensor]({{ site.github.url }}/public/img/sinric_pro_temperature_sensor_dht_sensor_readings.png)
 
-### Step 1 : Create a new device in Sinric Pro
+## Step 1 : Create a new device in Sinric Pro
 
 * [Login](http://portal.sinric.pro) to your Sinric Pro account, go to **Devices** menu on your left and click **Add Device** button (On top left).
 * Enter the device name **Temperature Sensor**, description **My Temperature Sensor** and select the device type as **Temperature Sensor**.
@@ -107,15 +107,15 @@ You can set the threshold here to receive a push notification via the Sinric Pro
 
 * Copy the **Device Id**, **App Key** and **App Secret** ***Keep these values secure. DO NOT SHARE THEM ON PUBLIC FORUMS !***
 
-### Step 2 : Connect to Sinric Pro 
+## Step 2 : Connect to Sinric Pro 
 
-#### Step 2.1 Install Sinric Pro Library
+### Step 2.1 Install Sinric Pro Library
 
 ![Sinric Pro install SinricPro library]({{ site.github.url }}/public/img/sinricpro_arduinoIDE-library-manager.png)
 
 You can **generate the code** using **Zero Code** feature or write it by your self. If you do not have programming experice, we recommend to use Zero Code feature in the Portal to generate the code, download and flash.
 
-#### 2.2 Complete Code
+### 2.2 Complete Code
   
 
 ```cpp
@@ -271,7 +271,7 @@ Alexa, Google Home and SmartThings
 
 Please note that Google Home App shows the temperature sensor as a Thermostat due to Google Home limitations.
 
-### Troubleshooting
+## Troubleshooting
 
 1. error: no matching function for call to 'DHT::DHT()' or error: 'class DHT' has no member named 'getMinimumSamplingPeriod'
 
@@ -281,17 +281,17 @@ Please note that Google Home App shows the temperature sensor as a Thermostat du
 
     **Solution**: Please make sure correct DHT library is installed. 
 
-2. Please refer to our [Troubleshooting]({{ site.github.url }}/pages/troubleshooting.html) page for more details.
+2. Please refer to our [Troubleshooting]({{ site.github.url }}/pages/troubleshooting) page for more details.
 
 
  
 
-### Related tutorials
+## Related tutorials
 
-- [How to control an ESP32 or ESP8266 with Alexa and Google Home]({{ site.github.url }}/pages/tutorials/general/esp32-esp8266-alexa-google-home.html)
-- [BME280 temperature and humidity sensor]({{ site.github.url }}/pages/tutorials/temperature-sensors/BME280.html)
-- [DS18B20 temperature sensor]({{ site.github.url }}/pages/tutorials/temperature-sensors/DS18B20.html)
-- [BMP180 temperature sensor]({{ site.github.url }}/pages/tutorials/temperature-sensors/BMP180.html)
-- [LM35, LM335 and LM34 temperature sensor]({{ site.github.url }}/pages/tutorials/temperature-sensors/LMx.html)
+- [How to control an ESP32 or ESP8266 with Alexa and Google Home]({{ site.github.url }}/pages/tutorials/general/esp32-esp8266-alexa-google-home)
+- [BME280 temperature and humidity sensor]({{ site.github.url }}/pages/tutorials/temperature-sensors/BME280)
+- [DS18B20 temperature sensor]({{ site.github.url }}/pages/tutorials/temperature-sensors/DS18B20)
+- [BMP180 temperature sensor]({{ site.github.url }}/pages/tutorials/temperature-sensors/BMP180)
+- [LM35, LM335 and LM34 temperature sensor]({{ site.github.url }}/pages/tutorials/temperature-sensors/LMx)
 
 > This document is open source. See a typo? Please create an [issue](https://github.com/sinricpro/help-docs)

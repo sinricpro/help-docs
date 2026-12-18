@@ -6,9 +6,9 @@ published: false
 description: Control Sinric Pro devices from Google Home through IFTTT. Step-by-step applet setup.
 ---
 
-### Google Home Via IFTTT
+## Google Home Via IFTTT
 
-#### Please make sure you have configured [IFTTT]({{ site.github.url }}/pages/ifttt.html)  before starting this !
+### Please make sure you have configured [IFTTT]({{ site.github.url }}/pages/ifttt)  before starting this !
 
 Goto  [**https://ifttt.com/create**](https://ifttt.com/create)
 

@@ -36,27 +36,27 @@ Now let's complete the setup process. To do that, you must update the sample ske
 - Copy the selected App key and App Secret in the Step 5 above.
 - Copy the device's ID from Sinric -> Devices.
 
-#### Tutorial
+## Tutorial
 - Coming soon
 
-#### Sinric Pro C++ SDK: 
+## Sinric Pro C++ SDK: 
 Complete Arduino/ESP8266/ESP32 example is available [here](https://github.com/sinricpro/esp8266-esp32-sdk/tree/master/examples/Switch)
 
-#### Sinric Pro Python SDK: 
+## Sinric Pro Python SDK: 
 Complete Python example is available [here](https://github.com/sinricpro/python-examples/tree/master/pro_switch_example) 
  
-#### Supported Sinrc Pro actions and events
+## Supported Sinrc Pro actions and events
 - [setPowerState](https://github.com/sinricpro/sample_messages/blob/master/01_PowerState/01_setPowerState/)
 - [setRangeValue](https://github.com/sinricpro/sample_messages/tree/master/09_RangeValue/01_setRangeValue)
 - [adjustRangeValue](https://github.com/sinricpro/sample_messages/tree/master/09_RangeValue/02_adjustRangeValue)
 
-#### Supported Alexa capabilities
+## Supported Alexa capabilities
 - [Alexa.PowerController](https://developer.amazon.com/docs/device-apis/alexa-powercontroller.html)
 - [Alexa.RangeController](https://developer.amazon.com/docs/device-apis/alexa-rangeController.html)
 
 **NOTE: Alexa.RangeController is available for English (US) only. Alexa app may or may not show this device type in your Alexa app if you are not using English (US).** For more information: https://developer.amazon.com/docs/device-apis/list-of-interfaces.html
 
-####  Supported Google Home Traits
+##  Supported Google Home Traits
 - Coming soon
 
 > This document is open source. See a typo? Please create an [issue](https://github.com/sinricpro/help-docs)

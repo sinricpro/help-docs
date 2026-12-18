@@ -9,14 +9,14 @@ description: Construye un timbre inteligente con un pulsador y un ESP32, ESP8266
 
 En esta sección vamos a crear un **timbre** con un pulsador (táctil) conectado a un **ESP32**, **ESP8266** o **Raspberry Pi Pico W** para después recibir una notificación en Alexa, Google Home o la app Sinric Pro.
 
-### Requisitos previos : 
+## Requisitos previos : 
 
 1. ESP32, ESP8266 o Raspberry Pi Pico W x 1.
 2. Pulsador x 1.
 3. Resistencia de 1K ~ 10K x 1
 3. Cables puente (jumper).
 
-### Cableado del pulsador del timbre
+## Cableado del pulsador del timbre
 
 Vamos a cablear el pulsador con una configuración pull-down. Cuando se pulsa el botón, digitalRead lee una señal HIGH (1).
 
@@ -28,7 +28,7 @@ Vamos a cablear el pulsador con una configuración pull-down. Cuando se pulsa el
 | ESP8266   |    4 (D2)  |
 | Pico W    |    7    |
 
-### Leer el estado del pulsador
+## Leer el estado del pulsador
 
 Vamos a comprobar que el sensor está bien cableado y funciona. 
 
@@ -82,9 +82,9 @@ void loop() {
 
 ![Sinric Pro pull-down arduino serial monitor]({{ site.github.url }}/public/img/sinricpro-pushbutton-pull-down.png)
 
-### Paso 1 : Conéctate a Sinric Pro 
+## Paso 1 : Conéctate a Sinric Pro 
 
-#### Crea un dispositivo nuevo: doorbell
+### Crea un dispositivo nuevo: doorbell
 
 * [Inicia sesión](http://portal.sinric.pro) en tu cuenta de Sinric Pro y abre el menú **Devices** a la izquierda.
 
@@ -102,11 +102,11 @@ En cuanto hagas clic en el botón de guardar, Amazon Alexa detectará automátic
 
 Si no has recibido la notificación push, pide a Alexa que descubra dispositivos
 
-#### Paso 1.1 Instala la librería Sinric Pro
+### Paso 1.1 Instala la librería Sinric Pro
 
 ![Sinric Pro install SinricPro library]({{ site.github.url }}/public/img/sinricpro_arduinoIDE-library-manager.png)
 
-#### 2.2 Código completo
+### 2.2 Código completo
 
 
 ```cpp
@@ -232,17 +232,17 @@ void loop() {
 
 {% include youtubePlayer.html id=page.youtubeId2 %}
 
-### Solución de problemas
+## Solución de problemas
 
 - ¿El pulsador es demasiado sensible? Puedes ajustar `debounce_delay` o probar la solución propuesta en [issues/346](https://github.com/sinricpro/esp8266-esp32-sdk/issues/346)
 
-- Consulta nuestra página de [Solución de problemas]({{ site.github.url }}/es/pages/troubleshooting.es.html) para ver posibles soluciones a tu problema.
+- Consulta nuestra página de [Solución de problemas]({{ site.github.url }}/es/pages/troubleshooting.es) para ver posibles soluciones a tu problema.
 
-### Tutoriales relacionados
+## Tutoriales relacionados
 
-- [Cómo controlar un ESP32 o ESP8266 con Alexa y Google Home]({{ site.github.url }}/es/pages/tutorials/general/esp32-esp8266-alexa-google-home.es.html)
-- [Sensor de contacto para puertas y ventanas]({{ site.github.url }}/es/pages/tutorials/contact-sensors/contact.es.html)
-- [Sensor de movimiento PIR (HC-SR501, HC-SR505, AM312)]({{ site.github.url }}/es/pages/tutorials/motion-sensors/HC-SR501-HC-SR505-AM312-HC-SR312.es.html)
-- [Cámara WebRTC con Raspberry Pi]({{ site.github.url }}/es/pages/tutorials/camera/raspberrypi-webrtc-alexa-googlehome-camera.es.html)
+- [Cómo controlar un ESP32 o ESP8266 con Alexa y Google Home]({{ site.github.url }}/es/pages/tutorials/general/esp32-esp8266-alexa-google-home.es)
+- [Sensor de contacto para puertas y ventanas]({{ site.github.url }}/es/pages/tutorials/contact-sensors/contact.es)
+- [Sensor de movimiento PIR (HC-SR501, HC-SR505, AM312)]({{ site.github.url }}/es/pages/tutorials/motion-sensors/HC-SR501-HC-SR505-AM312-HC-SR312.es)
+- [Cámara WebRTC con Raspberry Pi]({{ site.github.url }}/es/pages/tutorials/camera/raspberrypi-webrtc-alexa-googlehome-camera.es)
 
 > Este documento es de código abierto. ¿Has visto una errata? Crea una [issue](https://github.com/sinricpro/help-docs)

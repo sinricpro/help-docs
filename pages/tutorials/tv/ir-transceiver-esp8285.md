@@ -7,7 +7,7 @@ description: Control your TV with Alexa and Google Home using an ESP8285 ESP-01M
 
 In this section we’ll walk through controlling your TV using an IR transceiver and then use voice to control the TV via **Alexa, Google Home or SmartThings**.
 
-### Prerequisites : 
+## Prerequisites : 
 
 1. ESP8285 ESP-01M IR Transceiver x1. 
 
@@ -15,7 +15,7 @@ In this tutorial, we'll be using the ESP8285 ESP-01M IR Transceiver, a popular o
 
 ![Sinric Pro ir transceiver]({{ site.github.url }}/public/img/sinricpro-ir-transceiver-esp8285.png) 
 
-### Quick introduction to ESP8285 ESP-01M IR Transceiver
+## Quick introduction to ESP8285 ESP-01M IR Transceiver
 
 An Infrared ESP8285 Wireless WIFI Transceiver Module is a circuit board that combines two functionalities:
 
@@ -27,7 +27,7 @@ An Infrared ESP8285 Wireless WIFI Transceiver Module is a circuit board that com
 
 **To Run Firmware** : Remove the Jumper and replug the USB programmer
 
-### Wiring
+## Wiring
 
 ![Sinric Pro ESP8285 ESP-01M IR transceiver wiring]({{ site.github.url }}/public/img/sinricpro-ir-transceiver-esp8285-wiring.png) 
 
@@ -41,7 +41,7 @@ An Infrared ESP8285 Wireless WIFI Transceiver Module is a circuit board that com
 
 Before we integrate with Sinric Pro, it is important to verify that the relay is wired correctly and you can record IR signals. 
 
-### Step 1: Recording IR
+## Step 1: Recording IR
 
 1. Install [IRremoteESP8266](https://github.com/crankyoldgit/IRremoteESP8266) 
 
@@ -72,7 +72,7 @@ Copy **rawData** array
 ![record tv remote esp82266 arduino serial]({{ site.github.url }}/public/img/sinricpro-ir-transceiver-record-tv-remote-serial-arduino.png) 
 
 
-### Step 2: Sending IR
+## Step 2: Sending IR
 
 ```c++
 #include <Arduino.h>
@@ -102,7 +102,7 @@ void loop() {
 
 When the sketch sends the signal, TV should either turn on or off. Now you can repeate the process to record other buttons such as volume up, down, mute ect..
 
-### Step 3 : Create a new TV device in Sinric Pro
+## Step 3 : Create a new TV device in Sinric Pro
 
 * [Login](http://portal.sinric.pro) to your Sinric Pro account, go to **Devices** menu on your left and click **Add Device** button (On top left).
 
@@ -116,13 +116,13 @@ When the sketch sends the signal, TV should either turn on or off. Now you can r
 
 * Copy the **Device Id**, **App Key** and **App Secret** ***Keep these values secure. DO NOT SHARE THEM ON PUBLIC FORUMS !***
 
-### Step 2 : Coding 
+## Step 2 : Coding 
 
-#### 2.1 Install Sinric Pro Library
+### 2.1 Install Sinric Pro Library
 
 ![Sinric Pro install SinricPro library]({{ site.github.url }}/public/img/sinricpro_arduinoIDE-library-manager.png)
 
-#### 2.2 Complete Code
+### 2.2 Complete Code
 
 Now we can complete the SinricPro TV sketch with the IR codes.
 
@@ -250,13 +250,13 @@ void loop() {
 
 Now you should be able to control the TV via Sinric Pro App, Google Home, Alexa as well.
 
-### Troubleshooting
-Please refer to our [Troubleshooting]({{ site.github.url }}/pages/troubleshooting.html) page for possible solutions to your issue.
+## Troubleshooting
+Please refer to our [Troubleshooting]({{ site.github.url }}/pages/troubleshooting) page for possible solutions to your issue.
 
-### Related tutorials
+## Related tutorials
 
-- [How to control an ESP32 or ESP8266 with Alexa and Google Home]({{ site.github.url }}/pages/tutorials/general/esp32-esp8266-alexa-google-home.html)
-- [433MHz RF devices with an RF transmitter]({{ site.github.url }}/pages/tutorials/general/rf-transmitter-with-sinricpro.html)
-- [Switch tutorial part 1: turn a relay on and off]({{ site.github.url }}/pages/tutorials/switch/part-1.html)
+- [How to control an ESP32 or ESP8266 with Alexa and Google Home]({{ site.github.url }}/pages/tutorials/general/esp32-esp8266-alexa-google-home)
+- [433MHz RF devices with an RF transmitter]({{ site.github.url }}/pages/tutorials/general/rf-transmitter-with-sinricpro)
+- [Switch tutorial part 1: turn a relay on and off]({{ site.github.url }}/pages/tutorials/switch/part-1)
 
 > This document is open source. See a typo? Please create an [issue](https://github.com/sinricpro/help-docs)

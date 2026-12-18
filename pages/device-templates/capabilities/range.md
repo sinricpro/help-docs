@@ -6,14 +6,14 @@ description: Range capability for Sinric Pro device templates. Control a numeric
 
 The Range capability in SinricPro device templates allows you to control a setting of your device that can be represented by numbers within a minimum and maximum range. eg: speed setting on a fan.
 
-#### Supports
+### Supports
  - [x]  Alexa
  - [ ]  Google Home
  - [ ]  SmartThings
  - [x]  SinricPro Portal
  - [x]  SinricPro App
 
-#### When to Use RangeController?
+### When to Use RangeController?
 
 - When a device has a defined numerical range instead of fixed modes.
 - If the control isn't best suited to percentages (e.g., temperature, fan speeds with specific levels).
@@ -40,11 +40,11 @@ The Range capability in SinricPro device templates allows you to control a setti
 * **Presets:** : Named options that users can specify instead of numbers, such as "medium" = 50 or "maximum" = 100 ect.
 
 
-### Alexa 
+## Alexa 
 
 This capabiliy is mapped to Alexa interface [RangeController](https://developer.amazon.com/en-US/docs/alexa/device-apis/alexa-rangecontroller.html)
 
-#### Utterances
+### Utterances
 
 <!-- Alexa Language Tabs -->
 <div class="tab">
@@ -128,7 +128,7 @@ This capabiliy is mapped to Alexa interface [RangeController](https://developer.
     <p>Alexa, ¿cuál es la velocidad del ventilador del dormitorio?</p>
 </div>
 
-### Google Home
+## Google Home
 
 Not supported. You may be able to use OpenClose as an alternative.
 

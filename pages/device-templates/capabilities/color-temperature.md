@@ -7,18 +7,18 @@ description: Color Temperature capability for Sinric Pro device templates. Adjus
 
 The Color Temperature capability in SinricPro device templates allows you to control the color temperature of smart lighting devices. This feature lets users adjust their lights from warm (yellowish) to cool (bluish) white tones, measured in Kelvin units (typically ranging from 2200K to 7000K), enabling customization of lighting ambiance for different activities and preferences.
 
-#### Supports
+### Supports
  - [x]  Alexa
  - [x]  Google Home
  - [ ]  SmartThings
  - [x]  SinricPro Portal
  - [x]  SinricPro App
 
-### Alexa 
+## Alexa 
 
 This capabiliy is mapped to Alexa interface [ColorTemperatureController](https://developer.amazon.com/en-US/docs/alexa/device-apis/alexa-colortemperaturecontroller.html)
 
-#### Utterances
+### Utterances
 
 <!-- Alexa Language Tabs -->
 <div class="tab">
@@ -122,7 +122,7 @@ This capabiliy is mapped to Alexa interface [ColorTemperatureController](https:/
     <p>Alexa, pon la luz de la cocina a modo día.</p>
 </div>
 
-#### Shade of White and Color Temperature used by Alexa
+### Shade of White and Color Temperature used by Alexa
 
 | Shade of White | Color Temperature in Absolute Kelvin |
 |----------------|--------------------------------------|
@@ -132,11 +132,11 @@ This capabiliy is mapped to Alexa interface [ColorTemperatureController](https:/
 | daylight, daylight white | 5500 |
 | cool, cool white | 7000 |
 
-### Google Home
+## Google Home
 
 This capability is mapped to Google Home [ColorSetting](https://developers.home.google.com/cloud-to-cloud/traits/colorsetting) trait
 
-#### Utterances
+### Utterances
 
 <!-- Google Home Language Tabs -->
 <div class="tab">
@@ -211,7 +211,7 @@ This capability is mapped to Google Home [ColorSetting](https://developers.home.
 </div>
 
 
-#### Temperature and Color Name used by GoogleHome
+### Temperature and Color Name used by GoogleHome
 
 | Temperature (Kelvin) | Color Name |
 |----------------------|------------|

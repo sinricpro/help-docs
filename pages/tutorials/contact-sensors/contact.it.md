@@ -10,13 +10,13 @@ In questa sezione ti mostriamo come creare un sensore di contatto (detto anche s
 ![Sinric Pro contact sensor tutorial]({{ site.github.url }}/public/img/sinric_pro_contact_sensor_bg.jpg) 
 
 
-### Prerequisiti : 
+## Prerequisiti : 
 
 1. ESP32, ESP8266 o Raspberry Pi Pico W x 1.
 2. Sensore di contatto (MC-38) x 1.
 3. Cavetti jumper.
 
-### Breve introduzione al sensore di contatto
+## Breve introduzione al sensore di contatto
 
 Un sensore di contatto è un dispositivo che rileva se una porta, una finestra o un altro oggetto è aperto o chiuso. È composto da due elementi, un sensore e un magnete, usati per determinare lo stato di oggetti come porte o finestre, cioè se sono aperti o chiusi. 
  
@@ -24,7 +24,7 @@ Un sensore di contatto è un dispositivo che rileva se una porta, una finestra o
 
 Il sensore è fissato al telaio della finestra scorrevole, mentre il magnete è applicato all'anta. Quando la finestra scorrevole è chiusa, il magnete si trova vicino al sensore e si stabilisce il contatto tra i due elementi. Quando invece la finestra viene aperta, il magnete si allontana dal sensore e il contatto si interrompe.
 
-### Cablaggio del sensore di contatto
+## Cablaggio del sensore di contatto
 
 ![Sinric Pro contact sensor wiring]({{ site.github.url }}/public/img/sinricpro_pi_contact_sensor_wiring.png) 
 
@@ -81,7 +81,7 @@ void loop() {
   <source src="{{ site.github.url }}/public/video/sinricpro-contact-sensor-open-close.mp4" type="video/mp4">
 </video>
 
-### Passo 1 : Crea un nuovo Contact Sensor in Sinric Pro
+## Passo 1 : Crea un nuovo Contact Sensor in Sinric Pro
 
 * [Accedi](http://portal.sinric.pro) al tuo account Sinric Pro, apri il menu **Devices** a sinistra e fai clic sul pulsante **Add Device** (in alto a sinistra).
 * Inserisci il nome del dispositivo **Front Door**, la descrizione **My Front Door** e seleziona il tipo di dispositivo **Contact Sensor**.
@@ -102,15 +102,15 @@ Qui puoi attivare gli interruttori Open e Close per ricevere una notifica push n
 
 * Copia **Device Id**, **App Key** e **App Secret**. ***Tieni questi valori al sicuro. NON CONDIVIDERLI SU FORUM PUBBLICI!***
 
-### Passo 2 : Connettiti a Sinric Pro 
+## Passo 2 : Connettiti a Sinric Pro 
 
-#### Passo 2.1 Installa la libreria Sinric Pro
+### Passo 2.1 Installa la libreria Sinric Pro
 
 ![Sinric Pro install SinricPro library]({{ site.github.url }}/public/img/sinricpro_arduinoIDE-library-manager.png)
  
 Puoi **generare il codice** con la funzione **Zero Code** oppure scriverlo da te. Se non hai esperienza di programmazione, ti consigliamo di usare la funzione Zero Code del Portale per generare il codice, scaricarlo e caricarlo sulla scheda.
 
-#### 2.2 Codice completo
+### 2.2 Codice completo
 
 
 ```cpp
@@ -194,7 +194,7 @@ Ora dovresti vedere lo stato del contatto in Alexa, Google Home, SmartThings e n
 
 ![Sinric Pro Alexa Contact Sensor]({{ site.github.url }}/public/img/sinric_pro_contact_sensor_google_home_alexa_smartthings.jpg)
  
-### Passo 3 : Annunci vocali!
+## Passo 3 : Annunci vocali!
 
 ✅ Come funziona:
 
@@ -211,15 +211,15 @@ void triggerVoiceAnnouncement() {
 }
 ``` 
 
-### Risoluzione dei problemi
-1. Per maggiori dettagli consulta la nostra pagina [Risoluzione dei problemi]({{ site.github.url }}/it/pages/troubleshooting.it.html).
+## Risoluzione dei problemi
+1. Per maggiori dettagli consulta la nostra pagina [Risoluzione dei problemi]({{ site.github.url }}/it/pages/troubleshooting.it).
  
 
-### Tutorial correlati
+## Tutorial correlati
 
-- [Come controllare un ESP32 o ESP8266 con Alexa e Google Home]({{ site.github.url }}/it/pages/tutorials/general/esp32-esp8266-alexa-google-home.it.html)
-- [Sensore di movimento PIR (HC-SR501, HC-SR505, AM312)]({{ site.github.url }}/it/pages/tutorials/motion-sensors/HC-SR501-HC-SR505-AM312-HC-SR312.it.html)
-- [Campanello smart]({{ site.github.url }}/it/pages/tutorials/doorbell/doorbell.it.html)
-- [Inviare annunci ad Alexa]({{ site.github.url }}/it/pages/tutorials/general/how-to-send-announcements-to-alexa.it.html)
+- [Come controllare un ESP32 o ESP8266 con Alexa e Google Home]({{ site.github.url }}/it/pages/tutorials/general/esp32-esp8266-alexa-google-home.it)
+- [Sensore di movimento PIR (HC-SR501, HC-SR505, AM312)]({{ site.github.url }}/it/pages/tutorials/motion-sensors/HC-SR501-HC-SR505-AM312-HC-SR312.it)
+- [Campanello smart]({{ site.github.url }}/it/pages/tutorials/doorbell/doorbell.it)
+- [Inviare annunci ad Alexa]({{ site.github.url }}/it/pages/tutorials/general/how-to-send-announcements-to-alexa.it)
 
 > Questo documento è open source. Hai trovato un errore? Crea una [issue](https://github.com/sinricpro/help-docs)

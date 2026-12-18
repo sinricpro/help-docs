@@ -8,7 +8,7 @@ description: Steuere deinen Fernseher mit Alexa und Google Home über ein ESP828
 
 In diesem Abschnitt zeigen wir dir, wie du deinen Fernseher mit einem IR-Transceiver steuerst und ihn dann per Sprache über **Alexa, Google Home oder SmartThings** bedienst.
 
-### Voraussetzungen : 
+## Voraussetzungen : 
 
 1. ESP8285 ESP-01M IR-Transceiver x1. 
 
@@ -16,7 +16,7 @@ In diesem Tutorial verwenden wir den ESP8285 ESP-01M IR-Transceiver, eine belieb
 
 ![Sinric Pro ir transceiver]({{ site.github.url }}/public/img/sinricpro-ir-transceiver-esp8285.png) 
 
-### Kurze Einführung zum ESP8285 ESP-01M IR-Transceiver
+## Kurze Einführung zum ESP8285 ESP-01M IR-Transceiver
 
 Ein Infrarot-ESP8285-WLAN-Transceiver-Modul ist eine Platine, die zwei Funktionen vereint:
 
@@ -28,7 +28,7 @@ Ein Infrarot-ESP8285-WLAN-Transceiver-Modul ist eine Platine, die zwei Funktione
 
 **Firmware ausführen** : Entferne den Jumper und stecke den USB-Programmer wieder ein
 
-### Verdrahtung
+## Verdrahtung
 
 ![Sinric Pro ESP8285 ESP-01M IR transceiver wiring]({{ site.github.url }}/public/img/sinricpro-ir-transceiver-esp8285-wiring.png) 
 
@@ -42,7 +42,7 @@ Ein Infrarot-ESP8285-WLAN-Transceiver-Modul ist eine Platine, die zwei Funktione
 
 Bevor wir die Integration mit Sinric Pro vornehmen, solltest du prüfen, ob das Relais richtig verdrahtet ist und du IR-Signale aufzeichnen kannst. 
 
-### Schritt 1: IR aufzeichnen
+## Schritt 1: IR aufzeichnen
 
 1. Installiere [IRremoteESP8266](https://github.com/crankyoldgit/IRremoteESP8266) 
 
@@ -73,7 +73,7 @@ Kopiere das **rawData**-Array
 ![record tv remote esp82266 arduino serial]({{ site.github.url }}/public/img/sinricpro-ir-transceiver-record-tv-remote-serial-arduino.png) 
 
 
-### Schritt 2: IR senden
+## Schritt 2: IR senden
 
 ```c++
 #include <Arduino.h>
@@ -103,7 +103,7 @@ void loop() {
 
 Wenn der Sketch das Signal sendet, sollte sich der Fernseher ein- oder ausschalten. Jetzt kannst du den Vorgang wiederholen, um weitere Tasten wie Lautstärke lauter, leiser, Stummschaltung usw. aufzuzeichnen.
 
-### Schritt 3 : Ein neues TV-Gerät in Sinric Pro anlegen
+## Schritt 3 : Ein neues TV-Gerät in Sinric Pro anlegen
 
 * [Melde dich an](http://portal.sinric.pro) bei deinem Sinric Pro Konto, gehe links im Menü zu **Devices** und klicke oben links auf **Add Device**.
 
@@ -117,13 +117,13 @@ Wenn der Sketch das Signal sendet, sollte sich der Fernseher ein- oder ausschalt
 
 * Kopiere **Device Id**, **App Key** und **App Secret** ***Halte diese Werte geheim. TEILE SIE NICHT IN ÖFFENTLICHEN FOREN!***
 
-### Schritt 2 : Programmierung 
+## Schritt 2 : Programmierung 
 
-#### 2.1 Sinric Pro Bibliothek installieren
+### 2.1 Sinric Pro Bibliothek installieren
 
 ![Sinric Pro install SinricPro library]({{ site.github.url }}/public/img/sinricpro_arduinoIDE-library-manager.png)
 
-#### 2.2 Vollständiger Code
+### 2.2 Vollständiger Code
 
 Jetzt können wir den SinricPro TV Sketch mit den IR-Codes vervollständigen.
 
@@ -251,13 +251,13 @@ void loop() {
 
 Jetzt kannst du den Fernseher auch über die Sinric Pro App, Google Home und Alexa steuern.
 
-### Fehlerbehebung
-Mögliche Lösungen für dein Problem findest du auf unserer Seite [Troubleshooting]({{ site.github.url }}/de/pages/troubleshooting.de.html).
+## Fehlerbehebung
+Mögliche Lösungen für dein Problem findest du auf unserer Seite [Troubleshooting]({{ site.github.url }}/de/pages/troubleshooting.de).
 
-### Verwandte Tutorials
+## Verwandte Tutorials
 
-- [ESP32 oder ESP8266 mit Alexa und Google Home steuern]({{ site.github.url }}/de/pages/tutorials/general/esp32-esp8266-alexa-google-home.de.html)
-- [433-MHz-RF-Geräte mit einem RF-Sender]({{ site.github.url }}/de/pages/tutorials/general/rf-transmitter-with-sinricpro.de.html)
-- [Switch-Tutorial Teil 1: ein Relais ein- und ausschalten]({{ site.github.url }}/de/pages/tutorials/switch/part-1.de.html)
+- [ESP32 oder ESP8266 mit Alexa und Google Home steuern]({{ site.github.url }}/de/pages/tutorials/general/esp32-esp8266-alexa-google-home.de)
+- [433-MHz-RF-Geräte mit einem RF-Sender]({{ site.github.url }}/de/pages/tutorials/general/rf-transmitter-with-sinricpro.de)
+- [Switch-Tutorial Teil 1: ein Relais ein- und ausschalten]({{ site.github.url }}/de/pages/tutorials/switch/part-1.de)
 
 > This document is open source. See a typo? Please create an [issue](https://github.com/sinricpro/help-docs)

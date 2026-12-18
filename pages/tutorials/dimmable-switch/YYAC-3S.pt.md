@@ -7,7 +7,7 @@ description: Construa um interruptor dimmer com ESP32 e módulo dimmer AC YYAC-3
 
 Nesta seção vamos criar um **Interruptor Dimmer** usando **ESP32** e depois controlar o brilho da luz via **Amazon Alexa, GoogleHome ou SmartThings**.
 
-### Pré-requisitos:
+## Pré-requisitos:
 
 1. ESP32.
 2. YYAC-3S.
@@ -17,12 +17,12 @@ Nesta seção vamos criar um **Interruptor Dimmer** usando **ESP32** e depois co
 
 **Nem todas as lâmpadas são dimerizáveis.** Verifique a etiqueta do fabricante para ver se a lâmpada é dimerizable.
 
-### Introdução rápida ao YYAC-3S
+## Introdução rápida ao YYAC-3S
 
 O módulo YYAC-3S pode ser usado para controlar o fornecimento de eletricidade AC usando PWM de um Arduino, ESP8266, ESP32 ou Pico W. Pode ser usado para controlar a velocidade de motores AC e o brilho de lâmpadas dimerizáveis. O circuito consiste em um SCR e um optoacoplador no lado de entrada. Isso evita que a corrente flua de volta para o MCU e também o separa do terra, tornando-o seguro para usar. O módulo suporta uma entrada PWM de 0-255 e pode controlar tensão AC até 220V com uma corrente máxima de 3A.
 
 
-### Fiação
+## Fiação
   
   ![High Voltage Connectors]({{ site.github.url }}/public/img/sinric_pro_motion_dimmer_switch_wiring.png) 
 
@@ -80,7 +80,7 @@ O Monitor Serial do Arduino IDE mostrará a lâmpada dimmer assim:
   <source src="{{ site.github.url }}/public/video/sinricpro-swith-with-dimmer-YYAC3S.mp4" type="video/mp4">
 </video>
 
-### Passo 1: Criar um novo dispositivo no Sinric Pro
+## Passo 1: Criar um novo dispositivo no Sinric Pro
 
 * [Faça login](http://portal.sinric.pro) na sua conta Sinric Pro, vá ao menu **Dispositivos** à esquerda e clique no botão **Adicionar Dispositivo** (no canto superior esquerdo).
 * Digite o nome do dispositivo **Dimmer**, descrição **Dimmer** e selecione o tipo de dispositivo como **Switch With Dimming**.
@@ -95,13 +95,13 @@ O Monitor Serial do Arduino IDE mostrará a lâmpada dimmer assim:
 
 * Copie o **ID do Dispositivo**, **Chave do App** e **Segredo do App** ***Mantenha esses valores seguros. NÃO OS COMPARTILHE EM FÓRUNS PÚBLICOS!***
 
-### Passo 2: Conectar ao Sinric Pro
+## Passo 2: Conectar ao Sinric Pro
 
-#### Passo 2.1 Instalar a Biblioteca Sinric Pro
+### Passo 2.1 Instalar a Biblioteca Sinric Pro
 
 ![Sinric Pro install SinricPro library]({{ site.github.url }}/public/img/sinricpro_arduinoIDE-library-manager.png)
 
-#### 2.2 Código Completo
+### 2.2 Código Completo
   
 
 ```cpp
@@ -238,7 +238,7 @@ Agora você deve conseguir controlar o nível de brilho via aplicativos Alexa, G
 ![Sinric Pro dimmer with Alexa, SmartThings]({{ site.github.url }}/public/img/sinric_pro_switch_with_dimmer_alexa_google_home_smartthings.png)
 
 
-### Solução de Problemas
+## Solução de Problemas
 
 - Não dimeriza? Verifique a etiqueta do fabricante para ver se a lâmpada é dimerizable.
 
@@ -250,7 +250,7 @@ Agora você deve conseguir controlar o nível de brilho via aplicativos Alexa, G
 
 O LED acima acende quando o módulo recebe o sinal PWM do MCU.
 
-- Consulte nossa página de [Solução de Problemas]({{ site.github.url }}/pt/pages/troubleshooting.pt.html) para mais detalhes.
+- Consulte nossa página de [Solução de Problemas]({{ site.github.url }}/pt/pages/troubleshooting.pt) para mais detalhes.
 
  
 > Este documento é código aberto. Viu um erro de digitação? Por favor, crie uma [issue](https://github.com/sinricpro/help-docs)

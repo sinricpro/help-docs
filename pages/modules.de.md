@@ -5,7 +5,7 @@ lang: de
 description: Was ein Modul in Sinric Pro ist und wie ein einzelnes ESP32- oder ESP8266-Board mehrere Geräte beherbergen kann.
 ---
 
-### Einführung 
+## Einführung 
 
 Ein Modul ist bei SinricPro eine eigenständige physische Einheit, zum Beispiel ein ESP32-Entwicklungsboard. Module übernehmen verschiedene Aufgaben, vor allem rund um Konnektivität und Kommunikation, etwa das Aufbauen und Aufrechterhalten der WLAN-Verbindung. **Ein einzelnes Modul kann ein oder mehrere virtuelle SinricPro Geräte beherbergen**.
 

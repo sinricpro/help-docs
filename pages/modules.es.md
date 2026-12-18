@@ -5,7 +5,7 @@ lang: es
 description: Qué es un módulo en Sinric Pro y cómo una sola placa ESP32 o ESP8266 puede alojar varios dispositivos.
 ---
 
-### Introducción 
+## Introducción 
 
 En SinricPro, un módulo es una unidad física autónoma, como una placa de desarrollo ESP32. Estos módulos se encargan de varias tareas, sobre todo de la conectividad y la comunicación, como establecer y mantener la conexión WiFi. **Un solo módulo puede alojar uno o varios dispositivos virtuales de SinricPro**.
 

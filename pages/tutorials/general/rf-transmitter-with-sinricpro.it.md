@@ -277,7 +277,7 @@ Fammi sapere se vuoi aggiungere altri dispositivi, pianificazioni o feedback loc
 
 ### Tutorial correlati
 
-- [Come controllare un ESP32 o ESP8266 con Alexa e Google Home]({{ site.github.url }}/it/pages/tutorials/general/esp32-esp8266-alexa-google-home.it.html)
-- [Controllo TV con un ricetrasmettitore IR]({{ site.github.url }}/it/pages/tutorials/tv/ir-transceiver-esp8285.it.html)
-- [Tutorial switch parte 1: accendere e spegnere un relè]({{ site.github.url }}/it/pages/tutorials/switch/part-1.it.html)
+- [Come controllare un ESP32 o ESP8266 con Alexa e Google Home]({{ site.github.url }}/it/pages/tutorials/general/esp32-esp8266-alexa-google-home.it)
+- [Controllo TV con un ricetrasmettitore IR]({{ site.github.url }}/it/pages/tutorials/tv/ir-transceiver-esp8285.it)
+- [Tutorial switch parte 1: accendere e spegnere un relè]({{ site.github.url }}/it/pages/tutorials/switch/part-1.it)
 

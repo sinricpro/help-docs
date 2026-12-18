@@ -8,7 +8,7 @@ description: Sinric Pro for Business helps you build and sell smart home product
 Turn your smart device ideas into reality with [Sinric Pro for Business](https://biz.sinric.pro). Our platform empowers businesses to rapidly develop IoT solutions without the hassle of complex infrastructure.
 
 
-### Why Choose Sinric Pro?
+## Why Choose Sinric Pro?
 
 - **Instant Start**: Go from sign-up to development in under 5 minutes
 
@@ -21,7 +21,7 @@ Turn your smart device ideas into reality with [Sinric Pro for Business](https:/
 - **Built-In Device Provisioning**: Provision your devices directly through our app
 
 
-### Lightning-Fast Setup: From Idea to Implementation
+## Lightning-Fast Setup: From Idea to Implementation
 
 1. **60-Second Sign-Up**: Create your [business account](https://biz.sinric.pro) in less than a minute with our streamlined registration process. No credit card required. **Our registration process is currently limited to invitations only**. If you’re interested in trying out the feature, contact us and we will send you an invitation URL and detailed documentation.
 
@@ -36,6 +36,6 @@ Turn your smart device ideas into reality with [Sinric Pro for Business](https:/
 
 Don't let technical barriers hold your smart home ideas back. With Sinric Pro, you can focus on innovation while we handle the complex backend operations. Ready to revolutionize the smart device market? [Sign up for a business account now](https://biz.sinric.pro) and have your first device live within the hour!
 
-#### Take a look at the tutorial to get started in minutes!
+### Take a look at the tutorial to get started in minutes!
 
-- #### [Wally - Tutorial]({{ site.github.url }}/pages/tutorials/for-business/wally/wally.html)  
+- [Wally - Tutorial]({{ site.github.url }}/pages/tutorials/for-business/wally/wally)  

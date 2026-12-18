@@ -13,15 +13,15 @@ En esta sección te mostramos cómo transmitir vídeo en directo desde una cáma
 
 mediante una pista de vídeo H.264 sobre WebRTC.
 
-### Requisitos previos :
+## Requisitos previos :
 
 1. Una placa de cámara **ESP32-S3** con PSRAM (por ejemplo XIAO ESP32S3 Sense, Freenove ESP32-S3, ESP32-S3-WROOM CAM).
 2. Arduino IDE con el **core de ESP32 3.3.10 o 3.3.11**.
 3. Librerías: **SinricPro** 5.1.0 o posterior y **SinricProWebRTC** 0.2.0 o posterior.
 
-> Un ESP32 clásico no puede hacerlo. El codificador H.264 es solo por software y únicamente está disponible para el S3, así que una cámara con ESP32 clásico se queda solo en la app y el Portal. Consulta [ESP32 WebRTC Camera]({{ site.github.url }}/es/pages/tutorials/camera/esp32-webrtc-camera.es.html).
+> Un ESP32 clásico no puede hacerlo. El codificador H.264 es solo por software y únicamente está disponible para el S3, así que una cámara con ESP32 clásico se queda solo en la app y el Portal. Consulta [ESP32 WebRTC Camera]({{ site.github.url }}/es/pages/tutorials/camera/esp32-webrtc-camera.es).
 
-### ¿Por qué H.264?
+## ¿Por qué H.264?
 
 La app y el Portal de Sinric Pro pueden mostrar cualquier cosa que envíe la cámara, así que para ellos un ESP32 puede limitarse a enviar imágenes JPEG por un canal de datos WebRTC. Alexa y Google Home no pueden. Son clientes WebRTC corrientes y esperan una **pista de vídeo** de verdad, y solo aceptan un conjunto reducido de códecs:
 
@@ -35,7 +35,7 @@ La app y el Portal de Sinric Pro pueden mostrar cualquier cosa que envíe la cá
 
 Las dos reglas que más pesan en una placa pequeña son **H.264** y **al menos 480p**. Ninguna de las dos es negociable, y por eso una cámara que funciona de maravilla en la app de Sinric Pro no aparece en un Echo Show hasta que es capaz de codificar H.264 a 640 x 480.
 
-### ¿Cómo funciona?
+## ¿Cómo funciona?
 
 La cámara decide qué enviar **leyendo la oferta del espectador**, de modo que un mismo firmware sirve para todo:
 
@@ -47,13 +47,13 @@ La cámara decide qué enviar **leyendo la oferta del espectador**, de modo que 
 
 Como la elección se hace en cada sesión, actualizar el firmware nunca deja sin funcionar una app o un Portal antiguos.
 
-#### Las pantallas inteligentes reciben 640 x 480 automáticamente
+### Las pantallas inteligentes reciben 640 x 480 automáticamente
 
 La app y el Portal abren un **canal de datos** junto al vídeo y lo usan para transportar controles en JSON: resolución, fotogramas por segundo, flash, volteo, espejo. Alexa y Google Home no abren ningún canal de datos: solo quieren el contenido multimedia.
 
 La cámara lo usa como señal. **Una oferta sin canal de datos es una pantalla inteligente**, así que la sesión empieza a 640 x 480 en lugar del tamaño configurado, porque cualquier resolución inferior a 480p se rechazaría y no hay ningún canal por el que el espectador pueda pedir una mayor.
 
-#### Lo que el codificador puede hacer de verdad
+### Lo que el codificador puede hacer de verdad
 
 `esp_h264` codifica por software en el segundo núcleo. No es rápido, y las cifras reales son estas:
 
@@ -68,7 +68,7 @@ Cada tamaño declara la tasa que realmente puede mantener, porque el receptor di
 
 El codificador ocupa unos **272 KB de flash** y algo más de **1 MB de PSRAM** en QVGA, y bastante más en VGA.
 
-### Paso 1: Crea el dispositivo de cámara
+## Paso 1: Crea el dispositivo de cámara
 
 1. [Inicia sesión](https://portal.sinric.pro) en tu cuenta de Sinric Pro, ve a **Devices** y haz clic en **Add Device**.
 2. Escribe un nombre como **Front Camera** y selecciona el tipo de dispositivo **Camera**.
@@ -76,11 +76,11 @@ El codificador ocupa unos **272 KB de flash** y algo más de **1 MB de PSRAM** e
 4. Marca **H.264 video track**.
 5. Haz clic en **Save**. La siguiente pantalla muestra **Device Id**, **App Key** y **App Secret**. ***Mantén estos valores seguros. ¡NO LOS COMPARTAS EN FOROS PÚBLICOS!***
 
-### Paso 2: Instala las librerías
+## Paso 2: Instala las librerías
 
 En Arduino IDE abre el **Gestor de bibliotecas** e instala **SinricPro** y **SinricProWebRTC**.
 
-### Paso 3: Graba el ejemplo
+## Paso 3: Graba el ejemplo
 
 1. Abre **Archivo → Ejemplos → SinricProWebRTC → SinricProCamera**.
 2. En `Settings.h`, define `WIFI_SSID`, `WIFI_PASS`, `APP_KEY`, `APP_SECRET`, `CAMERA_ID` y `CAMERA_BOARD` (elige tu placa en `BoardProfiles.h`).
@@ -109,7 +109,7 @@ e indica a Sinric Pro que los espectadores pueden pedir una pista de vídeo:
 camera.enableWebRTCVideo(WEBRTC_H264);
 ```
 
-### Paso 4: Demostración
+## Paso 4: Demostración
 
 1. Pide a Alexa o a Google Home que busque dispositivos nuevos.
 2. Alexa: *"Alexa, muéstrame Front Camera"*
@@ -127,7 +127,7 @@ App Google Home:
 
 ![Sinric Pro ESP32-S3 H.264 camera live in the Google Home app]({{ site.github.url }}/public/img/sinricpro_esp32_h264_google_home_app_camera.jpg)
 
-### Limitaciones
+## Limitaciones
 
 - **Solo ESP32-S3.** No existe un codificador H.264 por software para el ESP32 clásico.
 - **La tasa de fotogramas es baja**: unos 3 fps a 320 x 240 y 2 fps a 640 x 480. Alexa y Google Home siempre reciben 640 x 480, así que ahí cuenta con unos 2 fps.
@@ -136,7 +136,7 @@ App Google Home:
 - **El audio** está disponible cuando la placa tiene micrófono, como la XIAO ESP32S3 Sense.
 - WebRTC de Google Home solo funciona en pantallas inteligentes Google Nest y en Chromecast con Google TV.
 
-### Solución de problemas
+## Solución de problemas
 
 - **La cámara nunca aparece en el Echo Show.** Comprueba que **H.264 video track** está marcado en Camera Stream Configuration y que el dispositivo es un ESP32-S3. Sin esa opción, Sinric Pro ni siquiera anuncia la cámara a Alexa.
 - **`Camera init failed`**: `CAMERA_BOARD` incorrecto, o PSRAM está desactivada en Herramientas.
@@ -144,12 +144,12 @@ App Google Home:
 - **Transmite en casa pero no con datos móviles**: esa red bloquea las conexiones directas, así que la transmisión tiene que retransmitirse a través de TURN.
 - Puedes validar el payload de Google con el [validador WebRTC de Google](https://smarthome-webrtc-validator.withgoogle.com/).
 
-Consulta nuestra página [Troubleshooting]({{ site.github.url }}/es/pages/troubleshooting.es.html) para ver posibles soluciones a tu problema.
+Consulta nuestra página [Troubleshooting]({{ site.github.url }}/es/pages/troubleshooting.es) para ver posibles soluciones a tu problema.
 
-### Tutoriales relacionados
+## Tutoriales relacionados
 
-- [Cómo controlar un ESP32 o ESP8266 con Alexa y Google Home]({{ site.github.url }}/es/pages/tutorials/general/esp32-esp8266-alexa-google-home.es.html)
-- [Cámara WebRTC con ESP32]({{ site.github.url }}/es/pages/tutorials/camera/esp32-webrtc-camera.es.html)
-- [Cámara WebRTC con Raspberry Pi]({{ site.github.url }}/es/pages/tutorials/camera/raspberrypi-webrtc-alexa-googlehome-camera.es.html)
+- [Cómo controlar un ESP32 o ESP8266 con Alexa y Google Home]({{ site.github.url }}/es/pages/tutorials/general/esp32-esp8266-alexa-google-home.es)
+- [Cámara WebRTC con ESP32]({{ site.github.url }}/es/pages/tutorials/camera/esp32-webrtc-camera.es)
+- [Cámara WebRTC con Raspberry Pi]({{ site.github.url }}/es/pages/tutorials/camera/raspberrypi-webrtc-alexa-googlehome-camera.es)
 
 > Este documento es de código abierto. ¿Has visto una errata? Crea una [issue](https://github.com/sinricpro/help-docs)

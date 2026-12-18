@@ -8,14 +8,14 @@ description: Build a smart doorbell with a push button and an ESP32, ESP8266 or 
 
 In this section we’ll walk through creating a **Doorbell** using a push (tactile) button connected to a **ESP32**, **ESP8266** or **Raspberry Pi Pico W** and then get a notification in Alexa, Google Home, or the Sinric Pro app.
 
-### Prerequisites : 
+## Prerequisites : 
 
 1. ESP32, ESP8266 or Raspberry Pi Pico W x 1.
 2. Push button x 1.
 3. 1K ~ 10K resistor x 1
 3. Jumper Wires.
 
-### Wiring Doorbell button
+## Wiring Doorbell button
 
 We are going to use Pull-Down approach to wire our button. When the button is pressed, digitalRead reads HIGH (1) signal.
 
@@ -27,7 +27,7 @@ We are going to use Pull-Down approach to wire our button. When the button is pr
 | ESP8266   |    4 (D2)  |
 | Pico W    |    7    |
 
-### Reading button state
+## Reading button state
 
 Let's verify that sensor is wired correctly and working. 
 
@@ -81,9 +81,9 @@ void loop() {
 
 ![Sinric Pro pull-down arduino serial monitor]({{ site.github.url }}/public/img/sinricpro-pushbutton-pull-down.png)
 
-### Step 1 : Connect to Sinric Pro 
+## Step 1 : Connect to Sinric Pro 
 
-#### Create a new device: doorbell
+### Create a new device: doorbell
 
 * [Login](http://portal.sinric.pro) to your Sinric Pro account and go to **Devices** menu on your left.
 
@@ -101,11 +101,11 @@ Once you click on the save button Amazon Alexa will automatically detect the dev
 
 If you did not get the push notification, just ask Alexa to device devices
 
-#### Step 1.1 Install Sinric Pro Library
+### Step 1.1 Install Sinric Pro Library
 
 ![Sinric Pro install SinricPro library]({{ site.github.url }}/public/img/sinricpro_arduinoIDE-library-manager.png)
 
-#### 2.2 Complete Code
+### 2.2 Complete Code
 
 
 ```cpp
@@ -231,17 +231,17 @@ void loop() {
 
 {% include youtubePlayer.html id=page.youtubeId2 %}
 
-### Troubleshooting
+## Troubleshooting
 
 - Push button is too sensitive? You can adjust `debounce_delay` or try the perprosed solution in [issues/346](https://github.com/sinricpro/esp8266-esp32-sdk/issues/346)
 
-- Please refer to our [Troubleshooting]({{ site.github.url }}/pages/troubleshooting.html) page for possible solutions to your issue.
+- Please refer to our [Troubleshooting]({{ site.github.url }}/pages/troubleshooting) page for possible solutions to your issue.
 
-### Related tutorials
+## Related tutorials
 
-- [How to control an ESP32 or ESP8266 with Alexa and Google Home]({{ site.github.url }}/pages/tutorials/general/esp32-esp8266-alexa-google-home.html)
-- [Door and window contact sensor]({{ site.github.url }}/pages/tutorials/contact-sensors/contact.html)
-- [PIR motion sensor (HC-SR501, HC-SR505, AM312)]({{ site.github.url }}/pages/tutorials/motion-sensors/HC-SR501-HC-SR505-AM312-HC-SR312.html)
-- [Raspberry Pi WebRTC camera]({{ site.github.url }}/pages/tutorials/camera/raspberrypi-webrtc-alexa-googlehome-camera.html)
+- [How to control an ESP32 or ESP8266 with Alexa and Google Home]({{ site.github.url }}/pages/tutorials/general/esp32-esp8266-alexa-google-home)
+- [Door and window contact sensor]({{ site.github.url }}/pages/tutorials/contact-sensors/contact)
+- [PIR motion sensor (HC-SR501, HC-SR505, AM312)]({{ site.github.url }}/pages/tutorials/motion-sensors/HC-SR501-HC-SR505-AM312-HC-SR312)
+- [Raspberry Pi WebRTC camera]({{ site.github.url }}/pages/tutorials/camera/raspberrypi-webrtc-alexa-googlehome-camera)
 
 > This document is open source. See a typo? Please create an [issue](https://github.com/sinricpro/help-docs)

@@ -5,11 +5,11 @@ lang: de
 description: Füge einem ESP32- oder ESP8266-Relais einen Taster hinzu, damit es per Hand und per Alexa oder Google Home umgeschaltet werden kann, mit synchronisiertem Status.
 ---
 
-In diesem Abschnitt setzen wir [Teil 1]({{ site.github.url }}/de/pages/tutorials/switch/part-1.de.html) fort und fügen einen Taster hinzu, um das Relais ein- und auszuschalten. Außerdem aktualisieren wir den neuen Status des Relais auf dem Sinric Pro Server.
+In diesem Abschnitt setzen wir [Teil 1]({{ site.github.url }}/de/pages/tutorials/switch/part-1.de) fort und fügen einen Taster hinzu, um das Relais ein- und auszuschalten. Außerdem aktualisieren wir den neuen Status des Relais auf dem Sinric Pro Server.
 
 
 ![sinricpro relay push button esp8266]({{ site.github.url }}/public/img/sinric_pro_relay_push_button_esp8266.png) 
-### Voraussetzungen : 
+## Voraussetzungen : 
 
 
 | Komponente    | Anzahl |
@@ -20,11 +20,11 @@ In diesem Abschnitt setzen wir [Teil 1]({{ site.github.url }}/de/pages/tutorials
 | 10K Ohm Widerstand            |    1     | 
 | Jumper-Kabel                |    1     | 
 
-### Kurze Einführung in Taster & Entprellung
+## Kurze Einführung in Taster & Entprellung
 
 Taster können beim Drücken oft Fehlsignale erzeugen. Das liegt daran, dass der mechanische Schalter im Taster beim Drücken leicht prellen oder zittern kann. Dadurch kann der Taster mehrere Signale an den Mikrocontroller senden, obwohl er nur einmal gedrückt wurde. Der Vorgang, diese erzeugten Signale zu eliminieren, wird Entprellung (Debouncing) genannt. Um das Rauschen des Tasters zu eliminieren, können wir eine Statusänderung aufzeichnen und weitere Eingaben für ein paar Millisekunden ignorieren.
 
-### Verdrahtung
+## Verdrahtung
 
 Es gibt zwei Möglichkeiten, einen Taster zu verdrahten.
 
@@ -228,19 +228,19 @@ void loop() {
   <source src="{{ site.github.url }}/public/video/relay-on-off-switch.mp4" type="video/mp4">
 </video>
 
-Fahre mit [Teil 3]({{ site.github.url }}/de/pages/tutorials/switch/part-2.de.html) dieser Artikelserie fort, um zu lernen, wie man mehrere Taster mit mehreren Relais steuert.
+Fahre mit [Teil 3]({{ site.github.url }}/de/pages/tutorials/switch/part-2.de) dieser Artikelserie fort, um zu lernen, wie man mehrere Taster mit mehreren Relais steuert.
 
 
-### Fehlerbehebung
-Mögliche Lösungen für dein Problem findest du auf unserer Seite [Troubleshooting]({{ site.github.url }}/de/pages/troubleshooting.de.html).
+## Fehlerbehebung
+Mögliche Lösungen für dein Problem findest du auf unserer Seite [Troubleshooting]({{ site.github.url }}/de/pages/troubleshooting.de).
 
  
 
-### Verwandte Tutorials
+## Verwandte Tutorials
 
-- [ESP32 oder ESP8266 mit Alexa und Google Home steuern]({{ site.github.url }}/de/pages/tutorials/general/esp32-esp8266-alexa-google-home.de.html)
-- [Switch Tutorial Teil 1: ein Relais ein- und ausschalten]({{ site.github.url }}/de/pages/tutorials/switch/part-1.de.html)
-- [Switch Tutorial Teil 3: mehrere Relais und Taster]({{ site.github.url }}/de/pages/tutorials/switch/part-3.de.html)
-- [Smart Button]({{ site.github.url }}/de/pages/tutorials/custom-device-types/smart-button/push-button.de.html)
+- [ESP32 oder ESP8266 mit Alexa und Google Home steuern]({{ site.github.url }}/de/pages/tutorials/general/esp32-esp8266-alexa-google-home.de)
+- [Switch Tutorial Teil 1: ein Relais ein- und ausschalten]({{ site.github.url }}/de/pages/tutorials/switch/part-1.de)
+- [Switch Tutorial Teil 3: mehrere Relais und Taster]({{ site.github.url }}/de/pages/tutorials/switch/part-3.de)
+- [Smart Button]({{ site.github.url }}/de/pages/tutorials/custom-device-types/smart-button/push-button.de)
 
 > This document is open source. See a typo? Please create an [issue](https://github.com/sinricpro/help-docs)

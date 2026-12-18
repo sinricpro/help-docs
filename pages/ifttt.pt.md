@@ -8,7 +8,7 @@ description: Integre os Webhooks do IFTTT ao Sinric Pro. Envie eventos dos dispo
 
 **Como integrar os Webhooks do IFTTT ao Sinric Pro**
 
-### Enviando eventos para o IFTTT
+## Enviando eventos para o IFTTT
 
 Faça login na sua conta IFTTT. Obtenha a chave de API no link **Documentation**, no canto superior direito da [página do serviço Webhooks](https://ifttt.com/maker_webhooks/).
 
@@ -38,7 +38,7 @@ Os dados a seguir são usados como payload
 
 **value3** = deviceId, o id do dispositivo presente na mensagem
  
-### Do IFTTT para o Sinric Pro
+## Do IFTTT para o Sinric Pro
 
 Enviar uma ação para o Sinric Pro é fácil. 
 

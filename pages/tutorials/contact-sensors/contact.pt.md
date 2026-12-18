@@ -9,13 +9,13 @@ Nesta seção, mostraremos como criar um sensor de contato (também conhecido co
 
 ![Sinric Pro contact sensor tutorial]({{ site.github.url }}/public/img/sinric_pro_contact_sensor_bg.jpg) 
 
-### Pré-requisitos:
+## Pré-requisitos:
 
 1. ESP32, ESP8266 ou Raspberry Pi Pico W x 1.
 2. Sensor de Contato (MC-38) x 1.
 3. Cabos jumper.
 
-### Introdução rápida ao Sensor de Contato
+## Introdução rápida ao Sensor de Contato
 
 Um sensor de contato é um dispositivo que detecta se uma porta, janela ou outro objeto está aberto ou fechado. Um sensor de contato compreende dois componentes – um sensor e um ímã – usados para determinar o status de objetos como portas ou janelas, se estão abertos ou fechados.
  
@@ -23,7 +23,7 @@ Um sensor de contato é um dispositivo que detecta se uma porta, janela ou outro
 
 O sensor é fixado na moldura da janela deslizante, enquanto o ímã é anexado à própria janela. Quando a janela deslizante está fechada, o ímã fica próximo ao sensor, estabelecendo uma conexão entre os dois componentes. Por outro lado, quando a janela deslizante é aberta, o ímã se afasta do sensor, quebrando a conexão entre eles.
 
-### Conectando o Sensor de Contato
+## Conectando o Sensor de Contato
 
 ![Sinric Pro contact sensor wiring]({{ site.github.url }}/public/img/sinricpro_pi_contact_sensor_wiring.png) 
 
@@ -78,7 +78,7 @@ void loop() {
   <source src="{{ site.github.url }}/public/video/sinricpro-contact-sensor-open-close.mp4" type="video/mp4">
 </video>
 
-### Passo 1: Criar um novo Sensor de Contato no Sinric Pro
+## Passo 1: Criar um novo Sensor de Contato no Sinric Pro
 
 * [Faça login](http://portal.sinric.pro) na sua conta Sinric Pro, vá ao menu **Dispositivos** à esquerda e clique no botão **Adicionar Dispositivo** (no canto superior esquerdo).
 * Digite o nome do dispositivo **Porta da Frente**, descrição **Minha Porta da Frente** e selecione o tipo de dispositivo como **Contact Sensor**.
@@ -99,13 +99,13 @@ Para receber notificações push quando seu dispositivo abrir ou fechar, habilit
 
 * Copie o **ID do Dispositivo**, **Chave do App** e **Segredo do App** ***Mantenha esses valores seguros. NÃO OS COMPARTILHE EM FÓRUNS PÚBLICOS!***
 
-### Passo 2: Programação
+## Passo 2: Programação
 
-#### 2.1 Instalar a Biblioteca Sinric Pro
+### 2.1 Instalar a Biblioteca Sinric Pro
 
 ![Sinric Pro install SinricPro library]({{ site.github.url }}/public/img/sinricpro_arduinoIDE-library-manager.png)
 
-#### 2.2 Código Completo
+### 2.2 Código Completo
 
 ```cpp
 #ifdef ENABLE_DEBUG
@@ -183,7 +183,7 @@ void setupWiFi() {
 
 [View this code on GitHub Gist](https://gist.github.com/kakopappa/2a027cb56a1f7762454d492d9e928b83)
 
-### Passo 3: Vincular a Skill Sinric Pro da Alexa com sua conta.
+## Passo 3: Vincular a Skill Sinric Pro da Alexa com sua conta.
 
 * Abra seu aplicativo Amazon Alexa.
 * Vá para Skills & Games.
@@ -193,7 +193,7 @@ void setupWiFi() {
 * Peça à Alexa para descobrir novos dispositivos.
 * Agora você pode perguntar à Alexa o status do **Sensor de Contato**: "Alexa, a porta da frente está aberta?"
 
-### Passo 4: Vincular a ação Sinric Pro do Google Home com sua conta.
+## Passo 4: Vincular a ação Sinric Pro do Google Home com sua conta.
 
 * Abra o **Google Home** e clique em **Adicionar**.
 * Selecione **Configurar Dispositivo**
@@ -203,7 +203,7 @@ void setupWiFi() {
 * Descubra novos dispositivos
 * Agora você pode perguntar ao Google Home o status do **Sensor de Contato**: "Ok Google, a porta da frente está aberta?"
 
-### Passo 5: Vincular Sinric Pro SmartThings com sua conta.
+## Passo 5: Vincular Sinric Pro SmartThings com sua conta.
 
 * Abra o aplicativo SmartThings e toque no ícone **+**
 * Selecione Dispositivo
@@ -211,7 +211,7 @@ void setupWiFi() {
 * Vincule sua conta.
 * Agora você pode ver o status do **Sensor de Contato** no painel
 
-### Solução de Problemas
-Consulte nossa página de [Solução de Problemas]({{ site.github.url }}/pt/pages/troubleshooting.html) para possíveis soluções para seu problema.
+## Solução de Problemas
+Consulte nossa página de [Solução de Problemas]({{ site.github.url }}/pt/pages/troubleshooting) para possíveis soluções para seu problema.
 
 > Este documento é código aberto. Viu um erro de digitação? Por favor, crie uma [issue](https://github.com/sinricpro/help-docs)

@@ -6,18 +6,18 @@ description: Percentage capability for Sinric Pro device templates. Control a de
 
 The Percentage capability in SinricPro device templates provides the ability to manage and adjust specific device properties that can be represented as a percentage, allowing for precise control over features such as brightness, fan speed, or power output.
 
-#### Supports
+### Supports
  - [x]  Alexa
  - [ ]  Google Home
  - [ ]  SmartThings
  - [x]  SinricPro Portal
  - [x]  SinricPro App
 
-### Alexa 
+## Alexa 
 
 This capabiliy is mapped to Alexa interface [PercentageController](https://developer.amazon.com/en-US/docs/alexa/device-apis/alexa-percentagecontroller.html)
 
-#### Utterances
+### Utterances
 
 <!-- Alexa Language Tabs -->
 <div class="tab">
@@ -90,7 +90,7 @@ This capabiliy is mapped to Alexa interface [PercentageController](https://devel
 </div>
 
 
-### Google Home
+## Google Home
  
 Not supported. You may be able to use OpenClose as an alternative.
 

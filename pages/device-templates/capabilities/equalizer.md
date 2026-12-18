@@ -6,18 +6,18 @@ description: Equalizer capability for Sinric Pro device templates. Set and adjus
 
 The Equalizer capability in SinricPro device templates allows set and adjust the equalizer bands and sound modes of a smart entertainment device.
 
-#### Supports
+### Supports
  - [x]  Alexa
  - [ ]  Google Home
  - [ ]  SmartThings
  - [x]  SinricPro Portal
  - [x]  SinricPro App
 
-### Alexa 
+## Alexa 
 
 This capabiliy is mapped to Alexa interface [EqualizerController](https://developer.amazon.com/en-US/docs/alexa/device-apis/alexa-equalizercontroller.html)
 
-#### Utterances
+### Utterances
 
 <!-- Alexa Language Tabs -->
 <div class="tab">
@@ -113,7 +113,7 @@ This capabiliy is mapped to Alexa interface [EqualizerController](https://develo
     <p>Alexa, configura el modo de película en el televisor.</p>
 </div>
 
-### Google Home
+## Google Home
 
 Not Supported
 

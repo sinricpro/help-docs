@@ -37,16 +37,16 @@ Now let's complete the setup process. To do that, you must update the sample ske
 - Copy the selected App key and App Secret in the Step 5 above.
 - Copy the device's ID from Sinric -> Devices.
 
-#### Tutorial
+## Tutorial
 - Coming soon
  
-#### Supported SinrcPro actions
+## Supported SinrcPro actions
 - [setPowerState](https://github.com/sinricpro/sample_messages/blob/master/01_PowerState/01_setPowerState/01_Request.json)
 
-#### Supported Alexa capabilities
+## Supported Alexa capabilities
 -  [Alexa.PowerController](https://developer.amazon.com/docs/device-apis/alexa-powercontroller.html)
 
-####  Supported Google Home Traits
+##  Supported Google Home Traits
 - Coming soon
 
 > This document is open source. See a typo? Please create an [issue](https://github.com/sinricpro/help-docs)

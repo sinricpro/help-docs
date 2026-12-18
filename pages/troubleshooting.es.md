@@ -98,7 +98,15 @@ Este problema se nota especialmente al:
 
 ##### SinricPro SDK Logging
 
-* Enable logging and check for errors, and disconnections. To enable logs Sinric Pro SDK logs, add ``#define ENABLE_DEBUG`` to top of the sketch.
+* Habilita los logs del SDK para ver qué se envía y se recibe, y para revisar errores y desconexiones. Agrega `#define ENABLE_DEBUG` **antes** de `#include "SinricPro.h"`:
+
+    ```c++
+    #define ENABLE_DEBUG
+    #include "SinricPro.h"
+    ...
+    ```
+
+    Abre el Monitor Serie para ver los logs.
 
 ##### ESP8266/ESP32 Core Logging
 

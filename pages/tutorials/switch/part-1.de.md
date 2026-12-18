@@ -7,18 +7,18 @@ description: Steuere ein Relais mit einem ESP32, ESP8266 oder Raspberry Pi über
 
 In diesem Abschnitt bauen wir einen Sinric Pro **Switch** für **ESP32**, **ESP8266** oder **Raspberry Pi Zero W** und steuern ihn anschließend über **Alexa, Google Home oder SmartThings**.
 
-### Voraussetzungen : 
+## Voraussetzungen : 
 
 1. ESP32, ESP8266 oder RaspPi W x 1.
 2. SPDT Relaismodul x 1.
 3. Jumperkabel.
 
 ![Sinric Pro esp8266 esp32 picow]({{ site.github.url }}/public/img/esp32-esp8266-picow.png) 
-### Kurze Einführung zum Relais
+## Kurze Einführung zum Relais
 
 Ein Relais ist ein elektrisch betätigter Schalter, der sich über ein Niederspannungssignal ein- oder ausschalten lässt. Wie ein normaler Schalter lässt es Strom fließen oder unterbricht ihn, kann aber mit einer deutlich geringeren Spannung angesteuert werden. Das macht Relais ideal für MCUs, wenn ein Hochspannungsstromkreis mit einem Niederspannungssignal gesteuert werden muss.
 
-#### Wie es funktioniert
+### Wie es funktioniert
 
 Die Arbeitsweise eines Relais kann je nach Hersteller, Verdrahtung und Typ des Relaismoduls unterschiedlich sein. Manche Relaismodule benötigen ein High-Signal vom MCU, um das Relais zu aktivieren, andere benötigen ein Low-Signal. Prüfe daher vor der Nutzung die technischen Daten des Relaismoduls, um sicherzustellen, dass es mit deinem MCU kompatibel ist.
 
@@ -48,7 +48,7 @@ Das Relaismodul im Bild oben hat einen einzelnen Anschluss mit drei Kontakten: *
 
 Mit Normally Open (NO) und Normally Closed (NC) kannst du über einen Pin je nach Bedarf zwei separate Stromkreise steuern. Du könntest zum Beispiel einen Pin zur Steuerung einer Glühlampe und einen anderen zur Steuerung eines Motors verwenden. Ist der Pin high/low, schaltet die Glühlampe ein, andernfalls schaltet der Motor ein.
 
-### Verdrahtung
+## Verdrahtung
 
 ![Sinric Pro esp8266 relay wiring]({{ site.github.url }}/public/img/sinric-pro-relay-esp32-switch.png) 
 
@@ -91,7 +91,7 @@ void loop() {
 [Diesen Code auf GitHub Gist ansehen](https://gist.github.com/kakopappa/baf926bc8b0821f048fe53540e254212)
 
 
-### Schritt 1 : Neues Gerät in Sinric Pro anlegen
+## Schritt 1 : Neues Gerät in Sinric Pro anlegen
 
 * [Melde dich](http://portal.sinric.pro) bei deinem Sinric Pro Konto an, öffne links das Menü **Devices** und klicke auf **Add Device** (oben links).
 * Gib als Gerätenamen **Switch**, als Beschreibung **My First Switch** ein und wähle als Gerätetyp **Switch**.
@@ -113,16 +113,16 @@ Um Push-Benachrichtigungen zu erhalten, wenn dein Gerät online oder offline geh
 
 * Kopiere **Device Id**, **App Key** und **App Secret**. ***Halte diese Werte geheim. TEILE SIE NICHT IN ÖFFENTLICHEN FOREN!***
 
-### Schritt 2 : Programmierung 
+## Schritt 2 : Programmierung 
 
-#### 2.1 Sinric Pro Bibliothek installieren
+### 2.1 Sinric Pro Bibliothek installieren
 
 ![Sinric Pro install SinricPro library]({{ site.github.url }}/public/img/sinricpro_arduinoIDE-library-manager.png)
 
 
 Du kannst den **Code generieren** über die Funktion **Zero Code** oder ihn selbst schreiben. Wenn du keine Programmiererfahrung hast, empfehlen wir die Zero Code Funktion im Portal zu nutzen, um den Code zu erzeugen, herunterzuladen und zu flashen.
 
-#### 2.2 Vollständiger Code
+### 2.2 Vollständiger Code
 
 
 ```cpp
@@ -220,7 +220,7 @@ Jetzt solltest du das Relais wie im folgenden Video über das Portal steuern kö
   <source src="{{ site.github.url }}/public/video/portal-relay-on-off.mp4" type="video/mp4">
 </video>
 
-### Schritt 3 : Verknüpfe den [Sinric Pro](https://www.amazon.com/dp/B07ZT5VDT8) Alexa Skill mit deinem Konto.
+## Schritt 3 : Verknüpfe den [Sinric Pro](https://www.amazon.com/dp/B07ZT5VDT8) Alexa Skill mit deinem Konto.
 
 <div align="center">
   <table >
@@ -240,7 +240,7 @@ Jetzt solltest du das Relais wie im folgenden Video über das Portal steuern kö
   </table>
 </div>
 
-### Schritt 4 : Verknüpfe die [Sinric Pro](https://assistant.google.com/services/a/uid/000000c715375dd7?hl=en) Google Home Action mit deinem Konto.
+## Schritt 4 : Verknüpfe die [Sinric Pro](https://assistant.google.com/services/a/uid/000000c715375dd7?hl=en) Google Home Action mit deinem Konto.
 
 <div align="center">
   <table >
@@ -260,7 +260,7 @@ Jetzt solltest du das Relais wie im folgenden Video über das Portal steuern kö
   </table>
 </div>
 
-### Schritt 5 : Verknüpfe [Sinric Pro](https://assistant.google.com/services/a/uid/000000c715375dd7?hl=en) SmartThings mit deinem Konto.
+## Schritt 5 : Verknüpfe [Sinric Pro](https://assistant.google.com/services/a/uid/000000c715375dd7?hl=en) SmartThings mit deinem Konto.
 
 <div align="center">
   <table >
@@ -278,18 +278,18 @@ Jetzt solltest du das Relais wie im folgenden Video über das Portal steuern kö
   </table>
 </div> 
 
-Weiter geht es in [Teil 2]({{ site.github.url }}/de/pages/tutorials/switch/part-2.de.html) dieser Artikelserie, in dem du lernst, wie du einen Taster hinzufügst, um das Relais umzuschalten.
+Weiter geht es in [Teil 2]({{ site.github.url }}/de/pages/tutorials/switch/part-2.de) dieser Artikelserie, in dem du lernst, wie du einen Taster hinzufügst, um das Relais umzuschalten.
 
 
-### Fehlerbehebung
-Weitere mögliche Lösungen für dein Problem findest du auf unserer Seite [Fehlerbehebung]({{ site.github.url }}/de/pages/troubleshooting.de.html).
+## Fehlerbehebung
+Weitere mögliche Lösungen für dein Problem findest du auf unserer Seite [Fehlerbehebung]({{ site.github.url }}/de/pages/troubleshooting.de).
 
-### Verwandte Tutorials
+## Verwandte Tutorials
 
-- [ESP32 oder ESP8266 mit Alexa und Google Home steuern]({{ site.github.url }}/de/pages/tutorials/general/esp32-esp8266-alexa-google-home.de.html)
-- [Switch Tutorial Teil 2: das Relais mit einem Taster umschalten]({{ site.github.url }}/de/pages/tutorials/switch/part-2.de.html)
-- [Switch Tutorial Teil 3: mehrere Relais und Taster]({{ site.github.url }}/de/pages/tutorials/switch/part-3.de.html)
-- [Relais mit MicroPython auf ESP32]({{ site.github.url }}/de/pages/tutorials/switch/micropython/how-to-turn-on-and-off-a-relay-using-micropython.de.html)
-- [Dimmbarer Schalter mit einem RobotDyn AC-Dimmer]({{ site.github.url }}/de/pages/tutorials/dimmable-switch/robotdyn-ac-light-dimmer.de.html)
+- [ESP32 oder ESP8266 mit Alexa und Google Home steuern]({{ site.github.url }}/de/pages/tutorials/general/esp32-esp8266-alexa-google-home.de)
+- [Switch Tutorial Teil 2: das Relais mit einem Taster umschalten]({{ site.github.url }}/de/pages/tutorials/switch/part-2.de)
+- [Switch Tutorial Teil 3: mehrere Relais und Taster]({{ site.github.url }}/de/pages/tutorials/switch/part-3.de)
+- [Relais mit MicroPython auf ESP32]({{ site.github.url }}/de/pages/tutorials/switch/micropython/how-to-turn-on-and-off-a-relay-using-micropython.de)
+- [Dimmbarer Schalter mit einem RobotDyn AC-Dimmer]({{ site.github.url }}/de/pages/tutorials/dimmable-switch/robotdyn-ac-light-dimmer.de)
 
 > Dieses Dokument ist Open Source. Hast du einen Tippfehler gefunden? Erstelle bitte ein [Issue](https://github.com/sinricpro/help-docs)

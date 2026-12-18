@@ -10,7 +10,7 @@ In diesem Teil zeigen wir dir, wie du einen batteriebetriebenen **kapazitiven Bo
 Bitte schließe zunächst das Tutorial [Kapazitiver Bodenfeuchtesensor](https://help.sinric.pro/pages/tutorials/custom-device-types/capacitive-soil-moisture-sensor/HW-390.html) ab, um zu verstehen, wie du den Bodenfeuchtesensor mit Sinric Pro einrichtest.
 
 
-#### Vollständiger Code
+### Vollständiger Code
 
 ```cpp
 /*
@@ -174,14 +174,14 @@ void loop() {
 [Diesen Code auf GitHub Gist ansehen](https://gist.github.com/kakopappa/b9c2869a449420824fa66522db1bb6f6)
 
 
-### Fehlerbehebung
-1. Weitere Details findest du auf unserer Seite [Troubleshooting]({{ site.github.url }}/de/pages/troubleshooting.de.html).
+## Fehlerbehebung
+1. Weitere Details findest du auf unserer Seite [Troubleshooting]({{ site.github.url }}/de/pages/troubleshooting.de).
  
 
-### Verwandte Tutorials
+## Verwandte Tutorials
 
-- [ESP32 oder ESP8266 mit Alexa und Google Home steuern]({{ site.github.url }}/de/pages/tutorials/general/esp32-esp8266-alexa-google-home.de.html)
-- [Kapazitiver Bodenfeuchtesensor (HW-390)]({{ site.github.url }}/de/pages/tutorials/custom-device-types/capacitive-soil-moisture-sensor/HW-390.de.html)
-- [Wasserstand mit einem HC-SR04 Ultraschallsensor]({{ site.github.url }}/de/pages/tutorials/custom-device-types/ultrasonic-sensor/HC-SR04.de.html)
+- [ESP32 oder ESP8266 mit Alexa und Google Home steuern]({{ site.github.url }}/de/pages/tutorials/general/esp32-esp8266-alexa-google-home.de)
+- [Kapazitiver Bodenfeuchtesensor (HW-390)]({{ site.github.url }}/de/pages/tutorials/custom-device-types/capacitive-soil-moisture-sensor/HW-390.de)
+- [Wasserstand mit einem HC-SR04 Ultraschallsensor]({{ site.github.url }}/de/pages/tutorials/custom-device-types/ultrasonic-sensor/HC-SR04.de)
 
 > This document is open source. See a typo? Please create an [issue](https://github.com/sinricpro/help-docs)

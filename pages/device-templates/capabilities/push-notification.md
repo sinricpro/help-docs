@@ -6,7 +6,7 @@ description: How to send a push notification from an ESP32, ESP8266 or Raspberry
 
 The Push Notification capability in SinricPro device templates gives you the capability to send a push notification message from your device.
 
-### How to send a push notification with the Sinric Pro SDK
+## How to send a push notification with the Sinric Pro SDK
 
 Call `sendPushNotification()` on your device from your ESP32, ESP8266 or Raspberry Pi Pico W sketch. The message is delivered to the Sinric Pro app on your phone and shown in the Sinric Pro Portal.
 
@@ -24,7 +24,7 @@ In order to work this correctly, you must enable **Alerts** from **Notifications
 [Documentation](https://sinricpro.github.io/esp8266-esp32-sdk-documentation/class_s_i_n_r_i_c_p_r_o__3__5__0_1_1_push_notification.html)
 
 
-#### Supports
+### Supports
 
 - [ ] Alexa
 - [ ] Google Home
@@ -32,11 +32,11 @@ In order to work this correctly, you must enable **Alerts** from **Notifications
 - [x] SinricPro Portal
 - [x] SinricPro App
 
-### Alexa
+## Alexa
 
 Not Supported
  
-### Google Home
+## Google Home
 
 Not Supported
 

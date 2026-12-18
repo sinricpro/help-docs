@@ -6,7 +6,7 @@ description: Toggle capability for Sinric Pro device templates. Control an on/of
 
 The Toggle capability in SinricPro device templates lets you control binary settings that have exactly two possible states. These settings often represent physical on/off buttons or active/inactive functionality. For settings with more than two possible states, or those that can exist in a neutral state where neither binary option applies, the Modes trait provides a more appropriate representation.
 
-#### Supports
+### Supports
 
 - [x] Alexa
 - [x] Google Home
@@ -14,11 +14,11 @@ The Toggle capability in SinricPro device templates lets you control binary sett
 - [x] SinricPro Portal
 - [x] SinricPro App
 
-### Alexa
+## Alexa
 
 This capabiliy is mapped to Alexa interface [ToggleController](https://developer.amazon.com/en-US/docs/alexa/device-apis/alexa-togglecontroller.html)
 
-#### Utterances
+### Utterances
 
 <!-- Alexa Language Tabs -->
 <div class="tab">
@@ -146,11 +146,11 @@ This capabiliy is mapped to Alexa interface [ToggleController](https://developer
     <p>Alexa, ¿está encendida la Red de invitados?</p>
 </div>
 
-### Google Home
+## Google Home
 
 This capability is mapped to Google Home [Toggles](https://developers.home.google.com/cloud-to-cloud/traits/toggles) trait
 
-#### Utterances
+### Utterances
 
 <!-- Google Home Language Tabs -->
 <div class="tab">

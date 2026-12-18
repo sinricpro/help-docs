@@ -9,7 +9,7 @@ This guide shows how to connect an **ESP32** or **ESP8266** (NodeMCU, Wemos D1 m
 
 You do not need to write an Alexa skill or a Google Home action, and you do not need to open any ports on your router.
 
-### How it works
+## How it works
 
 ![Sinric Pro esp8266 esp32 picow]({{ site.github.url }}/public/img/esp32-esp8266-picow.png)
 
@@ -19,16 +19,16 @@ You do not need to write an Alexa skill or a Google Home action, and you do not 
 
 Because the board connects out to the server, it works from anywhere and on any home network.
 
-Sinric Pro is an official Alexa Smart Home skill and Google Home action. It does not use device emulation. If you are coming from Espalexa or fauxmoESP, see [Espalexa or fauxmoESP "Device Not Found"?]({{ site.github.url }}/pages/tutorials/general/device-not-found-fauxmoESP-espalexa.html)
+Sinric Pro is an official Alexa Smart Home skill and Google Home action. It does not use device emulation. If you are coming from Espalexa or fauxmoESP, see [Espalexa or fauxmoESP "Device Not Found"?]({{ site.github.url }}/pages/tutorials/general/device-not-found-fauxmoESP-espalexa)
 
-### What you need
+## What you need
 
 1. ESP32 or ESP8266 development board x 1.
 2. A relay module or an LED to control.
 3. Arduino IDE or PlatformIO.
-4. A free [Sinric Pro account](https://portal.sinric.pro/register). See [pricing]({{ site.github.url }}/pages/pricing.html) for the limits of the free plan.
+4. A free [Sinric Pro account](https://portal.sinric.pro/register). See [pricing]({{ site.github.url }}/pages/pricing) for the limits of the free plan.
 
-### Step 1 : Create a device in Sinric Pro
+## Step 1 : Create a device in Sinric Pro
 
 * [Login](https://portal.sinric.pro) to your Sinric Pro account, go to **Devices** menu on your left and click **Add Device** button (On top left).
 * Enter the device name **Switch**, description **My First Switch** and select the device type as **Switch**.
@@ -44,15 +44,15 @@ Sinric Pro is an official Alexa Smart Home skill and Google Home action. It does
 
 The device name is what you will say to Alexa or Google Home, so choose a name that is easy to pronounce.
 
-### Step 2 : Install the Sinric Pro library
+## Step 2 : Install the Sinric Pro library
 
 In Arduino IDE open **Tools > Manage Libraries**, search for **SinricPro** and click **Install**.
 
 ![Sinric Pro install SinricPro library]({{ site.github.url }}/public/img/sinricpro_arduinoIDE-library-manager.png)
 
-For PlatformIO, dependencies and common errors, see [How to install the Sinric Pro library]({{ site.github.url }}/pages/tutorials/general/install-sinricpro-library.html).
+For PlatformIO, dependencies and common errors, see [How to install the Sinric Pro library]({{ site.github.url }}/pages/tutorials/general/install-sinricpro-library).
 
-### Step 3 : Upload the code
+## Step 3 : Upload the code
 
 The same sketch works on ESP32 and ESP8266. Enter your Wi-Fi details and the three values from Step 1.
 
@@ -109,9 +109,9 @@ void loop() {
 
 If you do not want to write code, the **Zero Code** feature in the Portal can generate the sketch for you.
 
-Once the board connects, the device shows as online in the [Portal](https://portal.sinric.pro) and you can switch it on and off from there. For wiring a relay, see [Switch Tutorial Part 1]({{ site.github.url }}/pages/tutorials/switch/part-1.html).
+Once the board connects, the device shows as online in the [Portal](https://portal.sinric.pro) and you can switch it on and off from there. For wiring a relay, see [Switch Tutorial Part 1]({{ site.github.url }}/pages/tutorials/switch/part-1).
 
-### Step 4 : Connect to Amazon Alexa
+## Step 4 : Connect to Amazon Alexa
 
 * Open your Amazon Alexa app.
 * Go to **Skills & Games**.
@@ -121,9 +121,9 @@ Once the board connects, the device shows as online in the [Portal](https://port
 * Ask Alexa to discover new devices.
 * Say *"Alexa, turn on the Switch"*.
 
-More about discovery, routines and troubleshooting: [Amazon Alexa]({{ site.github.url }}/pages/alexa.html).
+More about discovery, routines and troubleshooting: [Amazon Alexa]({{ site.github.url }}/pages/alexa).
 
-### Step 5 : Connect to Google Home
+## Step 5 : Connect to Google Home
 
 * Open **Google Home** and click on **Add**.
 * Select **Setup Device**.
@@ -132,9 +132,9 @@ More about discovery, routines and troubleshooting: [Amazon Alexa]({{ site.githu
 * Link your account.
 * Say *"Hey Google, turn on the Switch"*.
 
-More: [Google Home]({{ site.github.url }}/pages/google-home.html).
+More: [Google Home]({{ site.github.url }}/pages/google-home).
 
-### Samsung SmartThings
+## Samsung SmartThings
 
 * Open the SmartThings app and tap the **+** Icon.
 * Select **Device**.
@@ -142,22 +142,22 @@ More: [Google Home]({{ site.github.url }}/pages/google-home.html).
 * Link your account.
 * Now you can turn the **Switch** on or off from the dashboard.
 
-More: [Samsung SmartThings]({{ site.github.url }}/pages/smartthings.html).
+More: [Samsung SmartThings]({{ site.github.url }}/pages/smartthings).
 
-### What else can you build?
+## What else can you build?
 
 A switch is only the starting point. The same steps work for other device types:
 
-- [Dimmable light with a RobotDyn AC dimmer]({{ site.github.url }}/pages/tutorials/dimmable-switch/robotdyn-ac-light-dimmer.html)
-- [RGB LED strip]({{ site.github.url }}/pages/tutorials/light/LED-Stripe-5050.html)
-- [Temperature sensor (DHT11, DHT22)]({{ site.github.url }}/pages/tutorials/temperature-sensors/DHTx_AMx_RHTx.html)
-- [Motion sensor]({{ site.github.url }}/pages/tutorials/motion-sensors/HC-SR501-HC-SR505-AM312-HC-SR312.html)
-- [Contact (door / window) sensor]({{ site.github.url }}/pages/tutorials/contact-sensors/contact.html)
-- [Doorbell]({{ site.github.url }}/pages/tutorials/doorbell/doorbell.html)
-- [TV remote with an IR transceiver]({{ site.github.url }}/pages/tutorials/tv/ir-transceiver-esp8285.html)
-- [All quickstart tutorials]({{ site.github.url }}/pages/quickstarts.html)
+- [Dimmable light with a RobotDyn AC dimmer]({{ site.github.url }}/pages/tutorials/dimmable-switch/robotdyn-ac-light-dimmer)
+- [RGB LED strip]({{ site.github.url }}/pages/tutorials/light/LED-Stripe-5050)
+- [Temperature sensor (DHT11, DHT22)]({{ site.github.url }}/pages/tutorials/temperature-sensors/DHTx_AMx_RHTx)
+- [Motion sensor]({{ site.github.url }}/pages/tutorials/motion-sensors/HC-SR501-HC-SR505-AM312-HC-SR312)
+- [Contact (door / window) sensor]({{ site.github.url }}/pages/tutorials/contact-sensors/contact)
+- [Doorbell]({{ site.github.url }}/pages/tutorials/doorbell/doorbell)
+- [TV remote with an IR transceiver]({{ site.github.url }}/pages/tutorials/tv/ir-transceiver-esp8285)
+- [All quickstart tutorials]({{ site.github.url }}/pages/quickstarts)
 
-### Frequently asked questions
+## Frequently asked questions
 
 **Do I need to create my own Alexa skill?**
 
@@ -169,14 +169,14 @@ Yes. There are SDKs for Raspberry Pi Pico W, Arduino UNO R4 WiFi, Nano 33 IoT, M
 
 **Can I control more than one device from one board?**
 
-Yes. One ESP32 or ESP8266 can host several Sinric Pro devices, for example a 4-channel relay board. See [Modules]({{ site.github.url }}/pages/modules.html) and [Part 3 of the switch tutorial]({{ site.github.url }}/pages/tutorials/switch/part-3.html).
+Yes. One ESP32 or ESP8266 can host several Sinric Pro devices, for example a 4-channel relay board. See [Modules]({{ site.github.url }}/pages/modules) and [Part 3 of the switch tutorial]({{ site.github.url }}/pages/tutorials/switch/part-3).
 
 **Can I use it with Apple HomeKit or Home Assistant?**
 
-Yes. See [Homebridge (HomeKit)]({{ site.github.url }}/pages/homebridge.html) and [Home Assistant]({{ site.github.url }}/pages/home-assistant.html).
+Yes. See [Homebridge (HomeKit)]({{ site.github.url }}/pages/homebridge) and [Home Assistant]({{ site.github.url }}/pages/home-assistant).
 
-### Troubleshooting
+## Troubleshooting
 
-Please refer to our [Troubleshooting]({{ site.github.url }}/pages/troubleshooting.html) page for possible solutions to your issue.
+Please refer to our [Troubleshooting]({{ site.github.url }}/pages/troubleshooting) page for possible solutions to your issue.
 
 > This document is open source. See a typo? Please create an [issue](https://github.com/sinricpro/help-docs)

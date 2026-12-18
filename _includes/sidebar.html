@@ -22,10 +22,13 @@
         {% for node in pages_list %}
           {% if node.title != null %}
             {% if node.layout == "page"  %}
-              <a class="sidebar-nav-item{% if page.url == node.url %} active{% endif %}" href="{{ node.url | prepend: site.github.url }}">{{ node.title }}</a>
+              <a class="sidebar-nav-item{% if page.url == node.url %} active{% endif %}" href="{{ node.url | replace: '.html', '' | prepend: site.github.url }}">{{ node.title }}</a>
             {% endif %}
           {% endif %}
         {% endfor %}
+        <div class="sidebar-main-site">
+          <a class="sidebar-nav-item" href="https://sinric.pro">Sinric Pro website <span aria-hidden="true">&#8599;</span></a>
+        </div>
       </nav>
       
       <!-- Language Switcher at very bottom -->
@@ -59,6 +62,20 @@
 
 .sidebar-nav {
   margin-bottom: 20px;
+}
+
+.sidebar-main-site {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(255,255,255,0.2);
+}
+
+.sidebar-main-site .sidebar-nav-item {
+  opacity: 0.85;
+}
+
+.sidebar-main-site .sidebar-nav-item:hover {
+  opacity: 1;
 }
 
 .sidebar-footer {

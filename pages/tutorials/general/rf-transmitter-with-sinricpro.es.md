@@ -277,6 +277,6 @@ Dinos si quieres añadir más dispositivos, programaciones o respuesta local con
 
 ### Tutoriales relacionados
 
-- [Cómo controlar un ESP32 o ESP8266 con Alexa y Google Home]({{ site.github.url }}/es/pages/tutorials/general/esp32-esp8266-alexa-google-home.es.html)
-- [Control de TV con un transceptor IR]({{ site.github.url }}/es/pages/tutorials/tv/ir-transceiver-esp8285.es.html)
-- [Tutorial de switch, parte 1: encender y apagar un relé]({{ site.github.url }}/es/pages/tutorials/switch/part-1.es.html)
+- [Cómo controlar un ESP32 o ESP8266 con Alexa y Google Home]({{ site.github.url }}/es/pages/tutorials/general/esp32-esp8266-alexa-google-home.es)
+- [Control de TV con un transceptor IR]({{ site.github.url }}/es/pages/tutorials/tv/ir-transceiver-esp8285.es)
+- [Tutorial de switch, parte 1: encender y apagar un relé]({{ site.github.url }}/es/pages/tutorials/switch/part-1.es)

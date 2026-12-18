@@ -8,7 +8,7 @@ description: Sinric Pro for Business te ayuda a crear y vender productos para el
 Convierte tus ideas de dispositivos inteligentes en realidad con [Sinric Pro for Business](https://biz.sinric.pro). Nuestra plataforma permite a las empresas desarrollar soluciones IoT rápidamente, sin las complicaciones de una infraestructura compleja.
 
 
-### ¿Por qué elegir Sinric Pro?
+## ¿Por qué elegir Sinric Pro?
 
 - **Inicio inmediato**: pasa del registro al desarrollo en menos de 5 minutos
 
@@ -21,7 +21,7 @@ Convierte tus ideas de dispositivos inteligentes en realidad con [Sinric Pro for
 - **Aprovisionamiento de dispositivos integrado**: aprovisiona tus dispositivos directamente desde nuestra app
 
 
-### Configuración ultrarrápida: de la idea a la implementación
+## Configuración ultrarrápida: de la idea a la implementación
 
 1. **Registro en 60 segundos**: crea tu [cuenta de empresa](https://biz.sinric.pro) en menos de un minuto gracias a nuestro proceso de registro simplificado. No se necesita tarjeta de crédito. **Por ahora, el registro solo está disponible mediante invitación**. Si te interesa probar esta función, ponte en contacto con nosotros y te enviaremos una URL de invitación y la documentación detallada.
 
@@ -36,6 +36,6 @@ Convierte tus ideas de dispositivos inteligentes en realidad con [Sinric Pro for
 
 No dejes que las barreras técnicas frenen tus ideas para el hogar inteligente. Con Sinric Pro puedes centrarte en innovar mientras nosotros nos ocupamos de las operaciones complejas del backend. ¿Todo listo para revolucionar el mercado de los dispositivos inteligentes? [Regístrate ahora para obtener una cuenta de empresa](https://biz.sinric.pro) y ten tu primer dispositivo en funcionamiento en menos de una hora.
 
-#### Echa un vistazo al tutorial para empezar en cuestión de minutos
+### Echa un vistazo al tutorial para empezar en cuestión de minutos
 
-- #### [Wally - Tutorial]({{ site.github.url }}/es/pages/tutorials/for-business/wally/wally.es.html)  
+- [Wally - Tutorial]({{ site.github.url }}/es/pages/tutorials/for-business/wally/wally.es)  

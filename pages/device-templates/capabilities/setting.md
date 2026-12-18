@@ -8,7 +8,7 @@ The Setting capability in SinricPro device templates allows you to modify custom
 
 ![Sinric Pro Device Template Setting capabilities]({{ site.github.url }}/public/img/device-templates-settings.png)
 
-#### Supports
+### Supports
 
 - [ ] Alexa
 - [ ] Google Home
@@ -16,11 +16,11 @@ The Setting capability in SinricPro device templates allows you to modify custom
 - [x] SinricPro Portal
 - [ ] SinricPro App
 
-### Alexa
+## Alexa
 
 Not Supported
  
-### Google Home
+## Google Home
 
 Not Supported
 

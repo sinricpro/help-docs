@@ -6,7 +6,7 @@ description: Build a PIR motion sensor with an ESP32, ESP8266 or Pico W. Compare
 
 In this section we’ll walk through creating a PIR **Motion Sensor** using **ESP32**, **ESP8266** or **Raspberry Pi Pico W** and then view the motion changes via **Alexa or SmartThings**.
 
-### Prerequisites : 
+## Prerequisites : 
 
 1. ESP32, ESP8266 or Raspberry Pi Pico W x 1.
 2. HC-SR501, HC-SR505, Mini AM312, HC-SR312 x 1.
@@ -18,7 +18,7 @@ In this section we’ll walk through creating a PIR **Motion Sensor** using **ES
 | HC-SR505  |4.5-20V           | 2 seconds  | 2 seconds     | Repeatable    | 3 meters
 | HC-SR501  |4.5-20V           | Adjustable  | Adjustable    | Adjustable    | 3 meters to 7 meters
 
-### HC-SR501 vs HC-SR505 vs AM312 (HC-SR312): which one to choose?
+## HC-SR501 vs HC-SR505 vs AM312 (HC-SR312): which one to choose?
 
 The HC-SR312 is the mini PIR module built around the AM312 sensor, so the two names refer to the same part.
 
@@ -28,7 +28,7 @@ The HC-SR312 is the mini PIR module built around the AM312 sensor, so the two na
 
 All three have the same three pins: **VCC**, **OUT** and **GND**. The pin order is different on each module, so check the labels on the board before wiring. The same code works for all of them.
 
-### Quick introduction to PIR Motion Sensors
+## Quick introduction to PIR Motion Sensors
 
 Passive infrared (PIR) motion sensors detect the presence of people or animals by measuring changes in infrared radiation. PIR sensors work by detecting the infrared radiation emitted by all objects that have a temperature above absolute zero. When a person or animal moves into the field of view of a PIR sensor, the sensor detects a change in the amount of infrared radiation and triggers an alarm or other output. PIR sensors are a versatile and cost-effective way to detect motion. They are easy to use and can be installed in a variety of locations.
 
@@ -43,7 +43,7 @@ The HC-SR501 has adjustable configurations:
 
 ![Sinric Pro esp8266 HC-SR501 ]({{ site.github.url }}/public/img/sinric_pro_pir_sensor.png) 
 
-###### Sensitivity Adjustment
+##### Sensitivity Adjustment
 
 - Measuring distance is between 3 and 7 meters.
 
@@ -51,7 +51,7 @@ The HC-SR501 has adjustable configurations:
 
 - Counter Turning clockwise or left - Decreases the sensivity. Fully left about 7 meters.
 
-###### Time-Delay Adjustment
+##### Time-Delay Adjustment
 
 - Delay time that defines how long the output of the HC-SR501 stays ``HIGH`` after a motion is detected. It can be adjusted from 1 second to about 5 minutes.
 
@@ -60,7 +60,7 @@ The HC-SR501 has adjustable configurations:
 - Counter Turning clockwise or left - Decreases the delay. Fully left about 3 seconds.
 
 
-###### Jumper Set
+##### Jumper Set
 
 - **Single Trigger Mode (L)**: Triggers a single motion. The time delay potentiometer determines how long the pin will stay ``HIGH``. Any further motion detection is blocked until turns to ``LOW``.
 
@@ -74,7 +74,7 @@ The HC-SR501 has adjustable configurations:
 
 ![Sinric Pro esp8266 PIR Multiple Trigger Mode]({{ site.github.url }}/public/img/sinric_pro_motion_pir_multi_trigger.png) 
 
-### Wiring
+## Wiring
 
 ![Sinric Pro esp8266 PIR wiring]({{ site.github.url }}/public/img/sinric_pro_pir_sensor_wiring.png) 
 
@@ -133,7 +133,7 @@ Arduino IDE Serial Monitor will show the motion detections like this:
 </video>
 
  
-### Step 1 : Create a new device in Sinric Pro
+## Step 1 : Create a new device in Sinric Pro
 
 * [Login](http://portal.sinric.pro) to your Sinric Pro account, go to **Devices** menu on your left and click **Add Device** button (On top left).
 * Enter the device name **Motion Sensor**, description **My Motion Sensor** and select the device type as **Motion Sensor**.
@@ -154,15 +154,15 @@ You can set the threshold here to receive a push notification via the Sinric Pro
 
 * Copy the **Device Id**, **App Key** and **App Secret** ***Keep these values secure. DO NOT SHARE THEM ON PUBLIC FORUMS !***
 
-### Step 2 : Connect to Sinric Pro 
+## Step 2 : Connect to Sinric Pro 
 
-#### Step 2.1 Install Sinric Pro Library
+### Step 2.1 Install Sinric Pro Library
 
 ![Sinric Pro install SinricPro library]({{ site.github.url }}/public/img/sinricpro_arduinoIDE-library-manager.png)
 
 You can **generate the code** using **Zero Code** feature or write it by your self. If you do not have programming experice, we recommend to use Zero Code feature in the Portal to generate the code, download and flash.
 
-#### 2.2 Complete Code
+### 2.2 Complete Code
   
 
 ```cpp
@@ -292,17 +292,17 @@ via Portal
 
 Please note that Google Home not supported.
 
-### Troubleshooting
+## Troubleshooting
 
-1. Please refer to our [Troubleshooting]({{ site.github.url }}/pages/troubleshooting.html) page for more details.
+1. Please refer to our [Troubleshooting]({{ site.github.url }}/pages/troubleshooting) page for more details.
 
  
 
-### Related tutorials
+## Related tutorials
 
-- [How to control an ESP32 or ESP8266 with Alexa and Google Home]({{ site.github.url }}/pages/tutorials/general/esp32-esp8266-alexa-google-home.html)
-- [Door and window contact sensor]({{ site.github.url }}/pages/tutorials/contact-sensors/contact.html)
-- [Smart doorbell]({{ site.github.url }}/pages/tutorials/doorbell/doorbell.html)
-- [Send announcements to Alexa]({{ site.github.url }}/pages/tutorials/general/how-to-send-announcements-to-alexa.html)
+- [How to control an ESP32 or ESP8266 with Alexa and Google Home]({{ site.github.url }}/pages/tutorials/general/esp32-esp8266-alexa-google-home)
+- [Door and window contact sensor]({{ site.github.url }}/pages/tutorials/contact-sensors/contact)
+- [Smart doorbell]({{ site.github.url }}/pages/tutorials/doorbell/doorbell)
+- [Send announcements to Alexa]({{ site.github.url }}/pages/tutorials/general/how-to-send-announcements-to-alexa)
 
 > This document is open source. See a typo? Please create an [issue](https://github.com/sinricpro/help-docs)

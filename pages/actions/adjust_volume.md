@@ -6,10 +6,10 @@ categories:
     - "actions"
 ---
 
-#### Payload Version : 2
+## Payload Version : 2
  
  
-#### Sinric Pro samples
+## Sinric Pro samples
 [Request]()
 [Response]()
 [Event]()

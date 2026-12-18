@@ -7,13 +7,13 @@ description: Steuere ein Relais mit MicroPython auf einem Raspberry Pi Pico W ü
 
 In dieser Anleitung zeigen wir dir, wie du MicroPython auf deinem Raspberry Pi Pico W einrichtest, einen Sinric Pro Smart Switch anlegst und ihn über gängige Smart-Home-Plattformen wie Alexa, Google Home und SmartThings steuerst.
 
-### Voraussetzungen : 
+## Voraussetzungen : 
 
 1. Raspberry Pi Pico W Entwicklungsboard x 1.
 2. SPDT-Relaismodul x 1.
 3. Jumperkabel.
 
-### MicroPython auf deinem Raspberry Pi Pico W installieren
+## MicroPython auf deinem Raspberry Pi Pico W installieren
 
 1. Lade die neueste MicroPython Firmware für den Raspberry Pi Pico W herunter: [https://rpf.io/pico-w-firmware](https://rpf.io/pico-w-firmware)
 
@@ -29,7 +29,7 @@ In dieser Anleitung zeigen wir dir, wie du MicroPython auf deinem Raspberry Pi P
 Der Pico W startet automatisch neu und die Verbindung wird getrennt – das ist normal. Danach ist MicroPython installiert und einsatzbereit.
 
 
-### Die Installation testen:
+## Die Installation testen:
 
 1. Öffne den **Thonny Editor**.
 
@@ -45,7 +45,7 @@ print("Hello, MicroPython!")
 ![sinricpro micropython thonny hello world]({{ site.github.url }}/public/img/sinricpro-thonny-sinricpro-hello-world.png) 
 
 
-### SinricPro Bibliothek einrichten
+## SinricPro Bibliothek einrichten
 
 1. Lade das neueste Wheel-Paket `.whl` von [https://github.com/sinricpro/micropython-sinricpro-sdk/releases](https://github.com/sinricpro/micropython-sinricpro-sdk/releases) herunter
 
@@ -60,9 +60,9 @@ print("Hello, MicroPython!")
 ![Sinric Pro Pymakr]({{ site.github.url }}/public/img/sinricpro-thonny-installed-whl.png)
 
 
-### Sinric Pro Integration
+## Sinric Pro Integration
 
-### Schritt 1 : Neues Gerät in Sinric Pro anlegen
+## Schritt 1 : Neues Gerät in Sinric Pro anlegen
 
 * [Melde dich](http://portal.sinric.pro) bei deinem Sinric Pro Konto an, öffne links das Menü **Devices** und klicke auf die Schaltfläche **Add Device** (oben links).
 * Gib als Gerätenamen **Switch** und als Beschreibung **My First Switch** ein und wähle den Gerätetyp **Switch**.
@@ -84,7 +84,7 @@ Um Push-Benachrichtigungen zu erhalten, wenn dein Gerät online oder offline geh
 
 * Kopiere **Device Id**, **App Key** und **App Secret**. ***Halte diese Werte geheim. TEILE SIE NICHT IN ÖFFENTLICHEN FOREN!***
 
-### Schritt 2 : Programmierung 
+## Schritt 2 : Programmierung 
    
 Füge den folgenden Code in `main.py` ein
 
@@ -172,10 +172,10 @@ Das war's.
 
 Das Gerät ist jetzt mit dem Sinric Pro Server verbunden, und du kannst es über die Sinric Pro App, den Alexa Skill, die Google Home Action oder SmartThings steuern
 
-### Verwandte Tutorials
+## Verwandte Tutorials
 
-- [ESP32 oder ESP8266 mit Alexa und Google Home steuern]({{ site.github.url }}/de/pages/tutorials/general/esp32-esp8266-alexa-google-home.de.html)
-- [Relais mit MicroPython auf dem ESP32]({{ site.github.url }}/de/pages/tutorials/switch/micropython/how-to-turn-on-and-off-a-relay-using-micropython.de.html)
-- [Switch-Tutorial Teil 1: ein Relais ein- und ausschalten]({{ site.github.url }}/de/pages/tutorials/switch/part-1.de.html)
+- [ESP32 oder ESP8266 mit Alexa und Google Home steuern]({{ site.github.url }}/de/pages/tutorials/general/esp32-esp8266-alexa-google-home.de)
+- [Relais mit MicroPython auf dem ESP32]({{ site.github.url }}/de/pages/tutorials/switch/micropython/how-to-turn-on-and-off-a-relay-using-micropython.de)
+- [Switch-Tutorial Teil 1: ein Relais ein- und ausschalten]({{ site.github.url }}/de/pages/tutorials/switch/part-1.de)
 
 > Dieses Dokument ist Open Source. Einen Tippfehler entdeckt? Bitte erstelle ein [Issue](https://github.com/sinricpro/help-docs)

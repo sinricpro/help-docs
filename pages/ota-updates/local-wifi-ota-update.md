@@ -135,4 +135,4 @@ Next time, you can select the OTA host (SinricProOTATestDevice) instead of COM p
 
 ![Sinric Pro OTA Hosts Selection]({{ site.github.url }}/public/img/sinricpro-ota-devices.png) 
 
-### Your Arduno IDE and the ESP must be on the same network! 
+## Your Arduno IDE and the ESP must be on the same network! 

@@ -8,15 +8,15 @@ description: Sinric Pro PaaS (white label) solution. Your own branded mobile app
 **We provide the following services with our PaaS (White Label) solution**
  
 
-### Mobile Apps
+## Mobile Apps
 
 The Sinric Pro App for iOS and Android, rebranded to your own corporate custom branding and published on the AppStore and Google Play Store.
 
-### Amazon Alexa Integration
+## Amazon Alexa Integration
 
 We will setup an Amazon Alexa Skill for your own brand and publish it on Amazon Alexa Skill Store.
 
-### Device Provisioning
+## Device Provisioning
 
 The App supports device provisioning via BLE (for ESP32), ESPTouch/SmartAP (for ESP8266) and by a Captive Portal (WebUI). 
 
@@ -27,18 +27,18 @@ SmartAP Demo: https://youtu.be/2EmZgiWjfaA
 You do not need to hardcode the app/security keys or device Ids — as this will be sent to your hardware module securely during the provisioning process.
  
 
-### User Management, OTA
+## User Management, OTA
 
 Using our Admin portal you can set up products, manage users, devices and perform OTA updates.
 
-### Security
+## Security
 
 SSL encrypted communication between the cloud server, apps and ESP devices (for supported hardware) plus all the messages are signed and verified using Hash-Based Message Authentication Code (HMAC) 
 
 
 We also fully manage the server and maintain it — and your instance will receive free updates, bug fixes and features from the Sinric Pro master platform from time to time.
 
-### Why shoud I use PaaS ?
+## Why shoud I use PaaS ?
 
 * Accelerated time to the market. Your own branded apps and Alexa skill with in two weeks. 
 
@@ -49,7 +49,7 @@ We also fully manage the server and maintain it — and your instance will recei
 * Daily backups, scalability, security patches are managed by our experts.
 
 
-### Why not:
+## Why not:
 
 * We will change only the App name, App icon and background color. No layout changes are permitted.
 
@@ -58,7 +58,7 @@ We also fully manage the server and maintain it — and your instance will recei
 * The server and app source code is not available to you.
 
 
-### Other things
+## Other things
 
 Once you have signed the contract, we will provide you with sample code as well as detailed documentation on how device provisioning and OTA works. You can build your firmware based on that. 
 
@@ -68,9 +68,9 @@ Once you have signed the contract, we will provide you with sample code as well 
 
 *10,000 virtual devices created on server not ESP modules.
 
-if you want to know more information please take a look at our [PaaS - Process and Timeline]({{ site.github.url }}/pages/pass-timeline/timeline.html)  
+if you want to know more information please take a look at our [PaaS - Process and Timeline]({{ site.github.url }}/pages/pass-timeline/timeline)  
 
-### Ready to get started? 
+## Ready to get started? 
 
 For enquiries please contact us via the link below.
 

@@ -6,7 +6,7 @@ description: Thermostat capability for Sinric Pro device templates. Set the targ
 
 The Thermostat capability in SinricPro device templates enables devices to monitor temperature and maintain it at a designated setpoint.
 
-#### Supports
+### Supports
 
 - [x] Alexa
 - [x] Google Home
@@ -14,11 +14,11 @@ The Thermostat capability in SinricPro device templates enables devices to monit
 - [x] SinricPro Portal
 - [x] SinricPro App
 
-### Alexa
+## Alexa
 
 This capabiliy is mapped to Alexa interface [ThermostatController (3.0)](https://developer.amazon.com/en-US/docs/alexa/device-apis/alexa-thermostatcontroller-v3.html)
 
-#### Utterances
+### Utterances
 
 <!-- Alexa Language Tabs -->
 <div class="tab">
@@ -81,11 +81,11 @@ This capabiliy is mapped to Alexa interface [ThermostatController (3.0)](https:/
     <p>-</p>
 </div>
 
-### Google Home
+## Google Home
 
 This capability is mapped to Google Home [TemperatureSetting](https://developers.home.google.com/cloud-to-cloud/traits/temperaturesetting) trait
 
-#### Utterances
+### Utterances
 
 <!-- Google Home Language Tabs -->
 <div class="tab">

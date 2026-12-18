@@ -6,13 +6,13 @@ description: Control a relay with MicroPython on an ESP32 using the Pymakr exten
 
 In this guide, we'll walk you through the steps of setting up MicroPython on your ESP32, creating a Sinric Pro Switch and ultimately controlling it with smart home platforms like Alexa, Google Home, and SmartThings
 
-### Prerequisites : 
+## Prerequisites : 
 
 1. ESP32 dev board x 1.
 2. SPDT Relay controller x 1.
 3. Jumper Wires.
 
-### Setup MicroPython in ESP32
+## Setup MicroPython in ESP32
 
 1. Install using pip: `pip install esptool` (You will need Python 3.7 or newer)
 
@@ -27,7 +27,7 @@ In this guide, we'll walk you through the steps of setting up MicroPython on you
 `esptool --chip esp32 --port <COM-PORT> --baud 460800 write_flash -z 0x1000 ESP32_GENERIC-20231005-v1.21.0.bin`
 
 
-### Test the Installation:
+## Test the Installation:
 
 1. Use a serial terminal program (e.g., PuTTY, CoolTerm, Thonny).
 
@@ -51,7 +51,7 @@ print("Hello, MicroPython!")
 
 Refer to the MicroPython documentation for details: [https://docs.micropython.org/en/latest/esp32/quickref.html](https://docs.micropython.org/en/latest/esp32/quickref.html)
 
-### Setup IDE
+## Setup IDE
 
 We are going to use **VS Code** with **Pymakr** extension to program our ESP32 with MicroPython. So let's setup **Pymakr** extension
 
@@ -67,7 +67,7 @@ Reload VS Code when prompted.
 
 Click the "Pymakr" icon in the left sidebar of VS Code.
 
-### Wiring
+## Wiring
 
 ![Sinric Pro esp8266 relay wiring]({{ site.github.url }}/public/img/sinric-pro-relay-esp32-switch.png) 
 
@@ -103,9 +103,9 @@ Once upload completes, you must perform a **Hard reset device**. Then ESP32 will
 
 Now your relay should turn on and off every 5 seconds. If the relay is working correctly, time to integrate with Sinric Pro.
 
-### Sinric Pro integration
+## Sinric Pro integration
 
-### Step 1 : Create a new device in Sinric Pro
+## Step 1 : Create a new device in Sinric Pro
 
 * [Login](http://portal.sinric.pro) to your Sinric Pro account, go to **Devices** menu on your left and click **Add Device** button (On top left).
 * Enter the device name **Switch**, description **My First Switch** and select the device type as **Switch**.
@@ -127,9 +127,9 @@ To receive push notifications when your device goes online or offline, enable th
 
 * Copy the **Device Id**, **App Key** and **App Secret** ***Keep these values secure. DO NOT SHARE THEM ON PUBLIC FORUMS !***
 
-### Step 2 : Coding 
+## Step 2 : Coding 
 
-#### 2.1 Install Sinric Pro MicroPython Library
+### 2.1 Install Sinric Pro MicroPython Library
 
 Using mpremote:
 
@@ -146,7 +146,7 @@ mip.install("github:sinricpro/micropython-sinricpro-sdk")`
 
 ![Sinric Pro MicroPython SDK installtion]({{ site.github.url }}/public/img/sinricpro-micropython-install.png)
 
-#### 2.2 Complete Code
+### 2.2 Complete Code
 
 Paste the following code in `main.py`
 
@@ -236,10 +236,10 @@ That's it.
 
 Now the device is connected to Sinric Pro server and you can control it via Sinric Pro App, Alexa Skill, Google Home Action or SmartThings
 
-### Related tutorials
+## Related tutorials
 
-- [How to control an ESP32 or ESP8266 with Alexa and Google Home]({{ site.github.url }}/pages/tutorials/general/esp32-esp8266-alexa-google-home.html)
-- [Relay with MicroPython on Raspberry Pi Pico W (Thonny)]({{ site.github.url }}/pages/tutorials/switch/micropython/how-to-turn-on-and-off-a-relay-using-micropython-raspberry-pi-picow-with-thonny.html)
-- [Switch tutorial part 1: turn a relay on and off]({{ site.github.url }}/pages/tutorials/switch/part-1.html)
+- [How to control an ESP32 or ESP8266 with Alexa and Google Home]({{ site.github.url }}/pages/tutorials/general/esp32-esp8266-alexa-google-home)
+- [Relay with MicroPython on Raspberry Pi Pico W (Thonny)]({{ site.github.url }}/pages/tutorials/switch/micropython/how-to-turn-on-and-off-a-relay-using-micropython-raspberry-pi-picow-with-thonny)
+- [Switch tutorial part 1: turn a relay on and off]({{ site.github.url }}/pages/tutorials/switch/part-1)
 
 > This document is open source. See a typo? Please create an [issue](https://github.com/sinricpro/help-docs)

@@ -7,7 +7,7 @@ description: Construye un interruptor regulable con un ESP32 y un módulo dimmer
 
 En esta sección te mostramos cómo crear un **interruptor regulable** con un **ESP32** y controlar después el brillo de la luz con **Amazon Alexa, GoogleHome o SmartThings**.
 
-### Requisitos previos : 
+## Requisitos previos : 
 
 1. ESP32.
 2. YYAC-3S.
@@ -17,12 +17,12 @@ En esta sección te mostramos cómo crear un **interruptor regulable** con un **
 
 **No todas las bombillas son regulables.** Revisa la etiqueta del fabricante para comprobar si la bombilla es regulable.
 
-### Breve introducción al YYAC-3S
+## Breve introducción al YYAC-3S
 
 El módulo YYAC-3S permite controlar el suministro de corriente alterna mediante PWM desde un Arduino, ESP8266, ESP32 o Pico W. Se puede usar para controlar la velocidad de motores de CA y el brillo de bombillas regulables. El circuito consta de un SCR y un optoacoplador en el lado de entrada. Esto impide que la corriente retorne al MCU y además lo aísla de tierra, lo que hace que su uso sea seguro. El módulo admite una entrada PWM de 0-255 y puede controlar tensión alterna de hasta 220 V con una corriente máxima de 3 A.
 
 
-### Cableado
+## Cableado
   
   ![High Voltage Connectors]({{ site.github.url }}/public/img/sinric_pro_motion_dimmer_switch_wiring.png) 
 
@@ -80,7 +80,7 @@ El Monitor serie de Arduino IDE mostrará la regulación de la bombilla así:
   <source src="{{ site.github.url }}/public/video/sinricpro-swith-with-dimmer-YYAC3S.mp4" type="video/mp4">
 </video>
 
-### Paso 1 : Crea un dispositivo nuevo en Sinric Pro
+## Paso 1 : Crea un dispositivo nuevo en Sinric Pro
 
 * [Inicia sesión](http://portal.sinric.pro) en tu cuenta de Sinric Pro, abre el menú **Devices** a la izquierda y haz clic en el botón **Add Device** (arriba a la izquierda).
 * Escribe el nombre del dispositivo **Dimmer**, la descripción **Dimmer** y selecciona el tipo de dispositivo **Switch With Dimming**.
@@ -95,13 +95,13 @@ El Monitor serie de Arduino IDE mostrará la regulación de la bombilla así:
 
 * Copia **Device Id**, **App Key** y **App Secret**. ***Mantén estos valores seguros. ¡NO LOS COMPARTAS EN FOROS PÚBLICOS!***
 
-### Paso 2 : Conéctate a Sinric Pro 
+## Paso 2 : Conéctate a Sinric Pro 
 
-#### Paso 2.1 Instala la librería Sinric Pro
+### Paso 2.1 Instala la librería Sinric Pro
 
 ![Sinric Pro install SinricPro library]({{ site.github.url }}/public/img/sinricpro_arduinoIDE-library-manager.png)
 
-#### 2.2 Código completo
+### 2.2 Código completo
   
 
 ```cpp
@@ -238,7 +238,7 @@ Ahora deberías poder controlar el nivel de brillo desde las apps de Alexa, Goog
 ![Sinric Pro dimmer with Alexa, SmartThings]({{ site.github.url }}/public/img/sinric_pro_switch_with_dimmer_alexa_google_home_smartthings.png)
 
 
-### Solución de problemas
+## Solución de problemas
 
 - ¿No se regula? Revisa la etiqueta del fabricante para comprobar si la bombilla es regulable.
 
@@ -250,14 +250,14 @@ Ahora deberías poder controlar el nivel de brillo desde las apps de Alexa, Goog
 
 El LED de arriba se enciende cuando el módulo recibe la señal PWM del MCU. 
 
-- Consulta nuestra página [Troubleshooting]({{ site.github.url }}/es/pages/troubleshooting.es.html) para más detalles.
+- Consulta nuestra página [Troubleshooting]({{ site.github.url }}/es/pages/troubleshooting.es) para más detalles.
 
  
 
-### Tutoriales relacionados
+## Tutoriales relacionados
 
-- [Cómo controlar un ESP32 o ESP8266 con Alexa y Google Home]({{ site.github.url }}/es/pages/tutorials/general/esp32-esp8266-alexa-google-home.es.html)
-- [Interruptor regulable con un dimmer AC RobotDyn]({{ site.github.url }}/es/pages/tutorials/dimmable-switch/robotdyn-ac-light-dimmer.es.html)
-- [Tira LED RGB (5050)]({{ site.github.url }}/es/pages/tutorials/light/LED-Stripe-5050.es.html)
+- [Cómo controlar un ESP32 o ESP8266 con Alexa y Google Home]({{ site.github.url }}/es/pages/tutorials/general/esp32-esp8266-alexa-google-home.es)
+- [Interruptor regulable con un dimmer AC RobotDyn]({{ site.github.url }}/es/pages/tutorials/dimmable-switch/robotdyn-ac-light-dimmer.es)
+- [Tira LED RGB (5050)]({{ site.github.url }}/es/pages/tutorials/light/LED-Stripe-5050.es)
 
 > Este documento es de código abierto. ¿Has visto una errata? Por favor, crea un [issue](https://github.com/sinricpro/help-docs)

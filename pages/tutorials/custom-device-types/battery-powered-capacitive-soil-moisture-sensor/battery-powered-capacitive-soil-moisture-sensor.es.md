@@ -10,7 +10,7 @@ En esta parte te guiamos para construir un **sensor de humedad de suelo capaciti
 Completa primero el tutorial [Sensor de humedad de suelo capacitivo](https://help.sinric.pro/pages/tutorials/custom-device-types/capacitive-soil-moisture-sensor/HW-390.html) para entender cómo configurar el sensor de humedad de suelo con Sinric Pro.
 
 
-#### Código completo
+### Código completo
 
 ```cpp
 /*
@@ -174,14 +174,14 @@ void loop() {
 [Ver este código en GitHub Gist](https://gist.github.com/kakopappa/b9c2869a449420824fa66522db1bb6f6)
 
 
-### Solución de problemas
-1. Consulta nuestra página de [Solución de problemas]({{ site.github.url }}/es/pages/troubleshooting.es.html) para más detalles.
+## Solución de problemas
+1. Consulta nuestra página de [Solución de problemas]({{ site.github.url }}/es/pages/troubleshooting.es) para más detalles.
  
 
-### Tutoriales relacionados
+## Tutoriales relacionados
 
-- [Cómo controlar un ESP32 o ESP8266 con Alexa y Google Home]({{ site.github.url }}/es/pages/tutorials/general/esp32-esp8266-alexa-google-home.es.html)
-- [Sensor de humedad de suelo capacitivo (HW-390)]({{ site.github.url }}/es/pages/tutorials/custom-device-types/capacitive-soil-moisture-sensor/HW-390.es.html)
-- [Nivel de tanque de agua con un sensor ultrasónico HC-SR04]({{ site.github.url }}/es/pages/tutorials/custom-device-types/ultrasonic-sensor/HC-SR04.es.html)
+- [Cómo controlar un ESP32 o ESP8266 con Alexa y Google Home]({{ site.github.url }}/es/pages/tutorials/general/esp32-esp8266-alexa-google-home.es)
+- [Sensor de humedad de suelo capacitivo (HW-390)]({{ site.github.url }}/es/pages/tutorials/custom-device-types/capacitive-soil-moisture-sensor/HW-390.es)
+- [Nivel de tanque de agua con un sensor ultrasónico HC-SR04]({{ site.github.url }}/es/pages/tutorials/custom-device-types/ultrasonic-sensor/HC-SR04.es)
 
 > Este documento es de código abierto. ¿Ves un error? Por favor, crea una [incidencia](https://github.com/sinricpro/help-docs)

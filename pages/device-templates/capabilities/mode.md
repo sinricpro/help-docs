@@ -15,7 +15,7 @@ For example, you can use Mode capability for:
 
 Each mode has multiple possible settings, but only one can be selected at a time; eg: a dryer cannot be in "delicate," "normal," and "heavy duty" mode simultaneously
 
-#### Supports
+### Supports
  - [x]  Alexa
  - [x]  Google Home
  - [ ]  SmartThings
@@ -34,11 +34,11 @@ Each mode has multiple possible settings, but only one can be selected at a time
 
 * **Modes**: List of values for mode. eg: low, medium, high
 
-### Alexa 
+## Alexa 
 
 This capabiliy is mapped to Alexa interface [ModeController](https://developer.amazon.com/en-US/docs/alexa/device-apis/alexa-modecontroller.html)
 
-#### Utterances
+### Utterances
 
 <!-- Alexa Language Tabs -->
 <div class="tab">
@@ -117,11 +117,11 @@ This capabiliy is mapped to Alexa interface [ModeController](https://developer.a
     <p>Alexa, aumenta la temperatura en la lavadora.</p>
 </div>
 
-### Google Home
+## Google Home
 
 This capability is mapped to Google Home [modes](https://developers.home.google.com/cloud-to-cloud/traits/modes) trait
 
-#### Utterances
+### Utterances
 
 <!-- Google Home Language Tabs -->
 <div class="tab">

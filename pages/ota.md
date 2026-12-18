@@ -311,4 +311,4 @@ You can find the complete example code here:
 [https://github.com/sinricpro/esp8266-esp32-sdk/tree/master/examples/OTAUpdate](https://github.com/sinricpro/esp8266-esp32-sdk/tree/master/examples/OTAUpdate)
 
 
-If you are looking for local WiFI OTA Update [here]({{ site.github.url }}/pages/ota-updates/local-wifi-ota-update.html)
+If you are looking for local WiFI OTA Update [here]({{ site.github.url }}/pages/ota-updates/local-wifi-ota-update)

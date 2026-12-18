@@ -6,18 +6,18 @@ description: Media Control capability for Sinric Pro device templates. Play, pau
 
 The Media Control capability in SinricPro device templates allows you to control devices that can play, stop, and navigate playback for audio or video content.
 
-#### Supports
+### Supports
  - [x]  Alexa
  - [ ]  Google Home
  - [ ]  SmartThings
  - [x]  SinricPro Portal
  - [x]  SinricPro App
 
-### Alexa 
+## Alexa 
 
 This capabiliy is mapped to Alexa interface [PlaybackController](https://developer.amazon.com/en-US/docs/alexa/device-apis/alexa-playbackcontroller.html)
 
-#### Utterances
+### Utterances
 
 <!-- Alexa Language Tabs -->
 <div class="tab">
@@ -153,7 +153,7 @@ This capabiliy is mapped to Alexa interface [PlaybackController](https://develop
     <p>Alexa, para.</p>
 </div>
 
-### Google Home
+## Google Home
 
 Not Supported
 

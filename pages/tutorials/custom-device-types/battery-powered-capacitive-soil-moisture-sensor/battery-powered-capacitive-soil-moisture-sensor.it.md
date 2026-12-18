@@ -10,7 +10,7 @@ In questa parte ti guidiamo nella costruzione di un **sensore capacitivo di umid
 Completa prima il tutorial [Sensore capacitivo di umidità del terreno](https://help.sinric.pro/pages/tutorials/custom-device-types/capacitive-soil-moisture-sensor/HW-390.html) per capire come configurare il sensore di umidità del terreno con Sinric Pro.
 
 
-#### Codice completo
+### Codice completo
 
 ```cpp
 /*
@@ -174,14 +174,14 @@ void loop() {
 [Vedi questo codice su GitHub Gist](https://gist.github.com/kakopappa/b9c2869a449420824fa66522db1bb6f6)
 
 
-### Risoluzione dei problemi
-1. Per maggiori dettagli consulta la nostra pagina [Risoluzione dei problemi]({{ site.github.url }}/it/pages/troubleshooting.it.html).
+## Risoluzione dei problemi
+1. Per maggiori dettagli consulta la nostra pagina [Risoluzione dei problemi]({{ site.github.url }}/it/pages/troubleshooting.it).
  
 
-### Tutorial correlati
+## Tutorial correlati
 
-- [Come controllare un ESP32 o ESP8266 con Alexa e Google Home]({{ site.github.url }}/it/pages/tutorials/general/esp32-esp8266-alexa-google-home.it.html)
-- [Sensore capacitivo di umidità del terreno (HW-390)]({{ site.github.url }}/it/pages/tutorials/custom-device-types/capacitive-soil-moisture-sensor/HW-390.it.html)
-- [Livello di un serbatoio d'acqua con un sensore a ultrasuoni HC-SR04]({{ site.github.url }}/it/pages/tutorials/custom-device-types/ultrasonic-sensor/HC-SR04.it.html)
+- [Come controllare un ESP32 o ESP8266 con Alexa e Google Home]({{ site.github.url }}/it/pages/tutorials/general/esp32-esp8266-alexa-google-home.it)
+- [Sensore capacitivo di umidità del terreno (HW-390)]({{ site.github.url }}/it/pages/tutorials/custom-device-types/capacitive-soil-moisture-sensor/HW-390.it)
+- [Livello di un serbatoio d'acqua con un sensore a ultrasuoni HC-SR04]({{ site.github.url }}/it/pages/tutorials/custom-device-types/ultrasonic-sensor/HC-SR04.it)
 
 > Questo documento è open source. Hai trovato un errore? Crea una [issue](https://github.com/sinricpro/help-docs)

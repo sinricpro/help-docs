@@ -7,7 +7,7 @@ description: Controlla una striscia LED RGB 5050 con un ESP32 o ESP8266 tramite 
 
 In questa sezione vedremo come realizzare una striscia luminosa a LED con **ESP32** o **ESP8266** e come controllarla poi tramite **Amazon Alexa, Google Home o SmartThings**.
 
-### Prerequisiti : 
+## Prerequisiti : 
 
 1. ESP32, ESP8266 x 1.
 2. MOSFET IRF540N, MOSFET STP16nF06L, transistor NPN S8050 o transistor NPN BC337 x 3 
@@ -18,7 +18,7 @@ In questo tutorial useremo transistor NPN BC337.
 
 ![Sinric Pro light strip 5050 wiring]({{ site.github.url }}/public/img/sinric_pro_light_5050-led-strip-wiring.jpg) 
 
-### Breve introduzione alle strisce LED 5050
+## Breve introduzione alle strisce LED 5050
 Le strisce LED 5050 sono un tipo di striscia LED composta da singoli LED raggruppati a tre a tre. Ogni gruppo di tre LED è detto pixel. I pixel sono disposti su una striscia lunga e sottile, che puoi tagliare alla lunghezza che ti serve. Le strisce LED 5050 sono disponibili in vari colori, tra cui rosso, verde, blu, bianco e giallo. Si possono acquistare anche con diversi livelli di luminosità. Le strisce LED 5050 sono strisce economiche dall'aspetto simile alle più costose strisce Neopixel. Tuttavia, i LED delle strisce 5050 non si possono controllare singolarmente. Questo significa che puoi usare un solo colore alla volta per l'intera striscia.
 
 
@@ -32,7 +32,7 @@ Ecco una tabella che riassume le principali differenze tra le strisce LED 5050 e
 | Animazioni|    Limitate alle animazioni più comuni, come cambio colore e regolazione della luminosità  | Sono possibili animazioni complesse con i singoli LED
  
 
-### Piedinatura della striscia LED RGB 5050
+## Piedinatura della striscia LED RGB 5050
 
 Una striscia RGB 5050 standard (non indirizzabile) ha **4 piazzole**: una piazzola positiva comune e una piazzola per ogni colore.
 
@@ -48,7 +48,7 @@ Una striscia RGB 5050 standard (non indirizzabile) ha **4 piazzole**: una piazzo
 - Controlla la tensione stampata sulla striscia. Le strisce a 5V e a 12V hanno lo stesso aspetto.
 - "5050" indica le dimensioni del package di ogni LED: 5,0 mm x 5,0 mm. Ogni package contiene un LED rosso, uno verde e uno blu.
 
-### Cablaggio
+## Cablaggio
 
 ![Sinric Pro light strip 5050 wiring]({{ site.github.url }}/public/img/sinric_pro_light_5050-led-strip.png) 
 ![Sinric Pro light strip 5050 wiring]({{ site.github.url }}/public/img/sinric_pro_light_5050-led-strip-wiring-without-strip.jpg) 
@@ -173,7 +173,7 @@ La striscia LED cambierà colore in questo modo:
 </video>
 
  
-### Passo 1 : Crea un nuovo dispositivo in Sinric Pro
+## Passo 1 : Crea un nuovo dispositivo in Sinric Pro
 
 * [Accedi](http://portal.sinric.pro) al tuo account Sinric Pro, apri il menu **Devices** a sinistra e fai clic sul pulsante **Add Device** (in alto a sinistra).
 * Inserisci il nome del dispositivo **LED strip**, la descrizione **My LED strip** e seleziona il tipo di dispositivo **Smart Light Bulb**.
@@ -190,13 +190,13 @@ La striscia LED cambierà colore in questo modo:
 
 * Copia **Device Id**, **App Key** e **App Secret** ***Tieni questi valori al sicuro. NON CONDIVIDERLI SU FORUM PUBBLICI !***
 
-### Passo 2 : Collegati a Sinric Pro 
+## Passo 2 : Collegati a Sinric Pro 
 
-#### Passo 2.1 Installa la libreria Sinric Pro
+### Passo 2.1 Installa la libreria Sinric Pro
 
 ![Sinric Pro install SinricPro library]({{ site.github.url }}/public/img/sinricpro_arduinoIDE-library-manager.png)
 
-#### 2.2 Codice completo
+### 2.2 Codice completo
   
 
 ```cpp
@@ -395,19 +395,19 @@ Ora dovresti riuscire a controllarla anche tramite Alexa, Google Home e SmartThi
  
 
 
-### Risoluzione dei problemi
+## Risoluzione dei problemi
 
 1. Usa un alimentatore in grado di fornire corrente sufficiente per la striscia LED. Le strisce LED possono assorbire molta corrente, quindi è importante usare un alimentatore che fornisca abbastanza corrente per le esigenze della striscia.
 
-2. Per maggiori dettagli consulta la nostra pagina [Risoluzione dei problemi]({{ site.github.url }}/it/pages/troubleshooting.it.html).
+2. Per maggiori dettagli consulta la nostra pagina [Risoluzione dei problemi]({{ site.github.url }}/it/pages/troubleshooting.it).
 
  
 
-### Tutorial correlati
+## Tutorial correlati
 
-- [Come controllare un ESP32 o ESP8266 con Alexa e Google Home]({{ site.github.url }}/it/pages/tutorials/general/esp32-esp8266-alexa-google-home.it.html)
-- [Interruttore dimmerabile con un dimmer AC RobotDyn]({{ site.github.url }}/it/pages/tutorials/dimmable-switch/robotdyn-ac-light-dimmer.it.html)
-- [Interruttore dimmerabile con un modulo YYAC-3S]({{ site.github.url }}/it/pages/tutorials/dimmable-switch/YYAC-3S.it.html)
-- [Tutorial Switch parte 1: accendere e spegnere un relè]({{ site.github.url }}/it/pages/tutorials/switch/part-1.it.html)
+- [Come controllare un ESP32 o ESP8266 con Alexa e Google Home]({{ site.github.url }}/it/pages/tutorials/general/esp32-esp8266-alexa-google-home.it)
+- [Interruttore dimmerabile con un dimmer AC RobotDyn]({{ site.github.url }}/it/pages/tutorials/dimmable-switch/robotdyn-ac-light-dimmer.it)
+- [Interruttore dimmerabile con un modulo YYAC-3S]({{ site.github.url }}/it/pages/tutorials/dimmable-switch/YYAC-3S.it)
+- [Tutorial Switch parte 1: accendere e spegnere un relè]({{ site.github.url }}/it/pages/tutorials/switch/part-1.it)
 
 > Questo documento è open source. Hai trovato un errore di battitura? Crea una [issue](https://github.com/sinricpro/help-docs)

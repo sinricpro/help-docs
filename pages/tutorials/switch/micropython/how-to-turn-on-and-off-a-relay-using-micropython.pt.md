@@ -7,13 +7,13 @@ description: Controle um relé com MicroPython em um ESP32 usando a extensão Py
 
 Neste guia, vamos orientá-lo através dos passos para configurar MicroPython no seu ESP32, criar um Interruptor Sinric Pro e finalmente controlá-lo com plataformas de casa inteligente como Alexa, Google Home e SmartThings
 
-### Pré-requisitos:
+## Pré-requisitos:
 
 1. Placa de desenvolvimento ESP32 x 1.
 2. Controlador de relé SPDT x 1.
 3. Cabos Jumper.
 
-### Configurar MicroPython no ESP32
+## Configurar MicroPython no ESP32
 
 1. Instalar usando pip: `pip install esptool` (Você precisará do Python 3.7 ou mais recente)
 
@@ -28,7 +28,7 @@ Neste guia, vamos orientá-lo através dos passos para configurar MicroPython no
 `esptool --chip esp32 --port <COM-PORT> --baud 460800 write_flash -z 0x1000 ESP32_GENERIC-20231005-v1.21.0.bin`
 
 
-### Testar a Instalação:
+## Testar a Instalação:
 
 1. Use um programa de terminal serial (ex: PuTTY, CoolTerm, Thonny).
 
@@ -52,7 +52,7 @@ e pressione Enter. Se bem-sucedido, você verá a mensagem impressa.
 
 Consulte a documentação do MicroPython para detalhes: [https://docs.micropython.org/en/latest/esp32/quickref.html](https://docs.micropython.org/en/latest/esp32/quickref.html)
 
-### Configurar IDE
+## Configurar IDE
 
 Vamos usar o **VS Code** com a extensão **Pymakr** para programar nosso ESP32 com MicroPython. Então vamos configurar a extensão **Pymakr**
 
@@ -68,7 +68,7 @@ Recarregue o VS Code quando solicitado.
 
 Clique no ícone "Pymakr" na barra lateral esquerda do VS Code.
 
-### Fiação
+## Fiação
 
 ![Sinric Pro esp8266 relay wiring]({{ site.github.url }}/public/img/sinric-pro-relay-esp32-switch.png) 
 
@@ -104,9 +104,9 @@ Uma vez que o upload seja concluído, você deve realizar um **Hard reset device
 
 Agora seu relé deve ligar e desligar a cada 5 segundos. Se o relé estiver funcionando corretamente, é hora de integrar com Sinric Pro.
 
-### Integração Sinric Pro
+## Integração Sinric Pro
 
-### Passo 1: Criar um novo dispositivo no Sinric Pro
+## Passo 1: Criar um novo dispositivo no Sinric Pro
 
 * [Faça login](http://portal.sinric.pro) na sua conta Sinric Pro, vá ao menu **Dispositivos** à esquerda e clique no botão **Adicionar Dispositivo** (no canto superior esquerdo).
 * Digite o nome do dispositivo **Interruptor**, descrição **Meu Primeiro Interruptor** e selecione o tipo de dispositivo como **Switch**.
@@ -128,9 +128,9 @@ Para receber notificações push quando seu dispositivo ficar online ou offline,
 
 * Copie o **ID do Dispositivo**, **Chave do App** e **Segredo do App** ***Mantenha esses valores seguros. NÃO OS COMPARTILHE EM FÓRUNS PÚBLICOS!***
 
-### Passo 2: Programação
+## Passo 2: Programação
 
-#### 2.1 Instalar a Biblioteca MicroPython Sinric Pro
+### 2.1 Instalar a Biblioteca MicroPython Sinric Pro
 
 Usando mpremote:
 
@@ -147,7 +147,7 @@ mip.install("github:sinricpro/micropython-sinricpro-sdk")
 
 ![Sinric Pro MicroPython SDK installtion]({{ site.github.url }}/public/img/sinricpro-micropython-install.png)
 
-#### 2.2 Código Completo
+### 2.2 Código Completo
 
 Cole o seguinte código em `main.py`
 

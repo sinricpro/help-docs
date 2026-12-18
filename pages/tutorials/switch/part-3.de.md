@@ -5,9 +5,9 @@ lang: de
 description: Steuere mehrere Relais mit mehreren Tastern auf einem ESP32 oder ESP8266, mit Alexa und Google Home.
 ---
 
-In diesem Abschnitt setzen wir [Teil 2]({{ site.github.url }}/de/pages/tutorials/switch/part-2.de.html) fort und fügen mehrere Relais und Taster hinzu
+In diesem Abschnitt setzen wir [Teil 2]({{ site.github.url }}/de/pages/tutorials/switch/part-2.de) fort und fügen mehrere Relais und Taster hinzu
 
-### Voraussetzungen : 
+## Voraussetzungen : 
 
 Folgende Komponenten werden benötigt.
 
@@ -19,9 +19,9 @@ Folgende Komponenten werden benötigt.
 | 10K Ohm Widerstand            |    4     | 
 | Jumper-Kabel                |    4     | 
  
-### Verdrahtung
+## Verdrahtung
  
-Wir verwenden die Pull-Down-Methode, um unsere Taster zu verdrahten. Wenn du nicht sicher bist, was das bedeutet, findest du weitere Details in [Teil 2]({{ site.github.url }}/de/pages/tutorials/switch/part-2.de.html).
+Wir verwenden die Pull-Down-Methode, um unsere Taster zu verdrahten. Wenn du nicht sicher bist, was das bedeutet, findest du weitere Details in [Teil 2]({{ site.github.url }}/de/pages/tutorials/switch/part-2.de).
 
 
 | MCU       | Pin     | Komponente     |
@@ -242,17 +242,17 @@ void loop()
 [Diesen Code auf GitHub Gist ansehen](https://gist.github.com/kakopappa/4c23e8fa19ffe37730cb0995dc2e15a9)
 
  
-### Fehlerbehebung
-Mögliche Lösungen für dein Problem findest du auf unserer Seite [Troubleshooting]({{ site.github.url }}/de/pages/troubleshooting.de.html).
+## Fehlerbehebung
+Mögliche Lösungen für dein Problem findest du auf unserer Seite [Troubleshooting]({{ site.github.url }}/de/pages/troubleshooting.de).
 
 
  
 
-### Verwandte Tutorials
+## Verwandte Tutorials
 
-- [ESP32 oder ESP8266 mit Alexa und Google Home steuern]({{ site.github.url }}/de/pages/tutorials/general/esp32-esp8266-alexa-google-home.de.html)
-- [Switch Tutorial Teil 1: ein Relais ein- und ausschalten]({{ site.github.url }}/de/pages/tutorials/switch/part-1.de.html)
-- [Switch Tutorial Teil 2: das Relais mit einem Taster umschalten]({{ site.github.url }}/de/pages/tutorials/switch/part-2.de.html)
-- [Module: mehrere Geräte auf einer Platine]({{ site.github.url }}/de/pages/modules.de.html)
+- [ESP32 oder ESP8266 mit Alexa und Google Home steuern]({{ site.github.url }}/de/pages/tutorials/general/esp32-esp8266-alexa-google-home.de)
+- [Switch Tutorial Teil 1: ein Relais ein- und ausschalten]({{ site.github.url }}/de/pages/tutorials/switch/part-1.de)
+- [Switch Tutorial Teil 2: das Relais mit einem Taster umschalten]({{ site.github.url }}/de/pages/tutorials/switch/part-2.de)
+- [Module: mehrere Geräte auf einer Platine]({{ site.github.url }}/de/pages/modules.de)
 
 > This document is open source. See a typo? Please create an [issue](https://github.com/sinricpro/help-docs)

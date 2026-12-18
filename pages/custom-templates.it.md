@@ -6,23 +6,23 @@ youtubeId: QJVbSPSztwY
 description: Crea il tuo tipo di dispositivo in Sinric Pro con i template di dispositivo. Trascina le capability e genera il codice per ESP32 ed ESP8266.
 ---
 
-### Introduzione 
+## Introduzione 
 
 I template di dispositivo (Device Templates) di SinricPro ti permettono di creare un tuo tipo di dispositivo trascinando le capability che descrivono le funzioni del tuo dispositivo IoT. Fanno da modello per creare tipi di dispositivo personalizzati in SinricPro. Puoi creare il tuo tipo di dispositivo combinando le capability seguenti.
 
 | Capability | | |
 |----------|----------|----------|
-| [Brightness (luminosità)]({{ site.github.url }}/pages/device-templates/capabilities/brightness.html) | [Channel (canale)]({{ site.github.url }}/pages/device-templates/capabilities/channel.html) | [Color (colore)]({{ site.github.url }}/pages/device-templates/capabilities/color.html) |
-| [Color Temperature (temperatura di colore)]({{ site.github.url }}/pages/device-templates/capabilities/color-temperature.html) | [Contact Sensor (sensore di contatto)]({{ site.github.url }}/pages/device-templates/capabilities/contact-sensor.html) | [Doorbell (campanello)]({{ site.github.url }}/pages/device-templates/capabilities/doorbell.html) |
-| [Equalizer (equalizzatore)]({{ site.github.url }}/pages/device-templates/capabilities/equalizer.html) | [Input Control (selezione ingresso)]({{ site.github.url }}/pages/device-templates/capabilities/input-control.html) | [Lock (serratura)]({{ site.github.url }}/pages/device-templates/capabilities/lock.html) |
-| [Media Control (controllo multimediale)]({{ site.github.url }}/pages/device-templates/capabilities/media-control.html) | [Mode (modalità)]({{ site.github.url }}/pages/device-templates/capabilities/mode.html) | [Motion Sensor (sensore di movimento)]({{ site.github.url }}/pages/device-templates/capabilities/motion-sensor.html) |
-| [Open Close (apertura/chiusura)]({{ site.github.url }}/pages/device-templates/capabilities/open-close.html) | [Percentage (percentuale)]({{ site.github.url }}/pages/device-templates/capabilities/percentage.html) | [Power (accensione)]({{ site.github.url }}/pages/device-templates/capabilities/power.html) |
-| [Power Level (livello di potenza)]({{ site.github.url }}/pages/device-templates/capabilities/power-level.html) | [Push Notification (notifica push)]({{ site.github.url }}/pages/device-templates/capabilities/push-notification.html) | [Range (intervallo)]({{ site.github.url }}/pages/device-templates/capabilities/range.html) |
-| [Setting (impostazione)]({{ site.github.url }}/pages/device-templates/capabilities/setting.html) | [Smart Button (pulsante smart)]({{ site.github.url }}/pages/device-templates/capabilities/smart-button.html) | [Start Stop (avvio/arresto)]({{ site.github.url }}/pages/device-templates/capabilities/start-stop.html) |
-| [Temperature Sensor (sensore di temperatura)]({{ site.github.url }}/pages/device-templates/capabilities/temperature-sensor.html) | [Thermostat (termostato)]({{ site.github.url }}/pages/device-templates/capabilities/thermostat.html) | [Toggle (commutatore)]({{ site.github.url }}/pages/device-templates/capabilities/toggle.html) |
-| [Volume]({{ site.github.url }}/pages/device-templates/capabilities/volume.html) | | |
+| [Brightness (luminosità)]({{ site.github.url }}/pages/device-templates/capabilities/brightness) | [Channel (canale)]({{ site.github.url }}/pages/device-templates/capabilities/channel) | [Color (colore)]({{ site.github.url }}/pages/device-templates/capabilities/color) |
+| [Color Temperature (temperatura di colore)]({{ site.github.url }}/pages/device-templates/capabilities/color-temperature) | [Contact Sensor (sensore di contatto)]({{ site.github.url }}/pages/device-templates/capabilities/contact-sensor) | [Doorbell (campanello)]({{ site.github.url }}/pages/device-templates/capabilities/doorbell) |
+| [Equalizer (equalizzatore)]({{ site.github.url }}/pages/device-templates/capabilities/equalizer) | [Input Control (selezione ingresso)]({{ site.github.url }}/pages/device-templates/capabilities/input-control) | [Lock (serratura)]({{ site.github.url }}/pages/device-templates/capabilities/lock) |
+| [Media Control (controllo multimediale)]({{ site.github.url }}/pages/device-templates/capabilities/media-control) | [Mode (modalità)]({{ site.github.url }}/pages/device-templates/capabilities/mode) | [Motion Sensor (sensore di movimento)]({{ site.github.url }}/pages/device-templates/capabilities/motion-sensor) |
+| [Open Close (apertura/chiusura)]({{ site.github.url }}/pages/device-templates/capabilities/open-close) | [Percentage (percentuale)]({{ site.github.url }}/pages/device-templates/capabilities/percentage) | [Power (accensione)]({{ site.github.url }}/pages/device-templates/capabilities/power) |
+| [Power Level (livello di potenza)]({{ site.github.url }}/pages/device-templates/capabilities/power-level) | [Push Notification (notifica push)]({{ site.github.url }}/pages/device-templates/capabilities/push-notification) | [Range (intervallo)]({{ site.github.url }}/pages/device-templates/capabilities/range) |
+| [Setting (impostazione)]({{ site.github.url }}/pages/device-templates/capabilities/setting) | [Smart Button (pulsante smart)]({{ site.github.url }}/pages/device-templates/capabilities/smart-button) | [Start Stop (avvio/arresto)]({{ site.github.url }}/pages/device-templates/capabilities/start-stop) |
+| [Temperature Sensor (sensore di temperatura)]({{ site.github.url }}/pages/device-templates/capabilities/temperature-sensor) | [Thermostat (termostato)]({{ site.github.url }}/pages/device-templates/capabilities/thermostat) | [Toggle (commutatore)]({{ site.github.url }}/pages/device-templates/capabilities/toggle) |
+| [Volume]({{ site.github.url }}/pages/device-templates/capabilities/volume) | | |
 
-### Limitazioni
+## Limitazioni
 Il numero di capability che puoi aggiungere dipende dal totale delle tue licenze. Ogni licenza ti permette di aggiungere una capability al tuo tipo di dispositivo personalizzato.
 
 Quando ti registri, l'abbonamento iniziale include 3 dispositivi e ti permette quindi di aggiungere 3 capability.
@@ -31,13 +31,13 @@ Aggiungendo un altro abbonamento per 1 dispositivo arrivi a 5 dispositivi e puoi
 
 Per aumentare le capability disponibili ti basta acquistare altre licenze per dispositivo.
 
-### Come si crea un tipo di dispositivo personalizzato? 
+## Come si crea un tipo di dispositivo personalizzato? 
 
 Creiamo un tipo di dispositivo personalizzato chiamato **Washing Machine** (lavatrice): vediamo come definire diverse modalità di lavaggio, come *Hot, Warm e Cold* (caldo, tiepido e freddo), come generare il codice e come controllarlo con Amazon Alexa e Google Home.
 
-##### Altri tutorial: [Umidità del terreno]({{ site.github.url }}/it/pages/tutorials/custom-device-types/capacitive-soil-moisture-sensor/HW-390.it.html), [Indicatore del livello dell'acqua]({{ site.github.url }}/it/pages/tutorials/custom-device-types/ultrasonic-sensor/HC-SR04.it.html), [Sensore d'acqua]({{ site.github.url }}/it/pages/tutorials/custom-device-types/water-sensor/flood-leak-rain-sensor.it.html), [Sensore di qualità dell'aria: MQ135]({{ site.github.url }}/it/pages/tutorials/air-quality-sensors/mq135.it.html), [Sensore di gas]({{ site.github.url }}/it/pages/tutorials/custom-device-types/alcohol-sensor/MQ-3.it.html)
+#### Altri tutorial: [Umidità del terreno]({{ site.github.url }}/it/pages/tutorials/custom-device-types/capacitive-soil-moisture-sensor/HW-390.it), [Indicatore del livello dell'acqua]({{ site.github.url }}/it/pages/tutorials/custom-device-types/ultrasonic-sensor/HC-SR04.it), [Sensore d'acqua]({{ site.github.url }}/it/pages/tutorials/custom-device-types/water-sensor/flood-leak-rain-sensor.it), [Sensore di qualità dell'aria: MQ135]({{ site.github.url }}/it/pages/tutorials/air-quality-sensors/mq135.it), [Sensore di gas]({{ site.github.url }}/it/pages/tutorials/custom-device-types/alcohol-sensor/MQ-3.it)
 
-### Passo 1: Crea il template di dispositivo Washing Machine
+## Passo 1: Crea il template di dispositivo Washing Machine
 
 * [Accedi](http://portal.sinric.pro) al tuo account Sinric Pro.
 
@@ -83,7 +83,7 @@ Creiamo un tipo di dispositivo personalizzato chiamato **Washing Machine** (lava
 ![Sinric Pro device capabilities]({{ site.github.url }}/public/img/create-device-template.gif)
 
    
-### Passo 2 : Crea il dispositivo Washing Machine
+## Passo 2 : Crea il dispositivo Washing Machine
 
 Ora creiamo un dispositivo a partire dal template di dispositivo creato prima.
 
@@ -103,7 +103,7 @@ Ora creiamo un dispositivo a partire dal template di dispositivo creato prima.
 
 ![Sinric Pro create a device from template]({{ site.github.url }}/public/img/sinric-pro-create-device-from-template.png)
 
-### Passo 3 : Genera il codice per il dispositivo Washing Machine
+## Passo 3 : Genera il codice per il dispositivo Washing Machine
 
 ![Sinric Pro code generator]({{ site.github.url }}/public/img/sinric-pro-generate-code.png)
 
@@ -118,7 +118,7 @@ versione più recente dell'SDK Sinric Pro (v2.9.0). In caso contrario potresti v
  
 Quando cerchi i dispositivi in Alexa o Google, compare il dispositivo Washing Machine
 
-### Passo 4 : Annunci vocali!
+## Passo 4 : Annunci vocali!
 
 ✅ Come funziona:
 

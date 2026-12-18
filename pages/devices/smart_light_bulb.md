@@ -36,16 +36,16 @@ Now let's complete the setup process. To do that, you must update the sample ske
 - Copy the selected App key and App Secret in the Step 5 above.
 - Copy the device's ID from Sinric -> Devices.
 
-#### Tutorial
+## Tutorial
 - Coming soon
 
-#### Sinric Pro C++ SDK: 
+## Sinric Pro C++ SDK: 
 Complete Arduino/ESP8266/ESP32 example is available [here](https://github.com/sinricpro/esp8266-esp32-sdk/tree/master/examples/Light)
 
-#### Sinric Pro Python SDK: 
+## Sinric Pro Python SDK: 
 Complete Python example is available [here](https://github.com/sinricpro/python-examples/tree/master/pro_light_example/app.py) 
 
-#### Supported Sinrc Pro actions
+## Supported Sinrc Pro actions
 - [setPowerState](https://github.com/sinricpro/sample_messages/blob/master/01_PowerState/01_setPowerState/)
 - [setBrightness](https://github.com/sinricpro/sample_messages/tree/master/03_Brightness/01_setBrightness)
 - [adjustBrightness](https://github.com/sinricpro/sample_messages/tree/master/03_Brightness/02_adjustBrightness)
@@ -54,14 +54,14 @@ Complete Python example is available [here](https://github.com/sinricpro/python-
 - [increaseColorTemperature](https://github.com/sinricpro/sample_messages/tree/master/05_ColorTemperature/02_increaseColorTemperature)
 - [decreaseColorTemperature](https://github.com/sinricpro/sample_messages/tree/master/05_ColorTemperature/03_decreaseColorTemperature)
 
-#### Supported Alexa capabilities
+## Supported Alexa capabilities
 - [Alexa.PowerController](https://developer.amazon.com/docs/device-apis/alexa-powercontroller.html)
 - [Alexa.BrightnessController](https://developer.amazon.com/docs/device-apis/alexa-brightnesscontroller.html)
 - [Alexa.ColorController](https://developer.amazon.com/docs/device-apis/alexa-colorcontroller.html)
 - [Alexa.ColorTemperatureController](https://developer.amazon.com/docs/device-apis/alexa-colortemperaturecontroller.html)
 - [Alexa.BrightnessController](https://developer.amazon.com/docs/device-apis/alexa-brightnesscontroller.html)
 
-####  Supported Google Home Traits
+##  Supported Google Home Traits
 - Coming soon
 
 > This document is open source. See a typo? Please create an [issue](https://github.com/sinricpro/help-docs)

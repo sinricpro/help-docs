@@ -7,7 +7,7 @@ description: Sinric Pro REST API guide. Create an API key, authenticate, list de
 
 SinricPro uses REST for its API. This means it uses JSON for data exchange and follows common HTTP practices for communication.
 
-### Authentication : 
+## Authentication : 
 
 To interact with the SinricPro API, you'll need an API key. You can create and manage your API keys within the SinricPro Dashboard under the Credentials section. To create a new API Key click [here](https://portal.sinric.pro/credential/new/apikey)
 
@@ -15,7 +15,7 @@ To interact with the SinricPro API, you'll need an API key. You can create and m
 ![Sinric Pro - Create a new API key]({{ site.github.url }}/public/img/sinricpro-create-new-api-key.png)
  
 
-#### Get all devices
+### Get all devices
 
 *Request*
 
@@ -37,7 +37,7 @@ curl -H "X-SINRIC-API-KEY: {YOUR-API-KEY-HERE}" https://api.sinric.pro/api/v1/de
 ```
 
 
-#### Get a device
+### Get a device
 
 *Request*
 
@@ -59,7 +59,7 @@ curl -H "X-SINRIC-API-KEY: {YOUR-API-KEY-HERE}" https://api.sinric.pro/api/v1/de
 ```
 
 
-#### Turn on a device
+### Turn on a device
 
 *Request*
 
@@ -82,7 +82,7 @@ Note: `value` is a string. Use `JSON.stringify()`
 ```
  
 
-#### Listening to device state changes
+### Listening to device state changes
 
 SinricPro prioritizes speed and avoids blocking. All command requests are queued and handled asynchronously, meaning the response might not be immediate. To receive confirmation or continuously monitor device status, subscribe to updates through our SSE (Server-Sent Events) endpoint.
 
@@ -105,7 +105,7 @@ curl -N --http2 -H "Accept:text/event-stream" -H "X-SINRIC-API-KEY: {YOUR-API-KE
 ```
 
 
-#### Open Garage door 
+### Open Garage door 
 
 *Request*
 
@@ -118,7 +118,7 @@ curl --location 'https://api.sinric.pro/api/v1/devices/{device_id}/action' \
 
 Note: `value` is a string. Use `JSON.stringify()`
 
-#### Open Blinds
+### Open Blinds
 
 *Request*
 
@@ -131,7 +131,7 @@ curl --location 'https://api.sinric.pro/api/v1/devices/{device_id}/action' \
 
 Note: `value` is a string. Use `JSON.stringify()`
 
-#### Trigger doorbell
+### Trigger doorbell
 
 *Request*
 
@@ -145,7 +145,7 @@ curl --location 'https://api.sinric.pro/api/v1/devices/{device_id}/action' \
 Note: `value` is a string. Use `JSON.stringify()`
 
 
-#### Custom Device Type with Range or Mode
+### Custom Device Type with Range or Mode
 
 Note: capabilities like **Range** or **Mode** requires additional `instanceId` parameter
 
@@ -169,7 +169,7 @@ curl --location 'https://api.sinric.pro/api/v1/devices/{device_id}/action' \
 
 Note: `value` is a string. Use `JSON.stringify()`
 
-#### Find devices in your account
+### Find devices in your account
 
 *Request*
 
@@ -190,5 +190,5 @@ Complete API endpoints are available [here](https://apidocs.sinric.pro/)
 
 Looking for more examples ?
 
- - [IFTTT]({{ site.github.url }}/pages/ifttt.html)  
- - [Apple Shortcuts]({{ site.github.url }}/pages/apple-shortcuts.html)
+ - [IFTTT]({{ site.github.url }}/pages/ifttt)  
+ - [Apple Shortcuts]({{ site.github.url }}/pages/apple-shortcuts)

@@ -6,13 +6,13 @@ categories:
     - "actions"
 ---
 
-#### Payload Version : 2 
+## Payload Version : 2 
 
-#### Alexa Interfaces
+## Alexa Interfaces
  
-##### Alexa utterances  
+### Alexa utterances  
 
-#### Sinric Pro samples
+## Sinric Pro samples
 [Request]()
 [Response]()
 [Event]()

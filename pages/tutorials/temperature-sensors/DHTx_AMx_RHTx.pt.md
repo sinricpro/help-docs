@@ -7,18 +7,18 @@ description: Conecte um sensor de temperatura e umidade DHT11, DHT22, AM2302 ou 
 
 Nesta seção vamos criar um **Sensor de Temperatura** usando **ESP32**, **ESP8266** e depois visualizar a temperatura via **Alexa, Google Home ou SmartThings**.
 
-### Pré-requisitos:
+## Pré-requisitos:
 
 1. ESP32, ESP8266 x 1.
 2. DHT11 ou DHT22, AM2302, RHT03 x 1.
 3. Cabos Jumper.
 
-### Introdução rápida ao Sensor de Temperatura
+## Introdução rápida ao Sensor de Temperatura
 
 As séries DHT e AM são sensores digitais de baixo custo para detectar temperatura e umidade. Ele usa um sensor de umidade capacitivo e um termistor para medir o ar ambiente e então emite um sinal digital no pino de dados.
 
 
-### Fiação
+## Fiação
 
 ![Sinric Pro esp8266 DHT22 wiring]({{ site.github.url }}/public/img/sinric_pro_temperature_sensor_dht_tutorial.png) 
 
@@ -31,7 +31,7 @@ Nota: Alguns sensores DHT22 não vêm com um resistor pull-up, então você pode
 | ESP8266   |    14 (D5)    |
 
 
-### Configurar biblioteca arduino-DHT
+## Configurar biblioteca arduino-DHT
 
 Vamos usar a biblioteca [arduino-DHT](https://github.com/markruys/arduino-DHT) para ler a temperatura e umidade do nosso sensor. Vá para [arduino-DHT](https://github.com/markruys/arduino-DHT) e baixe a biblioteca como arquivo zip.
 
@@ -87,7 +87,7 @@ O Monitor Serial do Arduino IDE mostrará a temperatura atual assim
 
 ![Sinric Pro DHT Temperature Sensor]({{ site.github.url }}/public/img/sinric_pro_temperature_sensor_dht_sensor_readings.png)
 
-### Passo 1: Criar um novo dispositivo no Sinric Pro
+## Passo 1: Criar um novo dispositivo no Sinric Pro
 
 * [Faça login](http://portal.sinric.pro) na sua conta Sinric Pro, vá ao menu **Dispositivos** à esquerda e clique no botão **Adicionar Dispositivo** (no canto superior esquerdo).
 * Digite o nome do dispositivo **Sensor de Temperatura**, descrição **Meu Sensor de Temperatura** e selecione o tipo de dispositivo como **Temperature Sensor**.
@@ -108,15 +108,15 @@ Você pode definir o limite aqui para receber uma notificação push via aplicat
 
 * Copie o **ID do Dispositivo**, **Chave do App** e **Segredo do App** ***Mantenha esses valores seguros. NÃO OS COMPARTILHE EM FÓRUNS PÚBLICOS!***
 
-### Passo 2: Conectar ao Sinric Pro
+## Passo 2: Conectar ao Sinric Pro
 
-#### Passo 2.1 Instalar a Biblioteca Sinric Pro
+### Passo 2.1 Instalar a Biblioteca Sinric Pro
 
 ![Sinric Pro install SinricPro library]({{ site.github.url }}/public/img/sinricpro_arduinoIDE-library-manager.png)
 
 Você pode **gerar o código** usando o recurso **Zero Code** ou escrevê-lo você mesmo. Se você não tem experiência em programação, recomendamos usar o recurso Zero Code no Portal para gerar o código, baixar e carregar.
 
-#### 2.2 Código Completo
+### 2.2 Código Completo
   
 
 ```cpp
@@ -272,7 +272,7 @@ Alexa, Google Home e SmartThings
 
 Note que o aplicativo Google Home mostra o sensor de temperatura como um Termostato devido às limitações do Google Home.
 
-### Solução de Problemas
+## Solução de Problemas
 
 1. error: no matching function for call to 'DHT::DHT()' ou error: 'class DHT' has no member named 'getMinimumSamplingPeriod'
 
@@ -282,7 +282,7 @@ Note que o aplicativo Google Home mostra o sensor de temperatura como um Termost
 
     **Solução**: Certifique-se de que a biblioteca DHT correta está instalada.
 
-2. Consulte nossa página de [Solução de Problemas]({{ site.github.url }}/pt/pages/troubleshooting.pt.html) para mais detalhes.
+2. Consulte nossa página de [Solução de Problemas]({{ site.github.url }}/pt/pages/troubleshooting.pt) para mais detalhes.
 
 
  

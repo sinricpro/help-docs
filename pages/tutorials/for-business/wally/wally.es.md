@@ -11,7 +11,7 @@ Ten en cuenta que **solo son compatibles los Espressif ESP32, ESP32C3 y ESP32S3*
 
 ![Sinric Pro sinricpro wally]({{ site.github.url }}/public/img/sinricpro-wally.png)
 
-#### Configura el perfil del producto
+## Configura el perfil del producto
 
 1. Inicia sesión en tu [cuenta Business](https://biz-portal.sinric.pro/)
 
@@ -65,7 +65,7 @@ Puedes encontrar el código de ejemplo completo aquí:
 
 [https://github.com/sinricpro/esp32-business-sdk/tree/master/examples/Wally](https://github.com/sinricpro/esp32-business-sdk/tree/master/examples/Wally)
 
-#### Ahora puedes configurar el producto con la app de Sinric Pro
+## Ahora puedes configurar el producto con la app de Sinric Pro
 
 1. Descarga la app de Sinric Pro desde Google Play o App Store.
 

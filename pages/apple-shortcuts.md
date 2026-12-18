@@ -5,15 +5,15 @@ lang: en
 description: Create an Apple Shortcut that turns a relay on an ESP32, ESP8266 or Raspberry Pi on and off through the Sinric Pro API.
 ---
 
-### Introduction 
+## Introduction 
 
 In this tutorial we are going to create a Apple Shortcut to turn on and off a relay connected to a ESP8266, ESP32 or Raspberry Pi using the Sinric Pro API. 
 
-### Prerequisites : 
+## Prerequisites : 
 
 Please complete [Tutorial - Turn on and off a Relay](https://help.sinric.pro/pages/tutorials/switch/part-1) in order to learn how to connect your ESP or Pi to Sinric Pro.
 
-####  Step 1: Create a new API Key in Sinric Pro
+###  Step 1: Create a new API Key in Sinric Pro
 
 Login to [Sinric Portal](https://portal.sinric.pro), select **Credentials** and click on **New API Key** click **save** and **Copy** the newly created API Key
 
@@ -28,7 +28,7 @@ curl --location --request POST 'https://apple.sinric.pro/v1/shortcuts/actions' \
 ```
  
 
-####  Step 2: Create Apple Shortcut
+###  Step 2: Create Apple Shortcut
 
 1. Create a new shortcut and add the Get Contents of URL action.
 2. In the URL field, enter the URL: `https://apple.sinric.pro/v1/shortcuts/actions`
@@ -48,7 +48,7 @@ Tap on play button below to test the request!
  
 Now you can control your ESP8266, ESP32 or Raspberry Pi via Apple Shortcut from home screen.
 
-####  More examples
+###  More examples
 
 Power On or Off:
 

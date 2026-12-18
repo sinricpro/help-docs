@@ -18,6 +18,8 @@ Jekyll::Hooks.register :site, :after_init do |site|
   Dir.glob(File.join(site.source, '**', '*.md')).sort.each do |file|
     rel = file.sub(site.source, '').tr('\\', '/')
     next if skip.any? { |dir| rel.start_with?("/#{dir}/") }
+    # Jekyll never builds underscore-prefixed folders, so they would 404 in the sitemap.
+    next if rel.split('/').any? { |seg| seg.start_with?('_') }
 
     head = File.open(file, 'r:bom|utf-8') { |f| f.read(1500) } || ''
     next unless head.start_with?('---')

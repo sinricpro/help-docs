@@ -7,7 +7,7 @@ description: Guia da API REST do Sinric Pro. Crie uma chave de API, autentique-s
 
 SinricPro usa REST para sua API. Isso significa que usa JSON para troca de dados e segue práticas HTTP comuns para comunicação.
 
-### Autenticação:
+## Autenticação:
 
 Para interagir com a API do SinricPro, você precisará de uma chave de API. Você pode criar e gerenciar suas chaves de API dentro do Painel SinricPro na seção Credenciais. Para criar uma nova Chave de API clique [aqui](https://portal.sinric.pro/credential/new/apikey)
 
@@ -33,9 +33,9 @@ curl -X POST 'https://api.sinric.pro/api/v1/auth' --header 'x-sinric-api-key: a6
 
 `access Token` é seu token de acesso. O token de acesso concede autorização para futuras chamadas de API. Lembre-se, ele expirará após `604800` segundos.
 
-### Casos de uso comuns da API:
+## Casos de uso comuns da API:
 
-#### Obter todos os dispositivos
+### Obter todos os dispositivos
 
 *Solicitação*
 
@@ -56,7 +56,7 @@ curl -X GET 'https://api.sinric.pro/api/v1/devices' --header 'Authorization: Bea
 }
 ```
 
-#### Obter um dispositivo
+### Obter um dispositivo
 
 *Solicitação*
 
@@ -75,7 +75,7 @@ curl -X GET 'https://api.sinric.pro/api/v1/devices/{device_id}' --header 'Author
 }
 ```
 
-#### Ligar um dispositivo
+### Ligar um dispositivo
 
 *Solicitação*
 
@@ -97,7 +97,7 @@ Nota: `value` é uma string. Use `JSON.stringify()`
 }
 ```
 
-#### Tipo de dispositivo personalizado com alcance ou modo
+### Tipo de dispositivo personalizado com alcance ou modo
 
 *Range Solicitação*
 
@@ -119,9 +119,9 @@ curl --location 'https://api.sinric.pro/api/v1/devices/{device_id}/action' \
 
 Nota: `value` é uma string. Use `JSON.stringify()`
 
-Se você preferir **uma única chamada de API** para controlar seus dispositivos, explore exemplos em [IFTTT]({{ site.github.url }}/pt/pages/ifttt.html) ou [Apple Shortcuts]({{ site.github.url }}/pt/pages/apple-shortcuts.html). Estes podem fornecer uma abordagem mais amigável para controle básico.
+Se você preferir **uma única chamada de API** para controlar seus dispositivos, explore exemplos em [IFTTT]({{ site.github.url }}/pt/pages/ifttt) ou [Apple Shortcuts]({{ site.github.url }}/pt/pages/apple-shortcuts). Estes podem fornecer uma abordagem mais amigável para controle básico.
 
-#### Ouvindo mudanças de estado do dispositivo
+### Ouvindo mudanças de estado do dispositivo
 
 SinricPro prioriza velocidade e evita bloqueios. Todas as solicitações de comando são enfileiradas e tratadas de forma assíncrona, significando que a resposta pode não ser imediata. Para receber confirmação ou monitorar continuamente o status do dispositivo, inscreva-se em atualizações através do nosso endpoint SSE (Server-Sent Events).
 
@@ -142,7 +142,7 @@ curl -N --http2 -H "Accept:text/event-stream" https://portal.sinric.pro/sse/stre
 {"event":"deviceMessageArrived","device": {"name":"switch2","id":"660a6c3d061ee8c78078bf3e","powerState":"On"}}
 ```
 
-#### Abrir porta da garagem
+### Abrir porta da garagem
 
 *Solicitação*
 
@@ -155,7 +155,7 @@ curl --location 'https://api.sinric.pro/api/v1/devices/{device_id}/action' \
 
 Nota: `value` é uma string. Use `JSON.stringify()`
 
-#### Abrir persianas
+### Abrir persianas
 
 *Solicitação*
 
@@ -168,7 +168,7 @@ curl --location 'https://api.sinric.pro/api/v1/devices/{device_id}/action' \
 
 Nota: `value` é uma string. Use `JSON.stringify()`
 
-#### Acionar campainha
+### Acionar campainha
 
 *Solicitação*
 
@@ -181,7 +181,7 @@ curl --location 'https://api.sinric.pro/api/v1/devices/{device_id}/action' \
 
 Nota: `value` é uma string. Use `JSON.stringify()`
 
-#### Encontrar dispositivos em sua conta
+### Encontrar dispositivos em sua conta
 
 *Solicitação*
 
@@ -202,5 +202,5 @@ Endpoints completos da API estão disponíveis [aqui](https://apidocs.sinric.pro
 
 Procurando por mais exemplos?
 
- - [IFTTT]({{ site.github.url }}/pt/pages/ifttt.html)  
- - [Apple Shortcuts]({{ site.github.url }}/pt/pages/apple-shortcuts.html)
+ - [IFTTT]({{ site.github.url }}/pt/pages/ifttt)  
+ - [Apple Shortcuts]({{ site.github.url }}/pt/pages/apple-shortcuts)

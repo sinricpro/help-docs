@@ -9,13 +9,13 @@ In this section, we will show you how to create a contact sensor (also known as 
 ![Sinric Pro contact sensor tutorial]({{ site.github.url }}/public/img/sinric_pro_contact_sensor_bg.jpg) 
 
 
-### Prerequisites : 
+## Prerequisites : 
 
 1. ESP32, ESP8266 or Raspberry Pi Pico W x 1.
 2. Contact Sensor (MC-38) x 1.
 3. Jumper Wires.
 
-### Quick introduction to Contact Sensor
+## Quick introduction to Contact Sensor
 
 A contact sensor is a device that detects whether a door, window, or other object is open or closed. A contact sensor comprises two components – a sensor and a magnet – used to determine the status of objects such as doors or windows, whether they are open or closed. 
  
@@ -23,7 +23,7 @@ A contact sensor is a device that detects whether a door, window, or other objec
 
 The sensor is affixed to the frame of the sliding window, while the magnet is attached to the window itself. When the sliding window is shut, the magnet comes into proximity with the sensor, establishing a connection between the two components. Conversely, when the sliding window is opened, the magnet moves away from the sensor, breaking the connection between them.
 
-### Wiring Contact Sensor
+## Wiring Contact Sensor
 
 ![Sinric Pro contact sensor wiring]({{ site.github.url }}/public/img/sinricpro_pi_contact_sensor_wiring.png) 
 
@@ -80,7 +80,7 @@ void loop() {
   <source src="{{ site.github.url }}/public/video/sinricpro-contact-sensor-open-close.mp4" type="video/mp4">
 </video>
 
-### Step 1 : Create a new Contact Sensor in Sinric Pro
+## Step 1 : Create a new Contact Sensor in Sinric Pro
 
 * [Login](http://portal.sinric.pro) to your Sinric Pro account, go to **Devices** menu on your left and click **Add Device** button (On top left).
 * Enter the device name **Front Door**, description **My Front Door** and select the device type as **Contact Sensor**.
@@ -101,15 +101,15 @@ You can enable toggles for Open, Close here to receive a push notification via t
 
 * Copy the **Device Id**, **App Key** and **App Secret** ***Keep these values secure. DO NOT SHARE THEM ON PUBLIC FORUMS !***
 
-### Step 2 : Connect to Sinric Pro 
+## Step 2 : Connect to Sinric Pro 
 
-#### Step 2.1 Install Sinric Pro Library
+### Step 2.1 Install Sinric Pro Library
 
 ![Sinric Pro install SinricPro library]({{ site.github.url }}/public/img/sinricpro_arduinoIDE-library-manager.png)
  
 You can **generate the code** using **Zero Code** feature or write it by your self. If you do not have programming experice, we recommend to use Zero Code feature in the Portal to generate the code, download and flash.
 
-#### 2.2 Complete Code
+### 2.2 Complete Code
 
 
 ```cpp
@@ -193,7 +193,7 @@ Now you should be able to see the contact state via Alexa, Google Home, SmartThi
 
 ![Sinric Pro Alexa Contact Sensor]({{ site.github.url }}/public/img/sinric_pro_contact_sensor_google_home_alexa_smartthings.jpg)
  
-### Step 3 : Voice Announcements!
+## Step 3 : Voice Announcements!
 
 ✅ How it works:
 
@@ -210,15 +210,15 @@ void triggerVoiceAnnouncement() {
 }
 ``` 
 
-### Troubleshooting
-1. Please refer to our [Troubleshooting]({{ site.github.url }}/pages/troubleshooting.html) page for more details.
+## Troubleshooting
+1. Please refer to our [Troubleshooting]({{ site.github.url }}/pages/troubleshooting) page for more details.
  
 
-### Related tutorials
+## Related tutorials
 
-- [How to control an ESP32 or ESP8266 with Alexa and Google Home]({{ site.github.url }}/pages/tutorials/general/esp32-esp8266-alexa-google-home.html)
-- [PIR motion sensor (HC-SR501, HC-SR505, AM312)]({{ site.github.url }}/pages/tutorials/motion-sensors/HC-SR501-HC-SR505-AM312-HC-SR312.html)
-- [Smart doorbell]({{ site.github.url }}/pages/tutorials/doorbell/doorbell.html)
-- [Send announcements to Alexa]({{ site.github.url }}/pages/tutorials/general/how-to-send-announcements-to-alexa.html)
+- [How to control an ESP32 or ESP8266 with Alexa and Google Home]({{ site.github.url }}/pages/tutorials/general/esp32-esp8266-alexa-google-home)
+- [PIR motion sensor (HC-SR501, HC-SR505, AM312)]({{ site.github.url }}/pages/tutorials/motion-sensors/HC-SR501-HC-SR505-AM312-HC-SR312)
+- [Smart doorbell]({{ site.github.url }}/pages/tutorials/doorbell/doorbell)
+- [Send announcements to Alexa]({{ site.github.url }}/pages/tutorials/general/how-to-send-announcements-to-alexa)
 
 > This document is open source. See a typo? Please create an [issue](https://github.com/sinricpro/help-docs)

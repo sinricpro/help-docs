@@ -5,15 +5,15 @@ lang: it
 description: Crea un comando rapido di Apple che accende e spegne un relè collegato a un ESP32, ESP8266 o Raspberry Pi tramite l'API di Sinric Pro.
 ---
 
-### Introduzione 
+## Introduzione 
 
 In questo tutorial creiamo un comando rapido di Apple (Apple Shortcut) per accendere e spegnere un relè collegato a un ESP8266, ESP32 o Raspberry Pi tramite l'API di Sinric Pro. 
 
-### Prerequisiti : 
+## Prerequisiti : 
 
 Completa prima il [Tutorial - Accendere e spegnere un relè](https://help.sinric.pro/pages/tutorials/switch/part-1) per imparare a collegare il tuo ESP o Pi a Sinric Pro.
 
-####  Passo 1: Crea una nuova chiave API in Sinric Pro
+###  Passo 1: Crea una nuova chiave API in Sinric Pro
 
 Accedi al [Portale Sinric](https://portal.sinric.pro), seleziona **Credentials** e fai clic su **New API Key**, poi fai clic su **save** e su **Copy** per copiare la chiave API appena creata
 
@@ -28,7 +28,7 @@ curl --location --request POST 'https://apple.sinric.pro/v1/shortcuts/actions' \
 ```
  
 
-####  Passo 2: Crea il comando rapido di Apple
+###  Passo 2: Crea il comando rapido di Apple
 
 1. Crea un nuovo comando rapido e aggiungi l'azione Ottieni contenuti dell'URL (Get Contents of URL).
 2. Nel campo URL inserisci l'indirizzo: `https://apple.sinric.pro/v1/shortcuts/actions`
@@ -48,7 +48,7 @@ Tocca il pulsante di riproduzione in basso per provare la richiesta!
  
 Ora puoi controllare il tuo ESP8266, ESP32 o Raspberry Pi con un comando rapido di Apple dalla schermata Home.
 
-####  Altri esempi
+###  Altri esempi
 
 Accensione o spegnimento:
 

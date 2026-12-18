@@ -5,15 +5,15 @@ lang: pt
 description: Crie um Atalho da Apple que liga e desliga um relé em um ESP32, ESP8266 ou Raspberry Pi por meio da API do Sinric Pro.
 ---
 
-### Introdução
+## Introdução
 
 Neste tutorial vamos criar um Atalho da Apple para ligar e desligar um relé conectado a um ESP8266, ESP32 ou Raspberry Pi usando a API Sinric Pro.
 
-### Pré-requisitos:
+## Pré-requisitos:
 
-Complete o [Tutorial - Ligar e desligar um Relé]({{ site.github.url }}/pt/pages/tutorials/switch/part-1.pt.html) para aprender como conectar seu ESP ou Pi ao Sinric Pro.
+Complete o [Tutorial - Ligar e desligar um Relé]({{ site.github.url }}/pt/pages/tutorials/switch/part-1.pt) para aprender como conectar seu ESP ou Pi ao Sinric Pro.
 
-#### Passo 1: Criar uma nova Chave API no Sinric Pro
+### Passo 1: Criar uma nova Chave API no Sinric Pro
 
 Faça login no [Portal Sinric](https://portal.sinric.pro), selecione **Credentials** e clique em **New API Key**, clique em **save** e **Copy** a Chave API recém-criada
 
@@ -28,7 +28,7 @@ curl --location --request POST 'https://apple.sinric.pro/v1/shortcuts/actions' \
 ```
  
 
-#### Passo 2: Criar Atalho da Apple
+### Passo 2: Criar Atalho da Apple
 
 1. Crie um novo atalho e adicione a ação Get Contents of URL.
 2. No campo URL, digite a URL: `https://apple.sinric.pro/v1/shortcuts/actions`
@@ -48,7 +48,7 @@ Toque no botão play abaixo para testar a requisição!
  
 Agora você pode controlar seu ESP8266, ESP32 ou Raspberry Pi via Atalho da Apple da tela inicial.
 
-#### Mais exemplos
+### Mais exemplos
 
 Ligar ou Desligar:
 

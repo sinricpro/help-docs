@@ -6,23 +6,23 @@ youtubeId: QJVbSPSztwY
 description: Build your own device type in Sinric Pro with device templates. Drag and drop capabilities and generate the code for ESP32 and ESP8266.
 ---
 
-### Introduction 
+## Introduction 
 
 Device Templates in SinricPro allows you to make your own device type by draging and droping capabilities that describes the features of your IoT device. They serve as blueprints for creating custom device types in the SinricPro. You can create your own device type by bundling together the following capabilities.
 
 | Capabilities | | |
 |----------|----------|----------|
-| [Brightness]({{ site.github.url }}/pages/device-templates/capabilities/brightness.html) | [Channel]({{ site.github.url }}/pages/device-templates/capabilities/channel.html) | [Color]({{ site.github.url }}/pages/device-templates/capabilities/color.html) |
-| [Color Temperature]({{ site.github.url }}/pages/device-templates/capabilities/color-temperature.html) | [Contact Sensor]({{ site.github.url }}/pages/device-templates/capabilities/contact-sensor.html) | [Doorbell]({{ site.github.url }}/pages/device-templates/capabilities/doorbell.html) |
-| [Equalizer]({{ site.github.url }}/pages/device-templates/capabilities/equalizer.html) | [Input Control]({{ site.github.url }}/pages/device-templates/capabilities/input-control.html) | [Lock]({{ site.github.url }}/pages/device-templates/capabilities/lock.html) |
-| [Media Control]({{ site.github.url }}/pages/device-templates/capabilities/media-control.html) | [Mode]({{ site.github.url }}/pages/device-templates/capabilities/mode.html) | [Motion Sensor]({{ site.github.url }}/pages/device-templates/capabilities/motion-sensor.html) |
-| [Open Close]({{ site.github.url }}/pages/device-templates/capabilities/open-close.html) | [Percentage]({{ site.github.url }}/pages/device-templates/capabilities/percentage.html) | [Power]({{ site.github.url }}/pages/device-templates/capabilities/power.html) |
-| [Power Level]({{ site.github.url }}/pages/device-templates/capabilities/power-level.html) | [Push Notification]({{ site.github.url }}/pages/device-templates/capabilities/push-notification.html) | [Range]({{ site.github.url }}/pages/device-templates/capabilities/range.html) |
-| [Setting]({{ site.github.url }}/pages/device-templates/capabilities/setting.html) | [Smart Button]({{ site.github.url }}/pages/device-templates/capabilities/smart-button.html) | [Start Stop]({{ site.github.url }}/pages/device-templates/capabilities/start-stop.html) |
-| [Temperature Sensor]({{ site.github.url }}/pages/device-templates/capabilities/temperature-sensor.html) | [Thermostat]({{ site.github.url }}/pages/device-templates/capabilities/thermostat.html) | [Toggle]({{ site.github.url }}/pages/device-templates/capabilities/toggle.html) |
-| [Volume]({{ site.github.url }}/pages/device-templates/capabilities/volume.html) | | |
+| [Brightness]({{ site.github.url }}/pages/device-templates/capabilities/brightness) | [Channel]({{ site.github.url }}/pages/device-templates/capabilities/channel) | [Color]({{ site.github.url }}/pages/device-templates/capabilities/color) |
+| [Color Temperature]({{ site.github.url }}/pages/device-templates/capabilities/color-temperature) | [Contact Sensor]({{ site.github.url }}/pages/device-templates/capabilities/contact-sensor) | [Doorbell]({{ site.github.url }}/pages/device-templates/capabilities/doorbell) |
+| [Equalizer]({{ site.github.url }}/pages/device-templates/capabilities/equalizer) | [Input Control]({{ site.github.url }}/pages/device-templates/capabilities/input-control) | [Lock]({{ site.github.url }}/pages/device-templates/capabilities/lock) |
+| [Media Control]({{ site.github.url }}/pages/device-templates/capabilities/media-control) | [Mode]({{ site.github.url }}/pages/device-templates/capabilities/mode) | [Motion Sensor]({{ site.github.url }}/pages/device-templates/capabilities/motion-sensor) |
+| [Open Close]({{ site.github.url }}/pages/device-templates/capabilities/open-close) | [Percentage]({{ site.github.url }}/pages/device-templates/capabilities/percentage) | [Power]({{ site.github.url }}/pages/device-templates/capabilities/power) |
+| [Power Level]({{ site.github.url }}/pages/device-templates/capabilities/power-level) | [Push Notification]({{ site.github.url }}/pages/device-templates/capabilities/push-notification) | [Range]({{ site.github.url }}/pages/device-templates/capabilities/range) |
+| [Setting]({{ site.github.url }}/pages/device-templates/capabilities/setting) | [Smart Button]({{ site.github.url }}/pages/device-templates/capabilities/smart-button) | [Start Stop]({{ site.github.url }}/pages/device-templates/capabilities/start-stop) |
+| [Temperature Sensor]({{ site.github.url }}/pages/device-templates/capabilities/temperature-sensor) | [Thermostat]({{ site.github.url }}/pages/device-templates/capabilities/thermostat) | [Toggle]({{ site.github.url }}/pages/device-templates/capabilities/toggle) |
+| [Volume]({{ site.github.url }}/pages/device-templates/capabilities/volume) | | |
 
-### Limitations
+## Limitations
 The number of capabilities you can add is based on your total licenses. Each license allows you to add one capability to your custom device type.
 
 When you sign up, your initial subscription includes 3 devices, allowing you to add 3 capabilities.
@@ -31,13 +31,13 @@ Adding another 1-device subscription brings your total to 5 devices, allowing yo
 
 To expand your available capabilities, simply purchase additional device licenses.
 
-### How to make a custom device type? 
+## How to make a custom device type? 
 
 Let's create a custom device type called **Washing Machine**, learn how to define differet wash modes like: *Hot, Warm and Cold* and generate the code it and control using Amazon Alexa and Goole Home.
 
-##### More Tutorials: [Soil Moisture]({{ site.github.url }}/pages/tutorials/custom-device-types/capacitive-soil-moisture-sensor/HW-390.html), [Water Level Indicator]({{ site.github.url }}/pages/tutorials/custom-device-types/ultrasonic-sensor/HC-SR04.html), [Water Sensor]({{ site.github.url }}/pages/tutorials/custom-device-types/water-sensor/flood-leak-rain-sensor.html), [Air Quality Sensor: MQ135]({{ site.github.url }}/pages/tutorials/air-quality-sensors/mq135.html), [Gas Sensor]({{ site.github.url }}/pages/tutorials/custom-device-types/alcohol-sensor/MQ-3.html)
+#### More Tutorials: [Soil Moisture]({{ site.github.url }}/pages/tutorials/custom-device-types/capacitive-soil-moisture-sensor/HW-390), [Water Level Indicator]({{ site.github.url }}/pages/tutorials/custom-device-types/ultrasonic-sensor/HC-SR04), [Water Sensor]({{ site.github.url }}/pages/tutorials/custom-device-types/water-sensor/flood-leak-rain-sensor), [Air Quality Sensor: MQ135]({{ site.github.url }}/pages/tutorials/air-quality-sensors/mq135), [Gas Sensor]({{ site.github.url }}/pages/tutorials/custom-device-types/alcohol-sensor/MQ-3)
 
-### Step 1: Create Washing Machine device template
+## Step 1: Create Washing Machine device template
 
 * [Login](http://portal.sinric.pro) to your Sinric Pro account.
 
@@ -83,7 +83,7 @@ Let's create a custom device type called **Washing Machine**, learn how to defin
 ![Sinric Pro device capabilities]({{ site.github.url }}/public/img/create-device-template.gif)
 
    
-### Step 2 : Creating Washing Machine Device
+## Step 2 : Creating Washing Machine Device
 
 Now we are going to create a device out of the device template we created ealier.
 
@@ -103,7 +103,7 @@ Now we are going to create a device out of the device template we created ealier
 
 ![Sinric Pro create a device from template]({{ site.github.url }}/public/img/sinric-pro-create-device-from-template.png)
 
-### Step 3 : Generating Code for Washing Machine Device
+## Step 3 : Generating Code for Washing Machine Device
 
 ![Sinric Pro code generator]({{ site.github.url }}/public/img/sinric-pro-generate-code.png)
 
@@ -118,7 +118,7 @@ latest version of the Sinric Pro SDK (v2.9.0). Otherwise you may see compile err
  
 When you descover the devices in Alexa, Google,  Washing Machine device will show
 
-### Step 4 : Voice Announcements!
+## Step 4 : Voice Announcements!
 
 ✅ How it works:
 
