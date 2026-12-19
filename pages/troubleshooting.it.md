@@ -85,18 +85,19 @@ Il problema si nota in particolare quando:
    ```cpp
    int sensorValue = analogRead(A0);
    delay(10); // Let WiFi recover
+   ```
 
-## Cannot connect to SinricPro
+## Impossibile connettersi a SinricPro
 
-* Try starting a hotspot from your mobile phone and then connect your ESP to SinricPro via the hotspot. If you can connect to SinricPro via the hotspot, then the problem is with your WiFi network. 
+* Prova ad attivare un hotspot sul tuo telefono cellulare e collega l'ESP a SinricPro tramite l'hotspot. Se riesci a connetterti a SinricPro tramite l'hotspot, il problema è nella tua rete WiFi.
 
-* Try switching to a different WiFi network if possible.    
+* Se possibile, prova a passare a un'altra rete WiFi.
 
-* Always start by trying our example sketches, changing only the credentials. They have been thoroughly tested and are known to work correctly.
+* Inizia sempre provando i nostri sketch di esempio, modificando solo le credenziali. Sono stati testati a fondo e funzionano correttamente.
 
-#### Logging 
+#### Log
 
-##### SinricPro SDK Logging
+##### Log dell'SDK SinricPro
 
 * Abilita i log dell'SDK per vedere cosa viene inviato e ricevuto e per controllare errori e disconnessioni. Aggiungi `#define ENABLE_DEBUG` **prima** di `#include "SinricPro.h"`:
 
@@ -108,21 +109,43 @@ Il problema si nota in particolare quando:
 
     Apri il Monitor Seriale per visualizzare i log.
 
-##### ESP8266/ESP32 Core Logging
+##### Log del core ESP8266/ESP32
 
-    * To enable ESP8266 logs, in Arduinio IDE:
+* Per abilitare i log dell'ESP8266, nell'Arduino IDE:
 
-        1. `Tools -> Debug Serial Port -> Serial`
+    1. `Tools -> Debug Serial Port -> Serial`
 
-        2. `Tools -> Debug Level -> SSL + HTTP_CLIENT`
+    2. `Tools -> Debug Level -> SSL + HTTP_CLIENT`
 
-    * To enable ESP32 logs, in Arduinio IDE:
+* Per abilitare i log dell'ESP32, nell'Arduino IDE:
 
-        1. `Tools -> Core Debug Level -> Verbose`
+    1. `Tools -> Core Debug Level -> Verbose`
 
-#### Memory Limitation 
+##### Log remoti (tramite WiFi)
 
-* Sometimes, due to memory limitations, the ESP chip may fail while trying to establish the SSL connection to the SinricPro server. In this case, you can try disabling the SSL feature by adding `#define SINRICPRO_NOSSL` to the **top of the sketch (before #include "SinricPro.h")**:
+Se la scheda è installata dove non puoi collegare un cavo USB, puoi leggere i log in un browser web sulla stessa rete (ESP8266 ed ESP32). Segui la [ricetta per il debug remoto](https://github.com/sinricpro/cookbook/tree/main/remote-debugging) (in inglese): copia `RemoteLog.h` accanto al tuo sketch e aggiungi:
+
+```c++
+// prima di #include "SinricPro.h"
+#define ENABLE_DEBUG
+#define DEBUG_ESP_PORT Log
+#define NODEBUG_WEBSOCKETS
+#define NDEBUG
+#include "RemoteLog.h"
+#include "SinricPro.h"
+
+// in setup(), dopo la connessione al WiFi
+Log.begin();
+
+// in loop()
+Log.handle();
+```
+
+La pagina dei log non ha password e i log dell'SDK includono la tua App Key e gli ID dei dispositivi. Usala solo su una rete affidabile e rimuovi questi valori prima di condividere i log.
+
+#### Limiti di memoria
+
+* A volte, a causa dei limiti di memoria, il chip ESP può non riuscire a stabilire la connessione SSL con il server SinricPro. In questo caso, puoi provare a disabilitare SSL aggiungendo `#define SINRICPRO_NOSSL` **in cima allo sketch (prima di #include "SinricPro.h")**:
 
     ```c++
     #define SINRICPRO_NOSSL

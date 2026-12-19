@@ -34,6 +34,26 @@ description: Resolva problemas comuns do Sinric Pro no ESP32 e ESP8266. Conexão
         1. `Tools -> Core Debug Level -> Verbose`
 
 
+* **Logs remotos (via WiFi):** Se a placa estiver instalada onde não é possível conectar um cabo USB, você pode ler os logs em um navegador na mesma rede (ESP8266 e ESP32). Siga a [receita de depuração remota](https://github.com/sinricpro/cookbook/tree/main/remote-debugging) (em inglês): copie `RemoteLog.h` para a pasta do seu sketch e adicione:
+
+    ```c++
+    // antes de #include "SinricPro.h"
+    #define ENABLE_DEBUG
+    #define DEBUG_ESP_PORT Log
+    #define NODEBUG_WEBSOCKETS
+    #define NDEBUG
+    #include "RemoteLog.h"
+    #include "SinricPro.h"
+
+    // no setup(), depois que o WiFi conectar
+    Log.begin();
+
+    // no loop()
+    Log.handle();
+    ```
+
+    A página de logs não tem senha, e os logs do SDK incluem sua App Key e os IDs dos dispositivos. Use apenas em uma rede confiável e remova esses valores antes de compartilhar os logs.
+
 * Tente criar um hotspot do seu telefone móvel e conecte seu ESP ao SinricPro via hotspot. Se conseguir conectar ao SinricPro via hotspot, então o problema está com sua rede WiFi. 
 
 * Tente mudar para uma rede WiFi diferente, se possível.
