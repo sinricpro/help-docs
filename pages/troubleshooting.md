@@ -85,6 +85,7 @@ This issue is particularly noticeable when:
    ```cpp
    int sensorValue = analogRead(A0);
    delay(10); // Let WiFi recover
+   ```
 
 ## Cannot connect to SinricPro
 
@@ -110,15 +111,37 @@ This issue is particularly noticeable when:
 
 ##### ESP8266/ESP32 Core Logging
 
-    * To enable ESP8266 logs, in Arduinio IDE:
+* To enable ESP8266 logs, in Arduino IDE:
 
-        1. `Tools -> Debug Serial Port -> Serial`
+    1. `Tools -> Debug Serial Port -> Serial`
 
-        2. `Tools -> Debug Level -> SSL + HTTP_CLIENT`
+    2. `Tools -> Debug Level -> SSL + HTTP_CLIENT`
 
-    * To enable ESP32 logs, in Arduinio IDE:
+* To enable ESP32 logs, in Arduino IDE:
 
-        1. `Tools -> Core Debug Level -> Verbose`
+    1. `Tools -> Core Debug Level -> Verbose`
+
+##### Remote Logging (over Wi-Fi)
+
+If the board is installed where you can't connect a USB cable, you can read the logs in a web browser on the same network (ESP8266 and ESP32). Follow the [Remote Debugging recipe](https://github.com/sinricpro/cookbook/tree/main/remote-debugging): copy `RemoteLog.h` next to your sketch and add:
+
+```c++
+// before #include "SinricPro.h"
+#define ENABLE_DEBUG
+#define DEBUG_ESP_PORT Log
+#define NODEBUG_WEBSOCKETS
+#define NDEBUG
+#include "RemoteLog.h"
+#include "SinricPro.h"
+
+// in setup(), after Wi-Fi connects
+Log.begin();
+
+// in loop()
+Log.handle();
+```
+
+The log page has no password, and SDK logs include your App Key and device IDs. Use it only on a trusted network, and remove these values before sharing logs.
 
 #### Memory Limitation 
 
